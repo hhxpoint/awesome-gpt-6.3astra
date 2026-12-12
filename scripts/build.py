@@ -62,8 +62,7 @@ UI = {
             'Quality over quantity: a build qualifies only if the camera can move through it, the game can '
             'be played, or the render survives a second look. Popularity is a signal, not a criterion.',
             'Takedowns are honoured immediately — see [Media rights](#media-rights).',
-        ],
-        contributing='Contributing', contributing_body=(
+        ],        contributing='Contributing', contributing_body=(
             'Found something better? Open a [submission issue](.github/ISSUE_TEMPLATE/submit.yml) or send a '
             'pull request. The whole site is generated from `data/works.json`:\n\n'
             '1. Add the preview to `assets/previews/` (GIF or WebP, ≤ 1 MB, ~480 px wide).\n'
@@ -84,6 +83,11 @@ UI = {
             'to the original creator. Not affiliated with OpenAI.'),
         auto='Generated from `data/works.json` by `scripts/build.py` — edit the data, not the README.',
         likes='likes', views='views', still='still', live='Live', repo='repo',
+        dashboard='Live dashboard', dashboard_note='Open the interactive dashboard — filters, charts and the full preview wall, synced every night at 22:30 UTC+8.',
+        chart_alt='Live collection statistics, rebuilt nightly at 22:30 UTC+8',
+        nightly='Every night at **22:30 UTC+8** a scheduled job re-checks links, appends a snapshot to '
+                '`data/history.json`, redraws the chart and dashboard, and parks new GitHub candidates in '
+                '`data/inbox.json` for review — nothing is added without passing the quality bar.',
         proj_col='Project', creator_col='Creator', cat_col='Category', what_col='What it is',
         col='columns',
     ),
@@ -132,6 +136,10 @@ UI = {
             '条目源自公开发布期的帖子与社区合集，所有链接都回溯到原作者。与 OpenAI 无隶属关系。'),
         auto='本页由 `scripts/build.py` 从 `data/works.json` 生成——请改数据，不要手改 README。',
         likes='赞', views='阅读', still='静帧', live='在线体验', repo='仓库',
+        dashboard='实时看板', dashboard_note='打开交互式看板——筛选、图表与完整预览墙，每晚 22:30（UTC+8）自动同步。',
+        chart_alt='合集实时统计图，每晚 22:30（UTC+8）重建',
+        nightly='每晚 **22:30（UTC+8）** 自动任务会复查链接、向 `data/history.json` 追加快照、重绘图表与看板，'
+                '并把新发现的 GitHub 候选放进 `data/inbox.json` 待审——不达标不会自动收录。',
         proj_col='项目', creator_col='作者', cat_col='分类', what_col='简介',
         col='列',
     ),
@@ -217,6 +225,11 @@ def render(L):
     a('')
     a(f'[English](README.md) · **简体中文**' if L == 'zh' else f'**English** · [简体中文](README.zh-CN.md)')
     a('')
+    a(f'<a href="https://hhxpoint.github.io/awesome-gpt-6.3astra/"><img src="assets/stats.svg" '
+      f'alt="{escape(u["chart_alt"])}" width="100%"></a>')
+    a('')
+    a(f'**[{u["dashboard"]} →](https://hhxpoint.github.io/awesome-gpt-6.3astra/)** — {u["dashboard_note"]}')
+    a('')
     a('---')
     a('')
     a(u['intro'])
@@ -235,6 +248,7 @@ def render(L):
                'films': ('films-and-animation', '短片与动画'),
                'graphics': ('graphics-and-motion', '图形与动态')}
     a(f'- [{u["stars"]}](#{ "editors-picks" if L == "en" else "编辑精选" })')
+    a(f'- [{u["dashboard"]}](https://hhxpoint.github.io/awesome-gpt-6.3astra/)')
     for cid, en, zh, _, _ in CATEGORIES:
         anchor = anchors[cid][0] if L == 'en' else anchors[cid][1]
         name = en if L == 'en' else zh
@@ -278,6 +292,7 @@ def render(L):
     a('')
     for item in u['curation_body']:
         a(f'- {item}')
+    a(f'- {u["nightly"]}')
     a('')
     a(f'## {u["contributing"]}')
     a('')
@@ -298,7 +313,7 @@ def render(L):
     a('---')
     a('')
     a(f'<sub>{u["auto"]} · {u["updated"]} {meta["updated"]} · '
-      f'{len(works)} {u["all_works"]} · {n_gif} {u["preview_count"]}</sub>')
+      f'{len(works)} {u["all_works"]} · {n_gif} {u["preview_count"]} · nightly 22:30 UTC+8</sub>')
     a('')
     return '\n'.join(L2)
 

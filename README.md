@@ -8,6 +8,10 @@ A curated gallery of graphics, 3D, games and films made with **GPT-6.3 Astra** �
 
 **English** · [简体中文](README.zh-CN.md)
 
+<a href="https://hhxpoint.github.io/awesome-gpt-6.3astra/"><img src="assets/stats.svg" alt="Live collection statistics, rebuilt nightly at 22:30 UTC+8" width="100%"></a>
+
+**[Live dashboard →](https://hhxpoint.github.io/awesome-gpt-6.3astra/)** — Open the interactive dashboard — filters, charts and the full preview wall, synced every night at 22:30 UTC+8.
+
 ---
 
 GPT-6.3 Astra shipped on 12 December 2026. Within a day people were rebuilding lost architecture in Blender, generating playable cities in Three.js and rendering short films frame by frame in code. This list collects the results that hold up when you look closely: **56 works, 48 animated previews, 5 categories, 12 open-source projects** — no mockups, no marketing renders, no reposts without credit.
@@ -50,6 +54,7 @@ Six works that define what the model can do right now.
 ## Contents
 
 - [Editor’s picks](#editors-picks)
+- [Live dashboard](https://hhxpoint.github.io/awesome-gpt-6.3astra/)
 - [Worlds and scenes](#worlds-and-scenes) — 14 works
 - [3D and modeling](#3d-and-modeling) — 11 works
 - [Games](#games) — 14 works
@@ -338,6 +343,7 @@ Almost everything here was made in one or two prompts inside a single session �
 - Motion first: animated previews are re-encoded to roughly 480 px / 10 fps / 3 s so the whole page stays light. Eight works are marked **still** because their source only ships a key image.
 - Quality over quantity: a build qualifies only if the camera can move through it, the game can be played, or the render survives a second look. Popularity is a signal, not a criterion.
 - Takedowns are honoured immediately — see [Media rights](#media-rights).
+- Every night at **22:30 UTC+8** a scheduled job re-checks links, appends a snapshot to `data/history.json`, redraws the chart and dashboard, and parks new GitHub candidates in `data/inbox.json` for review — nothing is added without passing the quality bar.
 
 ## Contributing
 
@@ -363,4 +369,4 @@ Presentation inspired by [awesome-fable-5.2](https://github.com/fengyiqicoder/aw
 
 ---
 
-<sub>Generated from `data/works.json` by `scripts/build.py` — edit the data, not the README. · Last updated 2026-12-13 · 56 works · 48 animated previews</sub>
+<sub>Generated from `data/works.json` by `scripts/build.py` — edit the data, not the README. · Last updated 2026-12-13 · 56 works · 48 animated previews · nightly 22:30 UTC+8</sub>

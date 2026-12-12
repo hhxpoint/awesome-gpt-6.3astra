@@ -1,0 +1,104 @@
+{
+ "updated": "2026-12-13",
+ "candidates": [
+  {
+   "repo": "ishuagrawal/procedural-anime-duel",
+   "url": "https://github.com/ishuagrawal/procedural-anime-duel",
+   "homepage": "",
+   "description": "Solstice: a 3-minute anime duel drawn entirely by GPT-6.3 Astra using an original C++20/Metal renderer, choreographed to Rossini's William Tell Finale",
+   "stars": 1,
+   "pushed_at": "2026-12-12T16:17:41Z",
+   "topics": [],
+   "status": "new",
+   "found": "2026-12-13"
+  },
+  {
+   "repo": "alalnmoore/qianli-jiangshan",
+   "url": "https://github.com/alalnmoore/qianli-jiangshan",
+   "homepage": "https://alalnmoore.github.io/qianli-jiangshan/",
+   "description": "一个可走入的《千里江山图》：用 HTML + TypeScript + Three.js 把北宋王希孟的青绿山水 1:1 像素级重建为可自由漫游的三维世界，整个文件由GPT 6.3Astra生成并渲染。",
+   "stars": 0,
+   "pushed_at": "2026-12-12T07:10:27Z",
+   "topics": [],
+   "status": "new",
+   "found": "2026-12-13"
+  },
+  {
+   "repo": "DAGroup-PKU/PyRUA-Lean",
+   "url": "https://github.com/DAGroup-PKU/PyRUA-Lean",
+   "homepage": "https://dagroup-pku.github.io/PyRUA-Lean/docs/",
+   "description": "Fewer Tokens, Better Action: GPT-6 Astra Robot Agents with 14% Higher Success but 65% Fewer Tokens",
+   "stars": 417,
+   "pushed_at": "2026-12-12T09:40:15Z",
+   "topics": [
+    "computer-use-agent",
+    "gpt-6-astra",
+    "post-training",
+    "recursive-self-improvement",
+    "robocoliseum",
+    "robodojo",
+    "robot-use-agent",
+    "robotics"
+   ],
+   "status": "new",
+   "found": "2026-12-13"
+  },
+  {
+   "repo": "Roboparty/Scene2Sim",
+   "url": "https://github.com/Roboparty/Scene2Sim",
+   "homepage": "https://huggingface.co/spaces/Wgeorge321/roboparty-real2sim-showcase",
+   "description": "Scene2Sim: Agent-Native multi-input Real-to-Sim (3DGS to PBR objects + background, single/multi-view, RGB-D, video, measured workcell, floorplan), Digital Cousins & MuJoCo/USD verification",
+   "stars": 39,
+   "pushed_at": "2026-12-07T16:31:36Z",
+   "topics": [
+    "blender",
+    "embodied-ai",
+    "gpt-6-astra",
+    "mujoco",
+    "real2sim",
+    "robotics",
+    "scene-reconstruction",
+    "workflow"
+   ],
+   "status": "new",
+   "found": "2026-12-13"
+  },
+  {
+   "repo": "AIPMAndy/astra-gallery",
+   "url": "https://github.com/AIPMAndy/astra-gallery",
+   "homepage": "https://astra-gallery.andyaipm.chatgpt.site/",
+   "description": "GPT-6.3 Astra 作品集 · Bilingual creative index with 175 source posts, 30 hands-on exercises and four original Canvas animations.",
+   "stars": 0,
+   "pushed_at": "2026-12-12T14:08:41Z",
+   "topics": [
+    "ai-gallery",
+    "bilingual",
+    "canvas",
+    "creative-coding",
+    "gpt-6-3-astra"
+   ],
+   "status": "new",
+   "found": "2026-12-13"
+  },
+  {
+   "repo": "Nerolithos/Disinfest_Inc.",
+   "url": "https://github.com/Nerolithos/Disinfest_Inc.",
+   "homepage": "disinfest.nero-lithos.com",
+   "description": "Infinite liminal space 3D Cel-Shading F/TPS game with GPT6.3-Astra",
+   "stars": 10,
+   "pushed_at": "2026-12-12T11:12:38Z",
+   "topics": [
+    "3d-game",
+    "cel-shading",
+    "demo",
+    "godot",
+    "gpt-6-3-astra",
+    "liminal-space",
+    "nostalgia",
+    "shooter-game"
+   ],
+   "status": "new",
+   "found": "2026-12-13"
+  }
+ ]
+}
