@@ -1,0 +1,72 @@
+name: Submit a work
+description: Propose a build made with GPT-6.3 Astra for the list.
+title: "[Work] "
+labels: ["submission"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for contributing. Please check the quality bar in CONTRIBUTING.md first:
+        the work must be playable, walkable or otherwise verifiable — a single pretty render is not enough.
+  - type: input
+    id: title
+    attributes:
+      label: Title of the work
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Original post or repository
+      description: The creator's own link (X post, GitHub repo, live demo). Not a repost or an aggregator.
+      placeholder: https://
+    validations:
+      required: true
+  - type: input
+    id: creator
+    attributes:
+      label: Creator
+      description: Handle or name, plus a profile link if available.
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - Worlds and scenes
+        - 3D and modeling
+        - Games
+        - Films and animation
+        - Graphics and motion
+    validations:
+      required: true
+  - type: input
+    id: preview
+    attributes:
+      label: Preview media
+      description: Direct link to a GIF or WebP (≤ 1 MB, about 480 px wide). Stills are accepted for source-only projects.
+      placeholder: https://
+    validations:
+      required: true
+  - type: textarea
+    id: proof
+    attributes:
+      label: How was it made with GPT-6.3 Astra?
+      description: Prompt, session length, toolchain, or the creator's own statement. Links are better than claims.
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else
+      description: Why it belongs here, what to look at first, permission notes.
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Confirmations
+      options:
+        - label: The link points to the creator's original work and the creator is credited.
+          required: true
+        - label: I have permission to have this preview hosted in the repository, or the creator has released it publicly.
+          required: true

@@ -1,0 +1,41 @@
+name: link check
+
+on:
+  schedule:
+    - cron: '23 3 * * *'
+  workflow_dispatch:
+
+permissions:
+  issues: write
+  contents: read
+
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Check every outbound link
+        id: check
+        continue-on-error: true
+        run: python scripts/check_links.py | tee links.txt
+      - name: Open or update a tracking issue
+        if: steps.check.outcome == 'failure'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          {
+            echo 'The scheduled link check found dead links:'
+            echo
+            echo '```'
+            cat links.txt
+            echo '```'
+          } > body.md
+          n=$(gh issue list --label link-check --state open --json number --jq '.[0].number')
+          if [ -n "$n" ]; then
+            gh issue comment "$n" -F body.md
+          else
+            gh issue create --title "Link check found dead links" --label link-check -F body.md
+          fi

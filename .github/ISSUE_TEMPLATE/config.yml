@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: How this list is curated
+    url: https://github.com/hhxpoint/awesome-gpt-6.3astra/blob/main/CONTRIBUTING.md
+    about: Read the quality bar and media rules before submitting.
+  - name: Media rights and takedowns
+    url: https://github.com/hhxpoint/awesome-gpt-6.3astra/blob/main/MEDIA-RIGHTS.md
+    about: How previews are used, credited and removed.

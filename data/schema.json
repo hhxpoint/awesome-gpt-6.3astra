@@ -1,0 +1,63 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "awesome-gpt-6.3astra data",
+  "type": "object",
+  "required": ["meta", "works"],
+  "properties": {
+    "meta": {
+      "type": "object",
+      "required": ["updated", "model", "released"],
+      "properties": {
+        "updated": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+        "links_checked": { "type": "string" },
+        "model": { "type": "string" },
+        "released": { "type": "string" }
+      }
+    },
+    "works": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "category", "featured", "title", "note", "url", "creator", "preview", "preview_kind", "date", "tags"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
+          "category": { "enum": ["worlds", "modeling", "games", "films", "graphics"] },
+          "featured": { "type": "boolean" },
+          "title": {
+            "type": "object",
+            "required": ["en", "zh"],
+            "properties": { "en": { "type": "string" }, "zh": { "type": "string" } }
+          },
+          "note": {
+            "type": "object",
+            "required": ["en", "zh"],
+            "properties": { "en": { "type": "string" }, "zh": { "type": "string" } }
+          },
+          "url": { "type": "string", "pattern": "^https://" },
+          "post": { "type": ["string", "null"], "pattern": "^https://" },
+          "source": { "type": "string", "pattern": "^https://" },
+          "live": { "type": ["string", "null"], "pattern": "^https://" },
+          "creator": {
+            "type": "object",
+            "required": ["name", "url"],
+            "properties": {
+              "name": { "type": "string" },
+              "url": { "type": "string", "pattern": "^https://" }
+            }
+          },
+          "tags": { "type": "array", "items": { "type": "string" } },
+          "preview": { "type": "string", "pattern": "^assets/previews/" },
+          "preview_kind": { "enum": ["gif", "still"] },
+          "date": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+          "stats": {
+            "type": "object",
+            "properties": {
+              "likes": { "type": "integer", "minimum": 0 },
+              "views": { "type": "integer", "minimum": 0 }
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,1613 @@
+{
+ "meta": {
+  "updated": "2026-12-13",
+  "links_checked": "2026-12-13",
+  "model": "GPT-6.3 Astra",
+  "released": "2026-12-12"
+ },
+ "works": [
+  {
+   "id": "paris-metro",
+   "category": "worlds",
+   "featured": true,
+   "title": {
+    "en": "Paris Métro, rebuilt as a live browser simulation",
+    "zh": "巴黎地铁，变成可驾驶的实时浏览器模拟"
+   },
+   "note": {
+    "en": "All 16 lines with the real tracks and stations, fed by live traffic data; ride as a passenger or drive the train.",
+    "zh": "16 条线路、真实轨道与站点，接入实时运营数据；可以当乘客看，也能自己开。"
+   },
+   "url": "https://x.com/Dimillian/status/2131480908460957867",
+   "post": "https://x.com/Dimillian/status/2131480908460957867",
+   "creator": {
+    "name": "Dimillian",
+    "url": "https://x.com/Dimillian"
+   },
+   "tags": [
+    "Three.js",
+    "Live data"
+   ],
+   "preview": "assets/previews/paris-metro.gif",
+   "preview_kind": "gif",
+   "date": "2026-12-11",
+   "live": "https://metro-paris-simulator.openai.chatgpt.site/",
+   "stats": {
+    "views": 71900,
+    "likes": 1000
+   }
+  },
+  {
+   "id": "beach-town",
+   "category": "worlds",
+   "featured": false,
+   "title": {
+    "en": "An open-world beach town from one prompt and one follow-up",
+    "zh": "一句提示词加一次追问，做出开放世界海滨小镇"
+   },
+   "note": {
+    "en": "A GTA-flavoured seaside district with cars, NPCs and a drivable street grid, iterated in a single follow-up.",
+    "zh": "GTA 风格的海滨街区：车辆、NPC 与可驾驶路网，只追加了一次追问。"
+   },
+   "url": "https://x.com/kimmonismus/status/2131522912675156443",
+   "post": "https://x.com/kimmonismus/status/2131522912675156443",
+   "creator": {
+    "name": "kimmonismus",
+    "url": "https://x.com/kimmonismus"
+   },
+   "tags": [
+    "Three.js"
+   ],
+   "preview": "assets/previews/beach-town.gif",
+   "preview_kind": "gif",
+   "date": "2026-12-12",
+   "live": null,
+   "stats": {
+    "views": 150000,
+    "likes": 2200
+   }
+  },
+  {
+   "id": "ocean-50000",
+   "category": "worlds",
+   "featured": false,
+   "title": {
+    "en": "An ocean simulator with 50,000 living species",
+    "zh": "拥有 5 万种生物的海洋模拟器"
+   },
+   "note": {
+    "en": "A week-long build where each creature carries its own memory and behaviour instead of looping canned animations.",
+    "zh": "耗时一周的海洋世界：每只生物都有自己的记忆和行为，而不是循环播放预设动画。"
+   },
+   "url": "https://x.com/pter/status/2131511624758669562",
+   "post": "https://x.com/pter/status/2131511624758669562",
+   "creator": {
+    "name": "pter",
+    "url": "https://x.com/pter"
+   },
+   "tags": [
+    "WebGL",
+    "Simulation"
+   ],
+   "preview": "assets/previews/ocean-50000.gif",
+   "preview_kind": "gif",
+   "date": "2026-12-12",
+   "live": null,
+   "stats": {
+    "views": 87100,
+    "likes": 1700
+   }
+  },
+  {
+   "id": "qingming-world",
+   "category": "worlds",
+   "featured": false,
+   "title": {
+    "en": "The Qingming scroll as a walkable 3D world",
+    "zh": "《清明上河图》变成可漫游的 3D 世界"
+   },
+   "note": {
+    "en": "The Song-dynasty scroll opened up into streets, kitchens and a river town you can walk through.",
+    "zh": "宋代的画卷被展开成街市、后厨与河埠，整座城可以走进去。"
+   },
+   "url": "https://x.com/Khazix0918/status/2131535183144996911",
+   "post": "https://x.com/Khazix0918/status/2131535183144996911",
+   "creator": {
+    "name": "Khazix0918",
+    "url": "https://x.com/Khazix0918"
+   },
+   "tags": [
+    "Blender",
+    "Procedural"
+   ],
+   "preview": "assets/previews/qingming-world.gif",
+   "preview_kind": "gif",
+   "date": "2026-12-12",
+   "live": null,
+   "stats": null
+  },
+  {
+   "id": "pavilion-seasons",
+   "category": "worlds",
+   "featured": false,
+   "title": {
+    "en": "A floating pavilion island that turns through the seasons",
+    "zh": "会随四季流转的悬浮亭台"
+   },
+   "note": {
+    "en": "A Chinese pavilion on a floating rock, shifting from spring blossom to autumn red to snow in one continuous shot.",
+    "zh": "浮石上的中式亭台，春樱、秋红、落雪在同一镜头里自然流转。"
+   },
+   "url": "https://x.com/op7418/status/2131590027503436112",
+   "post": "https://x.com/op7418/status/2131590027503436112",
+   "creator": {
+    "name": "op7418",
+    "url": "https://x.com/op7418"
+   },
+   "tags": [
+    "Three.js"
+   ],
+   "preview": "assets/previews/pavilion-seasons.gif",
+   "preview_kind": "gif",
+   "date": "2026-12-12",
+   "live": null,
+   "stats": null
+  },
+  {
+   "id": "afterlight",
+   "category": "worlds",
+   "featured": false,
+   "title": {
+    "en": "Afterlight — sunlight bouncing through an abandoned building",
+    "zh": "Afterlight — 阳光穿过废弃建筑的实时漫游"
+   },
+   "note": {
+    "en": "A real-time light study you can walk through in the browser, built around indirect sunlight instead of baked maps.",
+    "zh": "以间接光照为核心的实时场景，浏览器里可自由行走，而不是烘焙贴图。"
+   },
+   "url": "https://x.com/Dimillian/status/2131676819099361417",
+   "post": "https://x.com/Dimillian/status/2131676819099361417",
+   "creator": {
+    "name": "Dimillian",
+    "url": "https://x.com/Dimillian"
+   },
+   "tags": [
+    "Three.js",
+    "Lighting"
+   ],
+   "preview": "assets/previews/afterlight.gif",
+   "preview_kind": "gif",
+   "date": "2026-12-12",
+   "live": null,
+   "stats": null
+  },
+  {
+   "id": "capsize",
+   "category": "worlds",
+   "featured": false,
+   "title": {
+    "en": "Capsize — a cruise-ship map with a casino and water slides",
+    "zh": "Capsize — 带赌场和水滑梯的邮轮地图"
+   },
+   "note": {
+    "en": "A new Aftershock map: several decks, a casino floor, pools and water slides, all destructible.",
+    "zh": "《Aftershock》的新地图：多层甲板、赌场、泳池与水滑梯，全部可破坏。"
+   },
+   "url": "https://x.com/mattshumer_/status/2131579748094501333",
+   "post": "https://x.com/mattshumer_/status/2131579748094501333",
+   "creator": {
+    "name": "mattshumer_",
+    "url": "https://x.com/mattshumer_"
+   },
+   "tags": [
+    "Level design"
+   ],
+   "preview": "assets/previews/capsize.gif",
+   "preview_kind": "gif",
+   "date": "2026-12-12",
+   "live": null,
+   "stats": null
+  },
+  {
+   "id": "caldera-quay",
+   "category": "worlds",
+   "featured": false,
+   "title": {
+    "en": "Caldera Quay — a harbour town on a wet night",
+    "zh": "Caldera Quay — 雨夜港口小镇"
+   },
+   "note": {
+    "en": "A rain-slick harbour where every car, palm and lamp is generated in code, with reflections carrying the whole mood.",
+    "zh": "雨夜港口，每一辆车、棕榈和路灯都由代码生成，湿地面反射撑起整场氛围。"
+   },
+   "url": "https://x.com/KanaWorks_AI/status/2131642861619917060",
+   "post": "https://x.com/KanaWorks_AI/status/2131642861619917060",
+   "creator": {
+    "name": "KanaWorks_AI",
+    "url": "https://x.com/KanaWorks_AI"
+   },
+   "tags": [
+    "Three.js",
+    "Procedural"
+   ],
+   "preview": "assets/previews/caldera-quay.gif",
+   "preview_kind": "gif",
+   "date": "2026-12-12",
+   "live": null,
+   "stats": null
+  },
+  {
+   "id": "jewel-voxels",
+   "category": "worlds",
+   "featured": false,
+   "title": {
+    "en": "Singapore's Jewel Changi, rebuilt in voxels",
+    "zh": "新加坡星耀樟宜，用体素重建"
+   },
+   "note": {
+    "en": "The indoor waterfall and terraced garden rebuilt block by block, then flown through.",
+    "zh": "室内瀑布与梯田花园被一块块体素搭起，再用镜头穿行。"
+   },
+   "url": "https://x.com/HarshithLucky3/status/2131504703234338879",
+   "post": "https://x.com/HarshithLucky3/status/2131504703234338879",
+   "creator": {
+    "name": "HarshithLucky3",
+    "url": "https://x.com/HarshithLucky3"
+   },
+   "tags": [
+    "Voxel"
+   ],
+   "preview": "assets/previews/jewel-voxels.gif",
+   "preview_kind": "gif",
+   "date": "2026-12-12",
+   "live": null,
+   "stats": null
+  },
+  {
+   "id": "suzhou-rain",
+   "category": "worlds",
+   "featured": false,
+   "title": {
+    "en": "A Suzhou lake pavilion on a rainy night, modelled in Python",
+    "zh": "雨夜苏州湖心亭，纯 Python 建模"
+   },
+   "note": {
+    "en": "No textures and no imported assets: the pavilion, water and rain are all geometry and shaders written as code.",
+    "zh": "没有贴图、没有导入素材：亭子、水面与雨丝全是代码写出的几何与着色器。"
+   },
+   "url": "https://x.com/Leviwoyun/status/2131620077044994372",
+   "post": "https://x.com/Leviwoyun/status/2131620077044994372",
+   "creator": {
+    "name": "Leviwoyun",
+    "url": "https://x.com/Leviwoyun"
+   },
+   "tags": [
+    "Python",
+    "Shaders"
+   ],
+   "preview": "assets/previews/suzhou-rain.gif",
+   "preview_kind": "gif",
+   "date": "2026-12-12",
+   "live": null,
+   "stats": null
+  },
+  {
+   "id": "ruined-city",
+   "category": "worlds",
+   "featured": false,
+   "title": {
+    "en": "A ruined city reclaimed by trees, with birds circling",
+    "zh": "被树木吞没的废墟城市，鸟群盘旋"
+   },
+   "note": {
+    "en": "Broken towers, overgrowth and circling birds built as one atmospheric establishing shot.",
+    "zh": "断裂的塔楼、蔓生的植被与盘旋的鸟群，组成一个完整的氛围镜头。"
+   },
+   "url": "https://x.com/aurai_aiart/status/2131555404312420671",
+   "post": "https://x.com/aurai_aiart/status/2131555404312420671",
+   "creator": {
+    "name": "aurai_aiart",
+    "url": "https://x.com/aurai_aiart"
+   },
+   "tags": [
+    "Three.js"
+   ],
+   "preview": "assets/previews/ruined-city.gif",
+   "preview_kind": "gif",
+   "date": "2026-12-12",
+   "live": null,
+   "stats": null
+  },
+  {
+   "id": "india-follow-the-sun",
+   "category": "worlds",
+   "featured": false,
+   "title": {
+    "en": "India — Follow the Sun",
+    "zh": "India — Follow the Sun"
+   },
+   "note": {
+    "en": "Six illustrated Indian landscapes you move through with a swipe; tap the water for mandalas. Includes a 36-second generated film.",
+    "zh": "六个印度风景场景，滑动穿行，点水面会荡开曼陀罗；另附 36 秒生成短片。"
+   },
+   "url": "https://jaydev-27.github.io/india-follow-the-sun/",
+   "post": null,
+   "source": "https://github.com/JayDev-27/india-follow-the-sun",
+   "creator": {
+    "name": "JayDev-27",
+    "url": "https://github.com/JayDev-27"
+   },
+   "tags": [
+    "Three.js",
+    "Interactive"
+   ],
+   "preview": "assets/previews/india-follow-the-sun.webp",
+   "preview_kind": "still",
+   "date": "2026-12-12",
+   "live": "https://jaydev-27.github.io/india-follow-the-sun/"
+  },
+  {
+   "id": "pelican-post",
+   "category": "worlds",
+   "featured": false,
+   "title": {
+    "en": "Pelican Post — cycle, walk and fly around Shinjuku",
+    "zh": "Pelican Post — 在新宿骑车、步行与飞行"
+   },
+   "note": {
+    "en": "A 2.9 km slice of Tokyo built on PLATEAU and GSI map data, with a pelican postman, 12 letters and three ways to travel.",
+    "zh": "基于 PLATEAU 与国土地理院数据的 2.9km 东京街区：鹈鹕邮差、12 封信，以及骑车、步行、飞行三种移动方式。"
+   },
+   "url": "https://kuurenu.github.io/pelican-bike-astra63/",
+   "post": null,
+   "source": "https://github.com/kuurenu/pelican-bike-astra63",
+   "creator": {
+    "name": "kuurenu",
+    "url": "https://github.com/kuurenu"
+   },
+   "tags": [
+    "Three.js",
+    "PLATEAU"
+   ],
+   "preview": "assets/previews/pelican-post.webp",
+   "preview_kind": "still",
+   "date": "2026-12-12",
+   "live": "https://kuurenu.github.io/pelican-bike-astra63/"
+  },
+  {
+   "id": "windart",
+   "category": "worlds",
+   "featured": false,
+   "title": {
+    "en": "WindArt — fifteen interactive browser pieces",
+    "zh": "WindArt — 十五件浏览器互动作品"
+   },
+   "note": {
+    "en": "A collection rather than a single demo: throw pots, lay rails on an island, race the coast at sunset and mail a flower as a postcard.",
+    "zh": "不是单个 Demo，而是合集：拉坯烧陶、给小岛铺轨道、沿海岸追落日，还能把花做成有声明信片寄出。"
+   },
+   "url": "https://tingfeng347.github.io/windart/",
+   "post": null,
+   "source": "https://github.com/tingfeng347/windart",
+   "creator": {
+    "name": "tingfeng347",
+    "url": "https://github.com/tingfeng347"
+   },
+   "tags": [
+    "Three.js",
+    "Collection"
+   ],
+   "preview": "assets/previews/windart.webp",
+   "preview_kind": "still",
+   "date": "2026-12-12",
+   "live": "https://tingfeng347.github.io/windart/"
+  },
+  {
+   "id": "sutro-baths",
+   "category": "modeling",
+   "featured": true,
+   "title": {
+    "en": "The Sutro Baths, rebuilt in Blender",
+    "zh": "用 Blender 复活苏特罗浴场"
+   },
+   "note": {
+    "en": "San Francisco's 1966-loss landmark reconstructed from historic plans and hundreds of photos, then filmed in a 60-second 4K flythrough.",
+    "zh": "1966 年焚毁的旧金山地标，靠历史平面图与数百张老照片 1:1 重建，再以 60 秒 4K 镜头拍出。"
+   },
+   "url": "https://x.com/sharifshameem/status/2131470229683548483",
+   "post": "https://x.com/sharifshameem/status/2131470229683548483",
+   "creator": {
+    "name": "sharifshameem",
+    "url": "https://x.com/sharifshameem"
+   },
+   "tags": [
+    "Blender",
+    "4K"
+   ],
+   "preview": "assets/previews/sutro-baths.gif",
+   "preview_kind": "gif",
+   "date": "2026-12-11",
+   "live": null,
+   "stats": {
+    "views": 1430000,
+    "likes": 11200
+   }
+  },
+  {
+   "id": "crystal-palace",
+   "category": "modeling",
+   "featured": false,
+   "title": {
+    "en": "London's lost Crystal Palace, rebuilt in Blender",
+    "zh": "伦敦消失的水晶宫，用 Blender 重建"
+   },
+   "note": {
+    "en": "The 1936-loss glass hall rebuilt from archival references, with the iron-and-glass structure readable at full scale.",
+    "zh": "1936 年毁于火灾的玻璃宫，依据档案资料重建，铁与玻璃的结构在远景里依然清晰。"
+   },
+   "url": "https://x.com/Dimillian/status/2131468152685121921",
+   "post": "https://x.com/Dimillian/status/2131468152685121921",
+   "creator": {
+    "name": "Dimillian",
+    "url": "https://x.com/Dimillian"
+   },
+   "tags": [
+    "Blender"
+   ],
+   "preview": "assets/previews/crystal-palace.gif",
+   "preview_kind": "gif",
+   "date": "2026-12-11",
+   "live": null,
+   "stats": null
+  },
+  {
+   "id": "haiyantang",
+   "category": "modeling",
+   "featured": false,
+   "title": {
+    "en": "Old Summer Palace's zodiac water clock, rebuilt in Blender",
+    "zh": "圆明园海晏堂十二生肖水力钟，Blender 重建"
+   },
+   "note": {
+    "en": "Haiyantang and its zodiac fountain heads rebuilt with the masonry, bronze and waterworks in place.",
+    "zh": "海晏堂与十二兽首喷泉，连同石作、铜件与水法一起还原。"
+   },
+   "url": "https://x.com/nicekate8888/status/2131605609774793036",
+   "post": "https://x.com/nicekate8888/status/2131605609774793036",
+   "creator": {
+    "name": "nicekate8888",
+    "url": "https://x.com/nicekate8888"
+   },
+   "tags": [
+    "Blender"
+   ],
+   "preview": "assets/previews/haiyantang.gif",
+   "preview_kind": "gif",
+   "date": "2026-12-12",
+   "live": null,
+   "stats": null
+  },
+  {
+   "id": "granary-whale",
+   "category": "modeling",
+   "featured": false,
+   "title": {
+    "en": "London's Granary Square with a whale leaping from the fountains",
+    "zh": "伦敦谷仓广场，鲸鱼跃出喷泉"
+   },
+   "note": {
+    "en": "A real London square rebuilt in 3D, then interrupted by a glowing whale breaching out of the water feature.",
+    "zh": "真实的伦敦广场被 3D 重建，然后一条发光的鲸鱼从水景里跃出。"
+   },
+   "url": "https://x.com/SamuelAlbanie/status/2131538096718332321",
+   "post": "https://x.com/SamuelAlbanie/status/2131538096718332321",
+   "creator": {
+    "name": "SamuelAlbanie",
+    "url": "https://x.com/SamuelAlbanie"
+   },
+   "tags": [
+    "Three.js"
+   ],
+   "preview": "assets/previews/granary-whale.gif",
+   "preview_kind": "gif",
+   "date": "2026-12-12",
+   "live": null,
+   "stats": null
+  },
+  {
+   "id": "tourbillon",
+   "category": "modeling",
+   "featured": false,
+   "title": {
+    "en": "A 3D tourbillon watch that comes apart into rings and gears",
+    "zh": "三维陀飞轮腕表，拆解成环与齿轮"
+   },
+   "note": {
+    "en": "An exploded-view watch movement: case, dial, tourbillon cage and gear train separated and reassembled in motion.",
+    "zh": "爆炸视图下的机械机芯：表壳、表盘、陀飞轮框架与轮系分离再合拢。"
+   },
+   "url": "https://x.com/Maidaboii/status/2131640162723532981",
+   "post": "https://x.com/Maidaboii/status/2131640162723532981",
+   "creator": {
+    "name": "Maidaboii",
+    "url": "https://x.com/Maidaboii"
+   },
+   "tags": [
+    "CAD",
+    "3D"
+   ],
+   "preview": "assets/previews/tourbillon.gif",
+   "preview_kind": "gif",
+   "date": "2026-12-12",
+   "live": null,
+   "stats": null
+  },
+  {
+   "id": "brass-orrery",
+   "category": "modeling",
+   "featured": false,
+   "title": {
+    "en": "A working brass orrery turned by gears",
+    "zh": "黄铜太阳系仪，齿轮驱动运转"
+   },
+   "note": {
+    "en": "A clockwork solar system with meshing gears, arms and planets, lit like a museum object.",
+    "zh": "齿轮啮合驱动的机械太阳系，支架与行星联动，灯光像博物馆藏品。"
+   },
+   "url": "https://x.com/amypretzel/status/2131640382660427815",
+   "post": "https://x.com/amypretzel/status/2131640382660427815",
+   "creator": {
+    "name": "amypretzel",
+    "url": "https://x.com/amypretzel"
+   },
+   "tags": [
+    "Blender",
+    "Mechanism"
+   ],
+   "preview": "assets/previews/brass-orrery.gif",
+   "preview_kind": "gif",
+   "date": "2026-12-12",
+   "live": null,
+   "stats": null
+  },
+  {
+   "id": "mech-spider",
+   "category": "modeling",
+   "featured": false,
+   "title": {
+    "en": "A mechanical spider from a single image, in 15 minutes",
+    "zh": "一张图、15 分钟，做出机械蜘蛛"
+   },
+   "note": {
+    "en": "Legs, joints and shell are modelled and rigged from one reference image, then animated walking.",
+    "zh": "从一张参考图完成腿、关节与外壳的建模绑定，并让它走起来。"
+   },
+   "url": "https://x.com/OdinLovis/status/2131501535536582760",
+   "post": "https://x.com/OdinLovis/status/2131501535536582760",
+   "creator": {
+    "name": "OdinLovis",
+    "url": "https://x.com/OdinLovis"
+   },
+   "tags": [
+    "Blender",
+    "Rigging"
+   ],
+   "preview": "assets/previews/mech-spider.gif",
+   "preview_kind": "gif",
+   "date": "2026-12-12",
+   "live": null,
+   "stats": null
+  },
+  {
+   "id": "gilded-tide",
+   "category": "modeling",
+   "featured": false,
+   "title": {
+    "en": "The Gilded Tide — a pirate ship sealed in a glass bottle",
+    "zh": "The Gilded Tide — 封在玻璃瓶里的海盗船"
+   },
+   "note": {
+    "en": "Ship, lighthouse and reef composed inside a bottle with glass refraction and a tiny sea.",
+    "zh": "海盗船、灯塔与礁石被封进玻璃瓶，瓶身折射和微缩海面都做了出来。"
+   },
+   "url": "https://x.com/N1njaCodex/status/2131540678094061802",
+   "post": "https://x.com/N1njaCodex/status/2131540678094061802",
+   "creator": {
+    "name": "N1njaCodex",
+    "url": "https://x.com/N1njaCodex"
+   },
+   "tags": [
+    "Blender",
+    "Glass"
+   ],
+   "preview": "assets/previews/gilded-tide.gif",
+   "preview_kind": "gif",
+   "date": "2026-12-12",
+   "live": null,
+   "stats": null
+  },
+  {
+   "id": "living-trees",
+   "category": "modeling",
+   "featured": false,
+   "title": {
+    "en": "Living Trees — 42,438 leaves bending in the wind",
+    "zh": "Living Trees — 42438 片叶子在风里弯曲"
+   },
+   "note": {
+    "en": "A maple built to stress-test foliage: tens of thousands of leaves reacting to light and strong wind.",
+    "zh": "为测试植被表现而生的枫树：数万片叶子对光照与强风做出反应。"
+   },
+   "url": "https://x.com/OdinLovis/status/2131543913840459934",
+   "post": "https://x.com/OdinLovis/status/2131543913840459934",
+   "creator": {
+    "name": "OdinLovis",
+    "url": "https://x.com/OdinLovis"
+   },
+   "tags": [
+    "Three.js",
+    "Foliage"
+   ],
+   "preview": "assets/previews/living-trees.gif",
+   "preview_kind": "gif",
+   "date": "2026-12-12",
+   "live": null,
+   "stats": null
+  },
+  {
+   "id": "kowloon",
+   "category": "modeling",
+   "featured": false,
+   "title": {
+    "en": "Kowloon Walled City, rebuilt from archival photos",
+    "zh": "九龙城寨，依据档案照片重建"
+   },
+   "note": {
+    "en": "The 1994-demolished density rebuilt in Blender from archival photography, alley by alley.",
+    "zh": "1994 年拆除的高密度城寨，靠档案照片一条巷一条巷地重建。"
+   },
+   "url": "https://x.com/pourteaux/status/2131530787300180040",
+   "post": "https://x.com/pourteaux/status/2131530787300180040",
+   "creator": {
+    "name": "pourteaux",
+    "url": "https://x.com/pourteaux"
+   },
+   "tags": [
+    "Blender"
+   ],
+   "preview": "assets/previews/kowloon.gif",
+   "preview_kind": "gif",
+   "date": "2026-12-12",
+   "live": null,
+   "stats": null
+  },
+  {
+   "id": "model-arena",
+   "category": "modeling",
+   "featured": false,
+   "title": {
+    "en": "Model Arena EP01 — a GPT-6.3 Astra 3D showcase",
+    "zh": "Model Arena EP01 — GPT-6.3 Astra 3D 作品展"
+   },
+   "note": {
+    "en": "Ten themed 3D builds in one interactive gallery, from a clay bakery and a Van Gogh world to an ink waterfall and a low-poly planet.",
+    "zh": "一个交互式展厅里的十个主题 3D 作品：黏土面包房、梵高世界、水墨瀑布、低多边形星球等。"
+   },
+   "url": "https://github.com/Cooper-X-Oak/model-arena-ep01",
+   "post": null,
+   "source": "https://github.com/Cooper-X-Oak/model-arena-ep01",
+   "creator": {
+    "name": "Cooper-X-Oak",
+    "url": "https://github.com/Cooper-X-Oak"
+   },
+   "tags": [
+    "Blender",
+    "Gallery"
+   ],
+   "preview": "assets/previews/model-arena.webp",
+   "preview_kind": "still",
+   "date": "2026-12-12",
+   "live": null
+  },
+  {
+   "id": "aftershock",
+   "category": "games",
+   "featured": true,
+   "title": {
+    "en": "Aftershock — a city destruction game from one prompt",
+    "zh": "Aftershock — 一句提示词做出的城市破坏游戏"
+   },
+   "note": {
+    "en": "Drive through a city and take it apart: buildings collapse in chunks, traffic and debris react, all in one generated pass.",
+    "zh": "开车冲进城市把它拆掉：建筑成块坍塌，车流与碎片都有反馈，一次生成完成。"
+   },
+   "url": "https://x.com/mattshumer_/status/2131474253505573013",
+   "post": "https://x.com/mattshumer_/status/2131474253505573013",
+   "creator": {
+    "name": "mattshumer_",
+    "url": "https://x.com/mattshumer_"
+   },
+   "tags": [
+    "Web game",
+    "Destruction"
+   ],
+   "preview": "assets/previews/aftershock.gif",
+   "preview_kind": "gif",
+   "date": "2026-12-12",
+   "live": null,
+   "stats": {
+    "views": 2820000,
+    "likes": 13600
+   }
+  },
+  {
+   "id": "fruit-blade",
+   "category": "games",
+   "featured": true,
+   "title": {
+    "en": "Fruit Blade 3.0 — slice fruit on a rainy mountain pass",
+    "zh": "Fruit Blade 3.0 — 雨夜山道上的切水果"
+   },
+   "note": {
+    "en": "An endless first-person arcade game on Route 217: light six lanterns in one run, watch the road, and free-roam when you want the scenery.",
+    "zh": "217 号国道上的无尽第一人称街机：一局点亮六盏灯笼，注意路况；想只看风景就切自由漫游。"
+   },
+   "url": "https://asv3nd3r.github.io/fruit-blade/",
+   "post": null,
+   "source": "https://github.com/asv3nd3r/fruit-blade",
+   "creator": {
+    "name": "asv3nd3r",
+    "url": "https://github.com/asv3nd3r"
+   },
+   "tags": [
+    "Three.js",
+    "WebGL2",
+    "Game"
+   ],
+   "preview": "assets/previews/fruit-blade.webp",
+   "preview_kind": "still",
+   "date": "2026-12-12",
+   "live": "https://asv3nd3r.github.io/fruit-blade/"
+  },
+  {
+   "id": "slopwater",
+   "category": "games",
+   "featured": false,
+   "title": {
+    "en": "Slopwater — an underwater browser game",
+    "zh": "Slopwater — 水下浏览器游戏"
+   },
+   "note": {
+    "en": "A playable underwater world with its own creature set and movement, built as a full game rather than a demo.",
+    "zh": "一个完整可玩的水下世界，有自己的生物与移动手感，而不是一段演示。"
+   },
+   "url": "https://x.com/theo/status/2131472985521607127",
+   "post": "https://x.com/theo/status/2131472985521607127",
+   "creator": {
+    "name": "theo",
+    "url": "https://x.com/theo"
+   },
+   "tags": [
+    "Three.js",
+    "Game"
+   ],
+   "preview": "assets/previews/slopwater.gif",
+   "preview_kind": "gif",
+   "date": "2026-12-12",
+   "live": null,
+   "stats": {
+    "views": 674000,
+    "likes": 8200
+   }
+  },
+  {
+   "id": "zombie-city",
+   "category": "games",
+   "featured": false,
+   "title": {
+    "en": "A zombie shooter in a burning, storm-lashed European city",
+    "zh": "燃烧的欧洲城市里的僵尸射击游戏"
+   },
+   "note": {
+    "en": "Every model was built in Blender, then wired into a Three.js shooter with fire, rain and a playable loop.",
+    "zh": "所有模型先在 Blender 里建好，再接进 Three.js 射击游戏：火焰、暴雨和完整玩法循环。"
+   },
+   "url": "https://x.com/TokenGremlin/status/2131546330287784256",
+   "post": "https://x.com/TokenGremlin/status/2131546330287784256",
+   "creator": {
+    "name": "TokenGremlin",
+    "url": "https://x.com/TokenGremlin"
+   },
+   "tags": [
+    "Blender",
+    "Three.js"
+   ],
+   "preview": "assets/previews/zombie-city.gif",
+   "preview_kind": "gif",
+   "date": "2026-12-12",
+   "live": null,
+   "stats": {
+    "views": 1130000,
+    "likes": 6800
+   }
+  },
+  {
+   "id": "sunflower-ride",
+   "category": "games",
+   "featured": false,
+   "title": {
+    "en": "Cycling past sunflower fields and windmills, in one HTML file",
+    "zh": "一个 HTML 文件里的向日葵花田骑行"
+   },
+   "note": {
+    "en": "A whole 3D world in a single HTML file: country road, sunflowers, windmills and a bike you actually steer.",
+    "zh": "一个 HTML 文件装下整个世界：乡间公路、向日葵、风车，以及真的能操控的自行车。"
+   },
+   "url": "https://x.com/TokenGremlin/status/2131553197080576035",
+   "post": "https://x.com/TokenGremlin/status/2131553197080576035",
+   "creator": {
+    "name": "TokenGremlin",
+    "url": "https://x.com/TokenGremlin"
+   },
+   "tags": [
+    "Three.js",
+    "One file"
+   ],
+   "preview": "assets/previews/sunflower-ride.gif",
+   "preview_kind": "gif",
+   "date": "2026-12-12",
+   "live": null,
+   "stats": {
+    "views": 476000,
+    "likes": 6500
+   }
+  },
+  {
+   "id": "aquarium-sim",
+   "category": "games",
+   "featured": false,
+   "title": {
+    "en": "A 3D aquarium simulation game",
+    "zh": "3D 水族箱模拟游戏"
+   },
+   "note": {
+    "en": "A tank you can populate and watch, with fish behaviour, glass refraction and a playable economy loop.",
+    "zh": "可以布置和观赏的鱼缸：鱼类行为、玻璃折射与可玩的经营循环。"
+   },
+   "url": "https://x.com/DeryaTR_/status/2131476340490580220",
+   "post": "https://x.com/DeryaTR_/status/2131476340490580220",
+   "creator": {
+    "name": "DeryaTR_",
+    "url": "https://x.com/DeryaTR_"
+   },
+   "tags": [
+    "Simulation",
+    "3D"
+   ],
+   "preview": "assets/previews/aquarium-sim.gif",
+   "preview_kind": "gif",
+   "date": "2026-12-12",
+   "live": null,
+   "stats": {
+    "views": 10400,
+    "likes": 175
+   }
+  },
+  {
+   "id": "cyberpunk-platformer",
+   "category": "games",
+   "featured": false,
+   "title": {
+    "en": "A cyberpunk platformer with neon depth",
+    "zh": "赛博朋克平台跳跃游戏"
+   },
+   "note": {
+    "en": "Parallax neon streets, animated hazards and a playable character, all authored as a compact browser build.",
+    "zh": "霓虹视差街景、动态机关与可操作角色，压成一个轻量的浏览器游戏。"
+   },
+   "url": "https://x.com/DeryaTR_/status/2131489960997916872",
+   "post": "https://x.com/DeryaTR_/status/2131489960997916872",
+   "creator": {
+    "name": "DeryaTR_",
+    "url": "https://x.com/DeryaTR_"
+   },
+   "tags": [
+    "Three.js"
+   ],
+   "preview": "assets/previews/cyberpunk-platformer.gif",
+   "preview_kind": "gif",
+   "date": "2026-12-12",
+   "live": null,
+   "stats": {
+    "views": 9900,
+    "likes": 143
+   }
+  },
+  {
+   "id": "foray-mmo",
+   "category": "games",
+   "featured": false,
+   "title": {
+    "en": "Foray — a PvP MMO in the browser",
+    "zh": "Foray — 浏览器里的 PvP MMO"
+   },
+   "note": {
+    "en": "A persistent multiplayer world where loot is only yours once you extract, built on a generated 3D map.",
+    "zh": "持续在线的多人世界，带着战利品成功撤离才算真正拥有，地图由 3D 生成。"
+   },
+   "url": "https://x.com/0xPajke/status/2131524096257085853",
+   "post": "https://x.com/0xPajke/status/2131524096257085853",
+   "creator": {
+    "name": "0xPajke",
+    "url": "https://x.com/0xPajke"
+   },
+   "tags": [
+    "Multiplayer",
+    "3D"
+   ],
+   "preview": "assets/previews/foray-mmo.gif",
+   "preview_kind": "gif",
+   "date": "2026-12-12",
+   "live": null,
+   "stats": {
+    "views": 1600,
+    "likes": 32
+   }
+  },
+  {
+   "id": "cat-simulator",
+   "category": "games",
+   "featured": false,
+   "title": {
+    "en": "An open-world cat simulator, built in an hour",
+    "zh": "一小时做出的开放世界猫咪模拟器"
+   },
+   "note": {
+    "en": "Roofs, alleys and a playable cat with jumping and climbing, assembled in a single hour-long session.",
+    "zh": "屋顶、巷子与可跳跃攀爬的猫，在一个小时的会话里完成。"
+   },
+   "url": "https://x.com/BLCNYY/status/2131511491702518091",
+   "post": "https://x.com/BLCNYY/status/2131511491702518091",
+   "creator": {
+    "name": "BLCNYY",
+    "url": "https://x.com/BLCNYY"
+   },
+   "tags": [
+    "Three.js"
+   ],
+   "preview": "assets/previews/cat-simulator.gif",
+   "preview_kind": "gif",
+   "date": "2026-12-12",
+   "live": null,
+   "stats": null
+  },
+  {
+   "id": "bee-flight",
+   "category": "games",
+   "featured": false,
+   "title": {
+    "en": "A bee flight simulator through a meadow, made in 10 minutes",
+    "zh": "10 分钟做出的草甸蜜蜂飞行模拟"
+   },
+   "note": {
+    "en": "A tiny flight model through flowers, with pollen, wind and a soft macro-photography look.",
+    "zh": "穿过花丛的微型飞行模型，带花粉、风感与微距摄影式的景深。"
+   },
+   "url": "https://x.com/vi4m/status/2131500383638012031",
+   "post": "https://x.com/vi4m/status/2131500383638012031",
+   "creator": {
+    "name": "vi4m",
+    "url": "https://x.com/vi4m"
+   },
+   "tags": [
+    "Three.js"
+   ],
+   "preview": "assets/previews/bee-flight.gif",
+   "preview_kind": "gif",
+   "date": "2026-12-12",
+   "live": null,
+   "stats": null
+  },
+  {
+   "id": "black-tide",
+   "category": "games",
+   "featured": false,
+   "title": {
+    "en": "Black Tide — a pirate cannon battle on open water",
+    "zh": "Black Tide — 开阔海面上的海盗炮战"
+   },
+   "note": {
+    "en": "Ship handling, broadsides and splashing cannonballs on a rolling sea, all in Three.js.",
+    "zh": "起伏海面上的船只操控、舷炮齐射与水花，全部用 Three.js 完成。"
+   },
+   "url": "https://x.com/akakuma0219/status/2131561938668945746",
+   "post": "https://x.com/akakuma0219/status/2131561938668945746",
+   "creator": {
+    "name": "akakuma0219",
+    "url": "https://x.com/akakuma0219"
+   },
+   "tags": [
+    "Three.js",
+    "Ocean"
+   ],
+   "preview": "assets/previews/black-tide.gif",
+   "preview_kind": "gif",
+   "date": "2026-12-12",
+   "live": null,
+   "stats": null
+  },
+  {
+   "id": "riptide-pinball",
+   "category": "games",
+   "featured": false,
+   "title": {
+    "en": "Riptide Pinball — a deep-sea 3D pinball table",
+    "zh": "Riptide Pinball — 深海主题 3D 弹珠台"
+   },
+   "note": {
+    "en": "A full Three.js pinball game: multiball, skill shots, ramp jackpots and an offline build, with a recorded gameplay reel.",
+    "zh": "完整的 Three.js 弹珠游戏：多球、技巧射击、坡道大奖与离线版本，附实机录屏。"
+   },
+   "url": "https://github.com/Ixe1/3d-pinball-gpt-astra-6-3",
+   "post": null,
+   "source": "https://github.com/Ixe1/3d-pinball-gpt-astra-6-3",
+   "creator": {
+    "name": "Ixe1",
+    "url": "https://github.com/Ixe1"
+   },
+   "tags": [
+    "Three.js",
+    "Game"
+   ],
+   "preview": "assets/previews/riptide-pinball.gif",
+   "preview_kind": "gif",
+   "date": "2026-12-12",
+   "live": null
+  },
+  {
+   "id": "rushbreak",
+   "category": "games",
+   "featured": false,
+   "title": {
+    "en": "Rushbreak — a Street Fighter-style fighter in one HTML file",
+    "zh": "Rushbreak — 一个 HTML 文件的街霸式格斗游戏"
+   },
+   "note": {
+    "en": "One prompt, one self-contained HTML file: two-player and VS CPU matches, specials, supers and gamepad support.",
+    "zh": "一句提示词、一个自包含 HTML：双人对战与打 CPU、必杀与超必杀，支持手柄。"
+   },
+   "url": "https://github.com/Kazuka23/rush-break",
+   "post": null,
+   "source": "https://github.com/Kazuka23/rush-break",
+   "creator": {
+    "name": "Kazuka23",
+    "url": "https://github.com/Kazuka23"
+   },
+   "tags": [
+    "One file",
+    "Fighting"
+   ],
+   "preview": "assets/previews/rushbreak.webp",
+   "preview_kind": "still",
+   "date": "2026-12-12",
+   "live": null
+  },
+  {
+   "id": "astra-dragon",
+   "category": "games",
+   "featured": false,
+   "title": {
+    "en": "Astra Dragon Explorer — five procedural scenes",
+    "zh": "Astra Dragon Explorer — 五个程序化场景"
+   },
+   "note": {
+    "en": "A pure Three.js dragon with iridescent scales and five explorable scenes, from a night lake to a bioluminescent ocean and a volcanic cavern.",
+    "zh": "纯 Three.js 的东方龙，鳞片带虹彩；夜湖、浮岛、荧光海、火山洞与宇宙五个可探索场景。"
+   },
+   "url": "https://thewason3.github.io/AstraDragonExplorer/",
+   "post": null,
+   "source": "https://github.com/thewason3/AstraDragonExplorer",
+   "creator": {
+    "name": "thewason3",
+    "url": "https://github.com/thewason3"
+   },
+   "tags": [
+    "Three.js",
+    "Procedural"
+   ],
+   "preview": "assets/previews/astra-dragon.webp",
+   "preview_kind": "still",
+   "date": "2026-12-12",
+   "live": "https://thewason3.github.io/AstraDragonExplorer/"
+  },
+  {
+   "id": "skyfire",
+   "category": "films",
+   "featured": true,
+   "title": {
+    "en": "SkyFire Descent — a 2-minute dragon flight in pure code",
+    "zh": "SkyFire Descent — 纯代码的 2 分钟巨龙飞行"
+   },
+   "note": {
+    "en": "Eight continuous takes, 7,200 frames at 4K60, 61,027 building instances and a soundtrack synthesized in JavaScript. 94 MB film, no imported assets.",
+    "zh": "八个连续镜头、7200 帧 4K60、61027 个建筑实例，连配乐都用 JavaScript 合成；94MB 成片，无任何导入素材。"
+   },
+   "url": "https://github.com/grandvisionsai/SkyFire-Descent-Astra",
+   "post": null,
+   "source": "https://github.com/grandvisionsai/SkyFire-Descent-Astra",
+   "creator": {
+    "name": "grandvisionsai",
+    "url": "https://github.com/grandvisionsai"
+   },
+   "tags": [
+    "Three.js",
+    "4K60",
+    "Procedural"
+   ],
+   "preview": "assets/previews/skyfire.gif",
+   "preview_kind": "gif",
+   "date": "2026-12-12",
+   "live": null
+  },
+  {
+   "id": "first-light",
+   "category": "films",
+   "featured": true,
+   "title": {
+    "en": "First Light — a 3D shan-shui film written in code",
+    "zh": "山河初照 — 全代码生成的 3D 青绿山水短片"
+   },
+   "note": {
+    "en": "Procedural Blender modelling plus a native Apple Metal renderer; no AI video model involved. The repo keeps the prompts, modelling scripts and renderer source.",
+    "zh": "Blender 程序化建模加原生 Apple Metal 渲染器，没有使用 AI 视频模型；仓库保留了提示词、建模脚本与渲染器源码。"
+   },
+   "url": "https://github.com/violet-go/mineral-peaks",
+   "post": null,
+   "source": "https://github.com/violet-go/mineral-peaks",
+   "creator": {
+    "name": "violet-go",
+    "url": "https://github.com/violet-go"
+   },
+   "tags": [
+    "Blender",
+    "Metal",
+    "Code render"
+   ],
+   "preview": "assets/previews/first-light.webp",
+   "preview_kind": "still",
+   "date": "2026-12-12",
+   "live": null
+  },
+  {
+   "id": "xiaoyaoyou",
+   "category": "films",
+   "featured": false,
+   "title": {
+    "en": "Zhuangzi's Xiaoyaoyou, rendered entirely in code",
+    "zh": "庄子《逍遥游》，全片代码渲染"
+   },
+   "note": {
+    "en": "A 28-minute attempt at the Zhuangzi classic, with every shot rendered from original code instead of video models.",
+    "zh": "围绕《逍遥游》做了 28 分钟：每个镜头都由原创代码渲染，没有用视频生成模型。"
+   },
+   "url": "https://x.com/lanshu/status/2131498828822085869",
+   "post": "https://x.com/lanshu/status/2131498828822085869",
+   "creator": {
+    "name": "lanshu",
+    "url": "https://x.com/lanshu"
+   },
+   "tags": [
+    "Code render"
+   ],
+   "preview": "assets/previews/xiaoyaoyou.gif",
+   "preview_kind": "gif",
+   "date": "2026-12-12",
+   "live": null,
+   "stats": {
+    "views": 82800,
+    "likes": 591
+   }
+  },
+  {
+   "id": "claymation",
+   "category": "films",
+   "featured": false,
+   "title": {
+    "en": "A stop-motion-style Christmas, made headless in Blender",
+    "zh": "定格动画质感的圣诞节，Blender 无头渲染"
+   },
+   "note": {
+    "en": "Clay characters, miniature sets and a warm stop-motion rhythm produced without opening the Blender UI.",
+    "zh": "黏土角色、微缩布景与定格动画的节奏，全程无头调用 Blender 完成。"
+   },
+   "url": "https://x.com/ChrisGPT/status/2131497771006046484",
+   "post": "https://x.com/ChrisGPT/status/2131497771006046484",
+   "creator": {
+    "name": "ChrisGPT",
+    "url": "https://x.com/ChrisGPT"
+   },
+   "tags": [
+    "Blender",
+    "Stop motion"
+   ],
+   "preview": "assets/previews/claymation.gif",
+   "preview_kind": "gif",
+   "date": "2026-12-12",
+   "live": null,
+   "stats": {
+    "views": 10700,
+    "likes": 218
+   }
+  },
+  {
+   "id": "big-bang",
+   "category": "films",
+   "featured": false,
+   "title": {
+    "en": "The Big Bang, rendered in CUDA by six sub-agents",
+    "zh": "六个子智能体用 CUDA 渲染的大爆炸"
+   },
+   "note": {
+    "en": "Six agents split the simulation and rendering work on a GPU; the result is a full cosmic sequence rather than a still.",
+    "zh": "六个智能体在 GPU 上分工模拟与渲染，产出完整的宇宙演化序列而不只是一张静帧。"
+   },
+   "url": "https://x.com/leodev/status/2131476360766075333",
+   "post": "https://x.com/leodev/status/2131476360766075333",
+   "creator": {
+    "name": "leodev",
+    "url": "https://x.com/leodev"
+   },
+   "tags": [
+    "CUDA",
+    "GPU"
+   ],
+   "preview": "assets/previews/big-bang.gif",
+   "preview_kind": "gif",
+   "date": "2026-12-12",
+   "live": null,
+   "stats": {
+    "views": 6600,
+    "likes": 165
+   }
+  },
+  {
+   "id": "storm-ship",
+   "category": "films",
+   "featured": false,
+   "title": {
+    "en": "An old sailing ship in a 23-second storm",
+    "zh": "23 秒的旧帆船风暴镜头"
+   },
+   "note": {
+    "en": "A single continuous Blender shot: ship, cliffs, rain and breaking water driven by one camera move.",
+    "zh": "一个连续的 Blender 长镜头：帆船、悬崖、暴雨与碎浪由同一条摄影机轨迹带动。"
+   },
+   "url": "https://x.com/0xDeniAi/status/2131534554733093182",
+   "post": "https://x.com/0xDeniAi/status/2131534554733093182",
+   "creator": {
+    "name": "0xDeniAi",
+    "url": "https://x.com/0xDeniAi"
+   },
+   "tags": [
+    "Blender",
+    "Cinematic"
+   ],
+   "preview": "assets/previews/storm-ship.gif",
+   "preview_kind": "gif",
+   "date": "2026-12-12",
+   "live": null,
+   "stats": null
+  },
+  {
+   "id": "anno-7777",
+   "category": "films",
+   "featured": false,
+   "title": {
+    "en": "ANNO 7777 — an eight-shot sci-fi film made in Codex",
+    "zh": "ANNO 7777 — Codex 里完成的八镜头科幻片"
+   },
+   "note": {
+    "en": "A 31-second film: camera, fleets, haze and titles generated in code over three Nano Banana 3 plates; the repo includes a re-title template.",
+    "zh": "31 秒科幻片：在三张 Nano Banana 3 底图上，用代码生成镜头、舰队、雾气与片名；仓库附可改标题的模板。"
+   },
+   "url": "https://github.com/flowith-ai/anno-7777",
+   "post": null,
+   "source": "https://github.com/flowith-ai/anno-7777",
+   "creator": {
+    "name": "flowith-ai",
+    "url": "https://github.com/flowith-ai"
+   },
+   "tags": [
+    "Code render",
+    "Sci-fi"
+   ],
+   "preview": "assets/previews/anno-7777.gif",
+   "preview_kind": "gif",
+   "date": "2026-12-12",
+   "live": null
+  },
+  {
+   "id": "beyond-infinity",
+   "category": "films",
+   "featured": false,
+   "title": {
+    "en": "Beyond Infinity — 45 seconds, 4K, one continuous shot",
+    "zh": "《无限之门》— 45 秒 4K 一镜到底"
+   },
+   "note": {
+    "en": "One prompt in persistent mode produced a 45-second 4K short, its score and source; the full 1080p cut is a free release download.",
+    "zh": "在持续模式下一次提示词产出 45 秒 4K 短片、配乐与源码；1080p 成片可在 Release 免费下载。"
+   },
+   "url": "https://github.com/zaizhi-1112/GPT-6.3Astra-Test",
+   "post": "https://x.com/zaizhi1112/status/2131717139270906227",
+   "source": "https://github.com/zaizhi-1112/GPT-6.3Astra-Test",
+   "creator": {
+    "name": "zaizhi1112",
+    "url": "https://x.com/zaizhi1112"
+   },
+   "tags": [
+    "4K",
+    "One shot",
+    "Persistent mode"
+   ],
+   "preview": "assets/previews/beyond-infinity.gif",
+   "preview_kind": "gif",
+   "date": "2026-12-12",
+   "live": null
+  },
+  {
+   "id": "bezier-poster",
+   "category": "graphics",
+   "featured": false,
+   "title": {
+    "en": "Bézier curves, explained as an animated poster",
+    "zh": "用动态海报讲清贝塞尔曲线"
+   },
+   "note": {
+    "en": "A visual explainer where control points, handles and the resulting curve move together in one composition.",
+    "zh": "把控制点、手柄与曲线放在同一画面里同步运动，一眼看懂贝塞尔曲线。"
+   },
+   "url": "https://x.com/0xfflock/status/2131511433167016234",
+   "post": "https://x.com/0xfflock/status/2131511433167016234",
+   "creator": {
+    "name": "0xfflock",
+    "url": "https://x.com/0xfflock"
+   },
+   "tags": [
+    "Explainer",
+    "Motion"
+   ],
+   "preview": "assets/previews/bezier-poster.gif",
+   "preview_kind": "gif",
+   "date": "2026-12-12",
+   "live": null,
+   "stats": {
+    "views": 5300,
+    "likes": 130
+   }
+  },
+  {
+   "id": "voxel-cat",
+   "category": "graphics",
+   "featured": false,
+   "title": {
+    "en": "22,222 voxel blocks morph from 猫 into CAT",
+    "zh": "22222 个体素方块从「猫」变形为 CAT"
+   },
+   "note": {
+    "en": "A typographic morph built from 22,222 blocks, with staggered timing so the character dissolves into letters.",
+    "zh": "22222 个方块组成的字体变形，错峰运动让汉字化开成字母。"
+   },
+   "url": "https://x.com/3DVR3/status/2131646734388642148",
+   "post": "https://x.com/3DVR3/status/2131646734388642148",
+   "creator": {
+    "name": "3DVR3",
+    "url": "https://x.com/3DVR3"
+   },
+   "tags": [
+    "Voxel",
+    "Motion"
+   ],
+   "preview": "assets/previews/voxel-cat.gif",
+   "preview_kind": "gif",
+   "date": "2026-12-12",
+   "live": null,
+   "stats": null
+  },
+  {
+   "id": "pelican-illusion",
+   "category": "graphics",
+   "featured": false,
+   "title": {
+    "en": "An optical illusion: pause, and the cycling pelican disappears",
+    "zh": "视错觉：暂停时，骑车的鹈鹕消失了"
+   },
+   "note": {
+    "en": "A motion-only image: the pelican exists while the frame moves and vanishes the moment you pause it.",
+    "zh": "只在运动时成立的图像：播放时鹈鹕存在，一暂停就消失。"
+   },
+   "url": "https://x.com/chetaslua/status/2131480885203710069",
+   "post": "https://x.com/chetaslua/status/2131480885203710069",
+   "creator": {
+    "name": "chetaslua",
+    "url": "https://x.com/chetaslua"
+   },
+   "tags": [
+    "Optical illusion"
+   ],
+   "preview": "assets/previews/pelican-illusion.gif",
+   "preview_kind": "gif",
+   "date": "2026-12-12",
+   "live": null,
+   "stats": null
+  },
+  {
+   "id": "letter-face",
+   "category": "graphics",
+   "featured": false,
+   "title": {
+    "en": "100,000 letters form a face, then dissolve into a skull",
+    "zh": "十万个字母组成人脸，再散成骷髅"
+   },
+   "note": {
+    "en": "Typographic point-cloud rendering: letters act as particles, forming and dissolving two portraits.",
+    "zh": "字体点云渲染：字母作为粒子，先聚成人脸，再散成骷髅。"
+   },
+   "url": "https://x.com/gadi_neelesh/status/2131710842773307445",
+   "post": "https://x.com/gadi_neelesh/status/2131710842773307445",
+   "creator": {
+    "name": "gadi_neelesh",
+    "url": "https://x.com/gadi_neelesh"
+   },
+   "tags": [
+    "Typography",
+    "Particles"
+   ],
+   "preview": "assets/previews/letter-face.gif",
+   "preview_kind": "gif",
+   "date": "2026-12-12",
+   "live": null,
+   "stats": null
+  },
+  {
+   "id": "light-bird",
+   "category": "graphics",
+   "featured": false,
+   "title": {
+    "en": "A bird drawn in threads of light",
+    "zh": "用光丝画出的鸟"
+   },
+   "note": {
+    "en": "Thousands of glowing line segments trace a bird in motion, closer to light painting than 3D animation.",
+    "zh": "数千条发光线段勾勒出飞鸟，更像光绘而不是传统 3D 动画。"
+   },
+   "url": "https://x.com/sound4movement/status/2131474322871255285",
+   "post": "https://x.com/sound4movement/status/2131474322871255285",
+   "creator": {
+    "name": "sound4movement",
+    "url": "https://x.com/sound4movement"
+   },
+   "tags": [
+    "Line art",
+    "Motion"
+   ],
+   "preview": "assets/previews/light-bird.gif",
+   "preview_kind": "gif",
+   "date": "2026-12-12",
+   "live": null,
+   "stats": null
+  },
+  {
+   "id": "sardines",
+   "category": "graphics",
+   "featured": false,
+   "title": {
+    "en": "40,000 sardines swirling underwater at 144 fps",
+    "zh": "四万条沙丁鱼在水下盘旋，144fps"
+   },
+   "note": {
+    "en": "A GPU-driven schooling simulation at 4K, with each fish reacting to its neighbours instead of following a path.",
+    "zh": "4K 下的 GPU 鱼群模拟，每条鱼都对邻居做出反应，而不是沿预设路径游动。"
+   },
+   "url": "https://x.com/nachat_dayo/status/2131649269908300210",
+   "post": "https://x.com/nachat_dayo/status/2131649269908300210",
+   "creator": {
+    "name": "nachat_dayo",
+    "url": "https://x.com/nachat_dayo"
+   },
+   "tags": [
+    "WebGPU",
+    "Simulation"
+   ],
+   "preview": "assets/previews/sardines.gif",
+   "preview_kind": "gif",
+   "date": "2026-12-12",
+   "live": null,
+   "stats": null
+  },
+  {
+   "id": "plant-generator",
+   "category": "graphics",
+   "featured": false,
+   "title": {
+    "en": "An open-source plant generator: 131 species, 100,000 plants",
+    "zh": "开源植物生成器：131 个物种、十万株森林"
+   },
+   "note": {
+    "en": "A Three.js library for procedural vegetation, demonstrated with a forest of up to 100,000 instanced plants.",
+    "zh": "Three.js 程序化植被库，演示场景里可以铺到十万株实例化植物。"
+   },
+   "url": "https://x.com/SamGCoder/status/2131571758138605893",
+   "post": "https://x.com/SamGCoder/status/2131571758138605893",
+   "creator": {
+    "name": "SamGCoder",
+    "url": "https://x.com/SamGCoder"
+   },
+   "tags": [
+    "Three.js",
+    "Open source"
+   ],
+   "preview": "assets/previews/plant-generator.gif",
+   "preview_kind": "gif",
+   "date": "2026-12-12",
+   "live": null,
+   "stats": null
+  },
+  {
+   "id": "code-hand",
+   "category": "graphics",
+   "featured": false,
+   "title": {
+    "en": "A human hand modelled only in code",
+    "zh": "完全用代码建模的人手"
+   },
+   "note": {
+    "en": "No sculpting and no scan: the hand is generated from geometry and shading code, matched to a video of the author’s own hand.",
+    "zh": "没有雕刻也没有扫描：手由几何与着色代码生成，对着作者自己的手部视频校准。"
+   },
+   "url": "https://x.com/korodesign/status/2131615964735348974",
+   "post": "https://x.com/korodesign/status/2131615964735348974",
+   "creator": {
+    "name": "korodesign",
+    "url": "https://x.com/korodesign"
+   },
+   "tags": [
+    "Three.js",
+    "Anatomy"
+   ],
+   "preview": "assets/previews/code-hand.gif",
+   "preview_kind": "gif",
+   "date": "2026-12-12",
+   "live": null,
+   "stats": null
+  },
+  {
+   "id": "storm-shader",
+   "category": "graphics",
+   "featured": false,
+   "title": {
+    "en": "Neo-gothic towers half drowned in a shader storm",
+    "zh": "被着色器风暴淹没的新哥特塔楼"
+   },
+   "note": {
+    "en": "A shader-first scene: huge waves, spray and stone towers built from noise fields rather than modelled assets.",
+    "zh": "以着色器为核心的场景：巨浪、水雾与石塔都由噪声场生成，而不是建模资产。"
+   },
+   "url": "https://x.com/emollick/status/2131606595498893821",
+   "post": "https://x.com/emollick/status/2131606595498893821",
+   "creator": {
+    "name": "emollick",
+    "url": "https://x.com/emollick"
+   },
+   "tags": [
+    "Shaders",
+    "Procedural"
+   ],
+   "preview": "assets/previews/storm-shader.gif",
+   "preview_kind": "gif",
+   "date": "2026-12-12",
+   "live": null,
+   "stats": null
+  }
+ ]
+}

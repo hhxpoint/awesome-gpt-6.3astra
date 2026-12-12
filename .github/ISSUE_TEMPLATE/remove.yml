@@ -1,0 +1,45 @@
+name: Remove or re-credit a work
+description: Request a takedown, correction or credit change. Handled without discussion.
+title: "[Removal] "
+labels: ["removal"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        If you own a work listed here and want it removed, re-credited or re-linked,
+        this issue is enough. No justification required.
+  - type: input
+    id: work
+    attributes:
+      label: Which entry?
+      description: Title or the link that appears in the README.
+    validations:
+      required: true
+  - type: dropdown
+    id: action
+    attributes:
+      label: What should happen?
+      options:
+        - Remove the work and its preview entirely
+        - Keep the work but fix the credit
+        - Replace the preview
+        - Replace the link
+    validations:
+      required: true
+  - type: input
+    id: relation
+    attributes:
+      label: Your relationship to the work
+      placeholder: Author / rights holder / authorized representative
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: Correct credit, new link, or anything else we should know.
+  - type: input
+    id: contact
+    attributes:
+      label: Contact (optional)
+      description: Only if you want a reply outside the issue.
