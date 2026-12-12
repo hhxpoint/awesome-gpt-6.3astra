@@ -42,6 +42,7 @@ jobs:
               --title "New candidates $(python -c 'from datetime import datetime,timezone,timedelta;print(datetime.now(timezone(timedelta(hours=8))).date())')" \
               --label candidates \
               --body-file candidates.md
+            python scripts/inbox_report.py --mark-only
           fi
 
       - name: Commit nightly changes

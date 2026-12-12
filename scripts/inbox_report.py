@@ -1,6 +1,11 @@
 #!/usr/bin/env python3
-"""Print today's fresh candidates as an issue body (empty output = no issue)."""
+"""Print today's fresh candidates as an issue body (empty output = no issue).
+
+--mark-only flips reported candidates to "reported" after the issue is
+created, so a same-day rerun does not open a duplicate issue.
+"""
 import json
+import sys
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
@@ -9,18 +14,33 @@ INBOX = ROOT / 'data' / 'inbox.json'
 CST = timezone(timedelta(hours=8))
 
 
+def fresh(inbox):
+    today = datetime.now(CST).date().isoformat()
+    return [c for c in inbox.get('candidates', [])
+            if c.get('status') == 'new' and c.get('found') == today]
+
+
+def write(inbox):
+    INBOX.write_text(json.dumps(inbox, ensure_ascii=False, indent=1) + '\n',
+                     encoding='utf-8', newline='\n')
+
+
 def main():
     if not INBOX.exists():
         return
     inbox = json.loads(INBOX.read_text(encoding='utf-8'))
-    today = datetime.now(CST).date().isoformat()
-    fresh = [c for c in inbox.get('candidates', [])
-             if c.get('status') == 'new' and c.get('found') == today]
-    if not fresh:
+    todo = fresh(inbox)
+    if '--mark-only' in sys.argv:
+        if todo:
+            for c in todo:
+                c['status'] = 'reported'
+            write(inbox)
         return
-    print(f'{len(fresh)} new repositories matched the Astra queries in the last 24 hours.')
+    if not todo:
+        return
+    print(f'{len(todo)} new repositories matched the Astra queries in the last 24 hours.')
     print('Review each one before adding: a real build, a preview, and a clear link back.\n')
-    for c in fresh:
+    for c in todo:
         print(f"- [ ] **[{c['repo']}]({c['url']})** — ★ {c['stars']} · {c['description'] or 'no description'}")
         if c.get('homepage'):
             print(f"  - live: {c['homepage']}")

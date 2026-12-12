@@ -9,7 +9,7 @@
    "stars": 1,
    "pushed_at": "2026-12-12T16:17:41Z",
    "topics": [],
-   "status": "new",
+   "status": "reported",
    "found": "2026-12-13"
   },
   {
@@ -20,7 +20,7 @@
    "stars": 0,
    "pushed_at": "2026-12-12T07:10:27Z",
    "topics": [],
-   "status": "new",
+   "status": "reported",
    "found": "2026-12-13"
   },
   {
@@ -40,7 +40,7 @@
     "robot-use-agent",
     "robotics"
    ],
-   "status": "new",
+   "status": "reported",
    "found": "2026-12-13"
   },
   {
@@ -60,7 +60,7 @@
     "scene-reconstruction",
     "workflow"
    ],
-   "status": "new",
+   "status": "reported",
    "found": "2026-12-13"
   },
   {
@@ -77,7 +77,7 @@
     "creative-coding",
     "gpt-6-3-astra"
    ],
-   "status": "new",
+   "status": "reported",
    "found": "2026-12-13"
   },
   {
@@ -97,7 +97,7 @@
     "nostalgia",
     "shooter-game"
    ],
-   "status": "new",
+   "status": "reported",
    "found": "2026-12-13"
   }
  ]
