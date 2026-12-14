@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "candidates": [
   {
    "repo": "ishuagrawal/procedural-anime-duel",
@@ -99,6 +99,92 @@
    ],
    "status": "reported",
    "found": "2026-12-13"
+  },
+  {
+   "repo": "sr3m/sonexo",
+   "url": "https://github.com/sr3m/sonexo",
+   "homepage": "https://www.sonexo.app",
+   "description": "Sonexo — Everything sounds connected. Mapa musical open source en 2D y 3D para descubrir canciones y álbumes por afinidad. Desarrollado con asistencia de Codex GPT 6.3-Astra. Licencia MIT.",
+   "stars": 0,
+   "pushed_at": "2026-12-14T04:59:26Z",
+   "topics": [],
+   "status": "reported",
+   "found": "2026-12-14"
+  },
+  {
+   "repo": "littledarkdark/SignalCut",
+   "url": "https://github.com/littledarkdark/SignalCut",
+   "homepage": "",
+   "description": "Local-first video signal visualizer for the web and Windows. Face close-ups, pitch, spectrograms and optional GPT-6.3 Astra captions. For entertainment only.",
+   "stars": 0,
+   "pushed_at": "2026-12-14T04:13:12Z",
+   "topics": [],
+   "status": "reported",
+   "found": "2026-12-14"
+  },
+  {
+   "repo": "benavt/neon-ouroboros",
+   "url": "https://github.com/benavt/neon-ouroboros",
+   "homepage": "",
+   "description": "NEON OUROBOROS — 2D AAA Neon Arcade Game built via Codex GPT-6.3 Astra Gauntlet Loop",
+   "stars": 0,
+   "pushed_at": "2026-12-14T03:34:25Z",
+   "topics": [],
+   "status": "reported",
+   "found": "2026-12-14"
+  },
+  {
+   "repo": "saadjs/astra-6.3-launch-weekend",
+   "url": "https://github.com/saadjs/astra-6.3-launch-weekend",
+   "homepage": "https://astra.saad.sh",
+   "description": "Flightlog charts GPT-6.3 Astra’s launch weekend in Codex, from commands and tool calls to token usage and estimated API costs.",
+   "stars": 0,
+   "pushed_at": "2026-12-14T03:28:58Z",
+   "topics": [],
+   "status": "reported",
+   "found": "2026-12-14"
+  },
+  {
+   "repo": "Analyst-MM-2749261/Infinity-Corrider-3D-App",
+   "url": "https://github.com/Analyst-MM-2749261/Infinity-Corrider-3D-App",
+   "homepage": "",
+   "description": "Created with NanoBanana3 and GPT-6.3Astra",
+   "stars": 0,
+   "pushed_at": "2026-12-14T05:03:02Z",
+   "topics": [],
+   "status": "reported",
+   "found": "2026-12-14"
+  },
+  {
+   "repo": "az9713/gpt-6.3-astra-fps-game",
+   "url": "https://github.com/az9713/gpt-6.3-astra-fps-game",
+   "homepage": "https://dead-air-tempest.vercel.app/",
+   "description": "Dead Air / Tempest in two engines. Play the Three.js FPS in Chrome, build the Unreal Engine 5.8 C++ edition on Windows, and compare the cinematic trailers.",
+   "stars": 0,
+   "pushed_at": "2026-12-14T04:39:42Z",
+   "topics": [],
+   "status": "reported",
+   "found": "2026-12-14"
+  },
+  {
+   "repo": "DanielProkhorovSnap/realtime-avtr",
+   "url": "https://github.com/DanielProkhorovSnap/realtime-avtr",
+   "homepage": "",
+   "description": "Real-time video calls with a custom AVTR-1 avatar, built with GPT-6.3 Astra reviewing every recorded test call as an automated critic.",
+   "stars": 0,
+   "pushed_at": "2026-12-13T14:54:32Z",
+   "topics": [
+    "ai-avatar",
+    "avtr-1",
+    "gpt-6-3-astra",
+    "modal",
+    "openai-realtime",
+    "realtime",
+    "talking-head",
+    "webrtc"
+   ],
+   "status": "reported",
+   "found": "2026-12-14"
   }
  ]
 }
