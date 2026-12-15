@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "candidates": [
   {
    "repo": "ishuagrawal/procedural-anime-duel",
@@ -185,6 +185,166 @@
    ],
    "status": "reported",
    "found": "2026-12-14"
+  },
+  {
+   "repo": "sintezo/nestra",
+   "url": "https://github.com/sintezo/nestra",
+   "homepage": "",
+   "description": "Nestra (Neon + Astra) — lightweight dual-model collaboration protocol for Gemini 4 Neon (High) and GPT-6.3 Astra (High)",
+   "stars": 1,
+   "pushed_at": "2026-12-15T10:38:59Z",
+   "topics": [
+    "ai-agents",
+    "antigravity",
+    "codex",
+    "developer-tools",
+    "gemini",
+    "multi-model"
+   ],
+   "status": "reported",
+   "found": "2026-12-15"
+  },
+  {
+   "repo": "HumanAI1/brain-doubletake",
+   "url": "https://github.com/HumanAI1/brain-doubletake",
+   "homepage": "",
+   "description": "DoubleTake | Review video claims against timestamped sights and sounds. Hebrew UI, offline puzzle, optional GPT-6.3 Astra.",
+   "stars": 0,
+   "pushed_at": "2026-12-15T10:32:57Z",
+   "topics": [],
+   "status": "reported",
+   "found": "2026-12-15"
+  },
+  {
+   "repo": "LlmaS7/guitarpro-mcp-tools",
+   "url": "https://github.com/LlmaS7/guitarpro-mcp-tools",
+   "homepage": "",
+   "description": "A local MCP server for Guitar Pro 8, built entirely by GPT-6.3 Astra and designed for audio-capable AI models. Featuring audio-assisted transcription, intelligent fingering, multi-track score editing, and automatic validation.",
+   "stars": 1,
+   "pushed_at": "2026-12-15T10:24:04Z",
+   "topics": [
+    "guitar",
+    "guitar-pro",
+    "mcp",
+    "mcp-server"
+   ],
+   "status": "reported",
+   "found": "2026-12-15"
+  },
+  {
+   "repo": "bransonnberger/support-gpt-6-3-astra-trymodel",
+   "url": "https://github.com/bransonnberger/support-gpt-6-3-astra-trymodel",
+   "homepage": "https://bransonnberger.github.io/support-gpt-6-3-astra-trymodel/",
+   "description": "OpenAI 的新一代旗舰模型 GPT-6.3 Astra（ ）发布后，很多人想找一个打开浏览器就能直接用的入口。多模型平台 Trymodel 已经接入了 GPT-6.3 Astra，并且把它放在了模型列表的第一位。",
+   "stars": 0,
+   "pushed_at": "2026-12-15T10:21:54Z",
+   "topics": [],
+   "status": "reported",
+   "found": "2026-12-15"
+  },
+  {
+   "repo": "rajoraaryan296-create/support-gpt-6-3-astra-trymodel",
+   "url": "https://github.com/rajoraaryan296-create/support-gpt-6-3-astra-trymodel",
+   "homepage": "https://rajoraaryan296-create.github.io/support-gpt-6-3-astra-trymodel/",
+   "description": "OpenAI 的新一代旗舰模型 GPT-6.3 Astra（ ）发布后，很多人想找一个打开浏览器就能直接用的入口。多模型平台 Trymodel 已经接入了 GPT-6.3 Astra，并且把它放在了模型列表的第一位。",
+   "stars": 0,
+   "pushed_at": "2026-12-15T10:21:25Z",
+   "topics": [],
+   "status": "reported",
+   "found": "2026-12-15"
+  },
+  {
+   "repo": "chloemflowers/support-gpt-6-3-astra-trymodel",
+   "url": "https://github.com/chloemflowers/support-gpt-6-3-astra-trymodel",
+   "homepage": "https://chloemflowers.github.io/support-gpt-6-3-astra-trymodel/",
+   "description": "OpenAI 的新一代旗舰模型 GPT-6.3 Astra（ ）发布后，很多人想找一个打开浏览器就能直接用的入口。多模型平台 Trymodel 已经接入了 GPT-6.3 Astra，并且把它放在了模型列表的第一位。",
+   "stars": 0,
+   "pushed_at": "2026-12-15T10:21:09Z",
+   "topics": [],
+   "status": "reported",
+   "found": "2026-12-15"
+  },
+  {
+   "repo": "Jfhelin/a-very-fusion-christmas",
+   "url": "https://github.com/Jfhelin/a-very-fusion-christmas",
+   "homepage": "https://jfhelin.github.io/a-very-fusion-christmas/",
+   "description": "An interactive Christmas railway about GitHub Copilot Fusion, built with GPT-6.3 Astra, Three.js and a locally generated score.",
+   "stars": 0,
+   "pushed_at": "2026-12-15T10:15:32Z",
+   "topics": [],
+   "status": "reported",
+   "found": "2026-12-15"
+  },
+  {
+   "repo": "lastwhisper9312-creator/astra-games",
+   "url": "https://github.com/lastwhisper9312-creator/astra-games",
+   "homepage": "",
+   "description": "Playable 3D WebGL games built with GPT-6.3 Astra — zero external assets, instant play in browser.",
+   "stars": 0,
+   "pushed_at": "2026-12-15T09:34:59Z",
+   "topics": [],
+   "status": "reported",
+   "found": "2026-12-15"
+  },
+  {
+   "repo": "rhinorescuejason-cpu/video-qc-mcp",
+   "url": "https://github.com/rhinorescuejason-cpu/video-qc-mcp",
+   "homepage": "https://shortscutai.com/calculators/shorts-safe-zone-checker",
+   "description": "Zero-dependency local MCP Server & CLI for pre-publish AI video QC: inspect streams, master -14 LUFS audio, detect dead air/black frames, and render 9:16 Shorts/TikTok/Reels safe-zone proofs via FFmpeg.",
+   "stars": 0,
+   "pushed_at": "2026-12-15T03:31:31Z",
+   "topics": [
+    "claude-code",
+    "codex",
+    "ffmpeg",
+    "gpt-6-3-astra",
+    "instagram-reels",
+    "mcp",
+    "mcp-server",
+    "model-context-protocol"
+   ],
+   "status": "reported",
+   "found": "2026-12-15"
+  },
+  {
+   "repo": "BeatAPI/n8n-nodes-gpt-6-3-astra",
+   "url": "https://github.com/BeatAPI/n8n-nodes-gpt-6-3-astra",
+   "homepage": "https://beatapi.io/gpt-6-3-astra-api",
+   "description": "Import three workflows for shot-brief revisions, Blender render feedback and timecoded video reviews.",
+   "stars": 0,
+   "pushed_at": "2026-12-14T08:26:11Z",
+   "topics": [
+    "ai-video",
+    "audio-analysis",
+    "beatapi",
+    "blender",
+    "gpt-6-3-astra",
+    "http-request",
+    "json",
+    "low-code"
+   ],
+   "status": "reported",
+   "found": "2026-12-15"
+  },
+  {
+   "repo": "BeatAPI/gpt-6-3-astra-mcp",
+   "url": "https://github.com/BeatAPI/gpt-6-3-astra-mcp",
+   "homepage": "https://beatapi.io/gpt-6-3-astra-api",
+   "description": "Plan a time budget, estimate token costs and call Astra from an MCP client.",
+   "stars": 0,
+   "pushed_at": "2026-12-14T08:26:08Z",
+   "topics": [
+    "ai-video",
+    "beatapi",
+    "blender",
+    "claude-code",
+    "codex-cli",
+    "docker",
+    "glama",
+    "gpt-6-3-astra"
+   ],
+   "status": "reported",
+   "found": "2026-12-15"
   }
  ]
 }
