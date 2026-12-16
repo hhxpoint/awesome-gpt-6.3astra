@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "candidates": [
   {
    "repo": "ishuagrawal/procedural-anime-duel",
@@ -445,6 +445,39 @@
    ],
    "status": "reported",
    "found": "2026-12-16"
+  },
+  {
+   "repo": "stat1xxx/Astra-6-3-roulette",
+   "url": "https://github.com/stat1xxx/Astra-6-3-roulette",
+   "homepage": "",
+   "description": "GPT-6.3 Astra reads the roulette. Live casino footage + 3D wheel, calls the pocket before the drop.",
+   "stars": 0,
+   "pushed_at": "2026-12-16T22:01:04Z",
+   "topics": [],
+   "status": "reported",
+   "found": "2026-12-17"
+  },
+  {
+   "repo": "ayebear/scavenger-hunt-2026",
+   "url": "https://github.com/ayebear/scavenger-hunt-2026",
+   "homepage": "https://ayebear.com/scavenger-hunt-2026",
+   "description": "Christmas 2026 scavenger hunt AR game for family. Made with GPT 6.3 Astra medium",
+   "stars": 0,
+   "pushed_at": "2026-12-16T20:11:13Z",
+   "topics": [],
+   "status": "reported",
+   "found": "2026-12-17"
+  },
+  {
+   "repo": "fatihsoysalcom/unified-ai-codex-pool-simulation",
+   "url": "https://github.com/fatihsoysalcom/unified-ai-codex-pool-simulation",
+   "homepage": "",
+   "description": "Demonstrates the concept of a unified ChatGPT and Codex processing pool inspired by the 2026 engineering notes of GPT-6.3 Astra, merging natural language reasoning and code generation into a single workflow.",
+   "stars": 0,
+   "pushed_at": "2026-12-16T18:04:01Z",
+   "topics": [],
+   "status": "reported",
+   "found": "2026-12-17"
   }
  ]
 }
