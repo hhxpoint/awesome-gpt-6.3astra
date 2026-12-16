@@ -4,7 +4,7 @@
 
 A curated gallery of graphics, 3D, games and films made with **GPT-6.3 Astra** — short silent previews, every one linked to its original post or repository.
 
-![works](https://img.shields.io/badge/works-56-7c3aed?style=flat-square) ![previews](https://img.shields.io/badge/previews-48-22d3ee?style=flat-square) ![categories](https://img.shields.io/badge/categories-5-6366f1?style=flat-square) ![projects](https://img.shields.io/badge/GitHub-12-181717?style=flat-square&logo=github) ![license](https://img.shields.io/badge/license-CC0--1.0-34d399?style=flat-square) ![updated](https://img.shields.io/badge/updated-2026--12--15-94a3b8?style=flat-square)
+![works](https://img.shields.io/badge/works-56-7c3aed?style=flat-square) ![previews](https://img.shields.io/badge/previews-48-22d3ee?style=flat-square) ![categories](https://img.shields.io/badge/categories-5-6366f1?style=flat-square) ![projects](https://img.shields.io/badge/GitHub-12-181717?style=flat-square&logo=github) ![license](https://img.shields.io/badge/license-CC0--1.0-34d399?style=flat-square) ![updated](https://img.shields.io/badge/updated-2026--12--16-94a3b8?style=flat-square)
 
 **English** · [简体中文](README.zh-CN.md)
 
@@ -369,4 +369,4 @@ Presentation inspired by [awesome-fable-5.2](https://github.com/fengyiqicoder/aw
 
 ---
 
-<sub>Generated from `data/works.json` by `scripts/build.py` — edit the data, not the README. · Last updated 2026-12-15 · 56 works · 48 animated previews · nightly 22:30 UTC+8</sub>
+<sub>Generated from `data/works.json` by `scripts/build.py` — edit the data, not the README. · Last updated 2026-12-16 · 56 works · 48 animated previews · nightly 22:30 UTC+8</sub>

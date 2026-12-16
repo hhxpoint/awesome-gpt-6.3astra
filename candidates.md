@@ -1,28 +1,18 @@
-11 new repositories matched the Astra queries in the last 24 hours.
+6 new repositories matched the Astra queries in the last 24 hours.
 Review each one before adding: a real build, a preview, and a clear link back.
 
-- [ ] **[sintezo/nestra](https://github.com/sintezo/nestra)** — ★ 1 · Nestra (Neon + Astra) — lightweight dual-model collaboration protocol for Gemini 4 Neon (High) and GPT-6.3 Astra (High)
-  - topics: `ai-agents` `antigravity` `codex` `developer-tools` `gemini` `multi-model`
-- [ ] **[HumanAI1/brain-doubletake](https://github.com/HumanAI1/brain-doubletake)** — ★ 0 · DoubleTake | Review video claims against timestamped sights and sounds. Hebrew UI, offline puzzle, optional GPT-6.3 Astra.
-- [ ] **[LlmaS7/guitarpro-mcp-tools](https://github.com/LlmaS7/guitarpro-mcp-tools)** — ★ 1 · A local MCP server for Guitar Pro 8, built entirely by GPT-6.3 Astra and designed for audio-capable AI models. Featuring audio-assisted transcription, intelligent fingering, multi-track score editing, and automatic validation.
-  - topics: `guitar` `guitar-pro` `mcp` `mcp-server`
-- [ ] **[bransonnberger/support-gpt-6-3-astra-trymodel](https://github.com/bransonnberger/support-gpt-6-3-astra-trymodel)** — ★ 0 · OpenAI 的新一代旗舰模型 GPT-6.3 Astra（ ）发布后，很多人想找一个打开浏览器就能直接用的入口。多模型平台 Trymodel 已经接入了 GPT-6.3 Astra，并且把它放在了模型列表的第一位。
-  - live: https://bransonnberger.github.io/support-gpt-6-3-astra-trymodel/
-- [ ] **[rajoraaryan296-create/support-gpt-6-3-astra-trymodel](https://github.com/rajoraaryan296-create/support-gpt-6-3-astra-trymodel)** — ★ 0 · OpenAI 的新一代旗舰模型 GPT-6.3 Astra（ ）发布后，很多人想找一个打开浏览器就能直接用的入口。多模型平台 Trymodel 已经接入了 GPT-6.3 Astra，并且把它放在了模型列表的第一位。
-  - live: https://rajoraaryan296-create.github.io/support-gpt-6-3-astra-trymodel/
-- [ ] **[chloemflowers/support-gpt-6-3-astra-trymodel](https://github.com/chloemflowers/support-gpt-6-3-astra-trymodel)** — ★ 0 · OpenAI 的新一代旗舰模型 GPT-6.3 Astra（ ）发布后，很多人想找一个打开浏览器就能直接用的入口。多模型平台 Trymodel 已经接入了 GPT-6.3 Astra，并且把它放在了模型列表的第一位。
-  - live: https://chloemflowers.github.io/support-gpt-6-3-astra-trymodel/
-- [ ] **[Jfhelin/a-very-fusion-christmas](https://github.com/Jfhelin/a-very-fusion-christmas)** — ★ 0 · An interactive Christmas railway about GitHub Copilot Fusion, built with GPT-6.3 Astra, Three.js and a locally generated score.
-  - live: https://jfhelin.github.io/a-very-fusion-christmas/
-- [ ] **[lastwhisper9312-creator/astra-games](https://github.com/lastwhisper9312-creator/astra-games)** — ★ 0 · Playable 3D WebGL games built with GPT-6.3 Astra — zero external assets, instant play in browser.
-- [ ] **[rhinorescuejason-cpu/video-qc-mcp](https://github.com/rhinorescuejason-cpu/video-qc-mcp)** — ★ 0 · Zero-dependency local MCP Server & CLI for pre-publish AI video QC: inspect streams, master -14 LUFS audio, detect dead air/black frames, and render 9:16 Shorts/TikTok/Reels safe-zone proofs via FFmpeg.
-  - live: https://shortscutai.com/calculators/shorts-safe-zone-checker
-  - topics: `claude-code` `codex` `ffmpeg` `gpt-6-3-astra` `instagram-reels` `mcp` `mcp-server` `model-context-protocol`
-- [ ] **[BeatAPI/n8n-nodes-gpt-6-3-astra](https://github.com/BeatAPI/n8n-nodes-gpt-6-3-astra)** — ★ 0 · Import three workflows for shot-brief revisions, Blender render feedback and timecoded video reviews.
-  - live: https://beatapi.io/gpt-6-3-astra-api
-  - topics: `ai-video` `audio-analysis` `beatapi` `blender` `gpt-6-3-astra` `http-request` `json` `low-code`
-- [ ] **[BeatAPI/gpt-6-3-astra-mcp](https://github.com/BeatAPI/gpt-6-3-astra-mcp)** — ★ 0 · Plan a time budget, estimate token costs and call Astra from an MCP client.
-  - live: https://beatapi.io/gpt-6-3-astra-api
-  - topics: `ai-video` `beatapi` `blender` `claude-code` `codex-cli` `docker` `glama` `gpt-6-3-astra`
+- [ ] **[Chaotic-Pendulum/Gensokyo-3D](https://github.com/Chaotic-Pendulum/Gensokyo-3D)** — ★ 20 · 幻想乡 3D：由 GPT-6.3 Astra 编写代码、程序化生成的东方幻想乡（33 处区域实时漫游 / 35 个 Blender 工程 / 4K 短片）｜Procedural 3D Touhou Gensokyo built with GPT-6.3 Astra
+  - live: https://github.com/Chaotic-Pendulum/Gensokyo-3D/releases/tag/film-4k-v1.0
+  - topics: `3d` `ai-generated` `blender` `fan-game` `gensokyo` `gpt-6-3-astra` `open-world` `procedural-generation`
+- [ ] **[AlperenTuncer/astra-6.3-denemeler](https://github.com/AlperenTuncer/astra-6.3-denemeler)** — ★ 0 · ClawinAI: GPT-6.3 Astra videosundaki çalışmalar ve promptlar
+- [ ] **[tarunspandit/infer-client-examples](https://github.com/tarunspandit/infer-client-examples)** — ★ 0 · GPT-6.3 Astra on Infer by Flow7. Live model IDs, prices and examples for OpenCode, Zed, LLM, Python and JavaScript. Inference requires a funded wallet.
+  - live: https://infer.flow7.org/
+  - topics: `examples` `infer` `inference` `javascript` `llm` `nodejs` `opencode` `python`
+- [ ] **[ammosu/taipei101-fireworks](https://github.com/ammosu/taipei101-fireworks)** — ★ 0 · Taipei 101 and a New Year fireworks film built entirely from code: GPT-6.3 Astra driving headless Blender. 用程式碼蓋台北 101 並施放跨年煙火（CG）
+  - topics: `ai-agents` `blender` `cycles` `fireworks` `procedural-generation` `taipei-101`
+- [ ] **[masterzhuyu-design/shotline-conductor](https://github.com/masterzhuyu-design/shotline-conductor)** — ★ 0 · Scene continuity toolkit and shot workflow with GPT-6.3 Astra planning, local rendering and external clip assembly.
+- [ ] **[w1379/Edinburgh-Through-the-Lens](https://github.com/w1379/Edinburgh-Through-the-Lens)** — ★ 193 · 用 GPT-6.3 Astra、Codex 和 Blender 重建雨后的爱丁堡老城。从韦弗利桥到皇家一英里，包含 14 幅街景静帧、44 秒短片及两处 360° 全景。 An editable Blender reconstruction of Edinburgh’s Old Town, built with Python, street maps and LiDAR elevation data.
+  - live: https://w1379.com/works/edinburgh/
+  - topics: `3d-modeling` `3d-reconstruction` `architecture` `astra` `blender` `computer-graphics` `edinburgh` `gpt-6-3-astra`
 
 Accepted works: add the entry to `data/works.json`, encode a preview and run `python scripts/build.py`.
