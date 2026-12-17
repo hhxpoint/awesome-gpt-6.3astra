@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "candidates": [
   {
    "repo": "ishuagrawal/procedural-anime-duel",
@@ -478,6 +478,144 @@
    "topics": [],
    "status": "reported",
    "found": "2026-12-17"
+  },
+  {
+   "repo": "calligraphysystems-admin/vibe-hardware-mcp",
+   "url": "https://github.com/calligraphysystems-admin/vibe-hardware-mcp",
+   "homepage": "https://calligraphyeda.com",
+   "description": "Deterministic 0-DRC Copper Co-Processor MCP & x402 Server ($3 2L / $9 4L / $0 OPENHW) for GPT-6.3 Astra, Claude Code, Cursor, Backplane & KiCad 8/9/10 (https://calligraphyeda.com)",
+   "stars": 1,
+   "pushed_at": "2026-12-17T19:10:41Z",
+   "topics": [
+    "claude-code",
+    "cursor",
+    "eda",
+    "ergogen",
+    "esp32",
+    "hardware",
+    "kicad",
+    "mcp"
+   ],
+   "status": "reported",
+   "found": "2026-12-18"
+  },
+  {
+   "repo": "SomeNewKid/LastFerry",
+   "url": "https://github.com/SomeNewKid/LastFerry",
+   "homepage": "",
+   "description": "A test of using GPT 6.3 Astra to create a graphically rich application using the Three.js framework.",
+   "stars": 0,
+   "pushed_at": "2026-12-17T18:41:10Z",
+   "topics": [],
+   "status": "reported",
+   "found": "2026-12-18"
+  },
+  {
+   "repo": "fangchenantek/signal-lost",
+   "url": "https://github.com/fangchenantek/signal-lost",
+   "homepage": "https://fangchenantek.github.io/signal-lost/",
+   "description": "Signal Lost · 深空失联 | A single-file 3D FPS built with Three.js + Codex. 8.94 MB, English & Mandarin voices. Play offline or watch the game beat itself. GPT 6.3 Astra.",
+   "stars": 1,
+   "pushed_at": "2026-12-17T18:01:54Z",
+   "topics": [
+    "3d-game",
+    "ai-assisted-development",
+    "browser-game",
+    "codex",
+    "first-person-shooter",
+    "fps",
+    "glsl",
+    "gpt-6-3-astra"
+   ],
+   "status": "reported",
+   "found": "2026-12-18"
+  },
+  {
+   "repo": "w1379/Ian-McKellen",
+   "url": "https://github.com/w1379/Ian-McKellen",
+   "homepage": "https://w1379.com/works/magneto/",
+   "description": "GPT-6.3 Astra 真实人物建模案例｜用 Codex、Python 和 Blender 重建伊恩·麦克莱恩饰演的万磁王。A 3D character modeling case study of Ian McKellen as Magneto from X-Men, built with GPT-6.3 Astra in Blender. Explore realistic human modeling examples with Python source, cla",
+   "stars": 2,
+   "pushed_at": "2026-12-17T17:59:35Z",
+   "topics": [
+    "3d-modeling",
+    "3d-portrait",
+    "astra",
+    "blender",
+    "blender-python",
+    "character-modeling",
+    "cycles-render",
+    "digital-human"
+   ],
+   "status": "reported",
+   "found": "2026-12-18"
+  },
+  {
+   "repo": "ioannisCC/temoin",
+   "url": "https://github.com/ioannisCC/temoin",
+   "homepage": "",
+   "description": "Checks real-world work happened before your agent pays. GPT-6.3 Astra watches and listens to a phone clip: confirmed or unverified, the exact second, and why.",
+   "stars": 0,
+   "pushed_at": "2026-12-17T16:49:51Z",
+   "topics": [],
+   "status": "reported",
+   "found": "2026-12-18"
+  },
+  {
+   "repo": "hesuoyi/zzuli-dongfeng-flight",
+   "url": "https://github.com/hesuoyi/zzuli-dongfeng-flight",
+   "homepage": "",
+   "description": "本项目是由GPT-6.3Astra主要制作的郑州轻工业大学东风校区的飞行交互html；何所以",
+   "stars": 0,
+   "pushed_at": "2026-12-17T15:03:13Z",
+   "topics": [],
+   "status": "reported",
+   "found": "2026-12-18"
+  },
+  {
+   "repo": "Kyrie11123/city-sandbox-astra",
+   "url": "https://github.com/Kyrie11123/city-sandbox-astra",
+   "homepage": "",
+   "description": "必须使用 GPT-6.3Astra ｜ 独立 Blender 城市沙盘 Skill · 真实城区高精度建模、穿越机航拍与断点续渲",
+   "stars": 1,
+   "pushed_at": "2026-12-17T08:54:45Z",
+   "topics": [],
+   "status": "reported",
+   "found": "2026-12-18"
+  },
+  {
+   "repo": "jean-bovet/neuchatel-3d",
+   "url": "https://github.com/jean-bovet/neuchatel-3d",
+   "homepage": "https://neuchatel-3d.ch",
+   "description": "Explore Neuchâtel, Switzerland, in 3D with Swiss survey data, changing light and an interactive waterfront.",
+   "stars": 0,
+   "pushed_at": "2026-12-17T17:27:28Z",
+   "topics": [
+    "gpt-6-3-astra",
+    "neuchatel"
+   ],
+   "status": "reported",
+   "found": "2026-12-18"
+  },
+  {
+   "repo": "flowith-ai/arc-film",
+   "url": "https://github.com/flowith-ai/arc-film",
+   "homepage": "https://flowith.io/community/arc-film-one-word-one-promo-film",
+   "description": "Type one word, get a 20–30 s promo film: 30+ real details, one recurring arc, cut on the beat. 输入一个词，出一支圆弧宣传片。",
+   "stars": 13,
+   "pushed_at": "2026-12-17T13:16:15Z",
+   "topics": [
+    "agent-skill",
+    "ai-video",
+    "codex",
+    "flowith",
+    "gpt-6-3-astra",
+    "nano-banana-3",
+    "promo-video",
+    "video-generation"
+   ],
+   "status": "reported",
+   "found": "2026-12-18"
   }
  ]
 }
