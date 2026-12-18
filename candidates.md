@@ -1,24 +1,27 @@
-9 new repositories matched the Astra queries in the last 24 hours.
+10 new repositories matched the Astra queries in the last 24 hours.
 Review each one before adding: a real build, a preview, and a clear link back.
 
-- [ ] **[calligraphysystems-admin/vibe-hardware-mcp](https://github.com/calligraphysystems-admin/vibe-hardware-mcp)** — ★ 1 · Deterministic 0-DRC Copper Co-Processor MCP & x402 Server ($3 2L / $9 4L / $0 OPENHW) for GPT-6.3 Astra, Claude Code, Cursor, Backplane & KiCad 8/9/10 (https://calligraphyeda.com)
-  - live: https://calligraphyeda.com
-  - topics: `claude-code` `cursor` `eda` `ergogen` `esp32` `hardware` `kicad` `mcp`
-- [ ] **[SomeNewKid/LastFerry](https://github.com/SomeNewKid/LastFerry)** — ★ 0 · A test of using GPT 6.3 Astra to create a graphically rich application using the Three.js framework.
-- [ ] **[fangchenantek/signal-lost](https://github.com/fangchenantek/signal-lost)** — ★ 1 · Signal Lost · 深空失联 | A single-file 3D FPS built with Three.js + Codex. 8.94 MB, English & Mandarin voices. Play offline or watch the game beat itself. GPT 6.3 Astra.
-  - live: https://fangchenantek.github.io/signal-lost/
-  - topics: `3d-game` `ai-assisted-development` `browser-game` `codex` `first-person-shooter` `fps` `glsl` `gpt-6-3-astra`
-- [ ] **[w1379/Ian-McKellen](https://github.com/w1379/Ian-McKellen)** — ★ 2 · GPT-6.3 Astra 真实人物建模案例｜用 Codex、Python 和 Blender 重建伊恩·麦克莱恩饰演的万磁王。A 3D character modeling case study of Ian McKellen as Magneto from X-Men, built with GPT-6.3 Astra in Blender. Explore realistic human modeling examples with Python source, cla
-  - live: https://w1379.com/works/magneto/
-  - topics: `3d-modeling` `3d-portrait` `astra` `blender` `blender-python` `character-modeling` `cycles-render` `digital-human`
-- [ ] **[ioannisCC/temoin](https://github.com/ioannisCC/temoin)** — ★ 0 · Checks real-world work happened before your agent pays. GPT-6.3 Astra watches and listens to a phone clip: confirmed or unverified, the exact second, and why.
-- [ ] **[hesuoyi/zzuli-dongfeng-flight](https://github.com/hesuoyi/zzuli-dongfeng-flight)** — ★ 0 · 本项目是由GPT-6.3Astra主要制作的郑州轻工业大学东风校区的飞行交互html；何所以
-- [ ] **[Kyrie11123/city-sandbox-astra](https://github.com/Kyrie11123/city-sandbox-astra)** — ★ 1 · 必须使用 GPT-6.3Astra ｜ 独立 Blender 城市沙盘 Skill · 真实城区高精度建模、穿越机航拍与断点续渲
-- [ ] **[jean-bovet/neuchatel-3d](https://github.com/jean-bovet/neuchatel-3d)** — ★ 0 · Explore Neuchâtel, Switzerland, in 3D with Swiss survey data, changing light and an interactive waterfront.
-  - live: https://neuchatel-3d.ch
-  - topics: `gpt-6-3-astra` `neuchatel`
-- [ ] **[flowith-ai/arc-film](https://github.com/flowith-ai/arc-film)** — ★ 13 · Type one word, get a 20–30 s promo film: 30+ real details, one recurring arc, cut on the beat. 输入一个词，出一支圆弧宣传片。
-  - live: https://flowith.io/community/arc-film-one-word-one-promo-film
-  - topics: `agent-skill` `ai-video` `codex` `flowith` `gpt-6-3-astra` `nano-banana-3` `promo-video` `video-generation`
+- [ ] **[Welloty/black-hole](https://github.com/Welloty/black-hole)** — ★ 0 · A cinematic, interactive black hole simulator created by GPT 6.3 Astra.
+  - live: https://welloty.github.io/black-hole/
+- [ ] **[Rafiaminhaj/astraheal](https://github.com/Rafiaminhaj/astraheal)** — ★ 0 · Autonomous Self-Healing Codebase & Bug-Fixing Agent powered by GPT-6.3 Astra - real sandbox verification, LCS diffs, blast-radius graph & Auto-PR
+  - live: https://astraheal.vercel.app
+  - topics: `ai-agent` `bug-fixing` `devtools` `framer-motion` `gpt-6-3-astra` `openai` `react` `self-healing`
+- [ ] **[isially/gpt-astra-blender-android](https://github.com/isially/gpt-astra-blender-android)** — ★ 0 · GPT-6.3 Astra × Blender｜科幻机器人装配动画展示 · 可独立渲染的 Blender 试模与视频后期、跟踪、海报排版源码
+- [ ] **[ak10082247-max/yata-mirror](https://github.com/ak10082247-max/yata-mirror)** — ★ 0 · Closed-door acoustic-visual presence & bearing checker powered by GPT-6.3 Astra
+  - live: https://yata-mirror.vercel.app
+- [ ] **[KrishnaSathvik/Sennie](https://github.com/KrishnaSathvik/Sennie)** — ★ 0 · An AI companion you can talk to, play music for and share recordings and videos with. Built with GPT-6.3 Astra.
+  - live: https://www.sennie.app/
+  - topics: `ai-companion` `audio` `gpt-astra` `multimodal` `nextjs` `react` `supabase` `typescript`
+- [ ] **[flisk-sh/websites](https://github.com/flisk-sh/websites)** — ★ 0 · Live sites made with AI models, side by side. Starts with OpenAI GPT-6.3 Astra. https://websites.flisk.si
+  - live: https://websites.flisk.si
+  - topics: `ai-showcase` `flisk` `gpt-6-3-astra`
+- [ ] **[helloworldzzx/qichuan](https://github.com/helloworldzzx/qichuan)** — ★ 1 · 一款GPT 6.3astra写的国风经营小游戏
+- [ ] **[intrepion/clean-room-SimCity-Classic-rust-OpenAI-GPT-6.3-Astra-Ultra](https://github.com/intrepion/clean-room-SimCity-Classic-rust-OpenAI-GPT-6.3-Astra-Ultra)** — ★ 0 · https://en.wikipedia.org/wiki/SimCity_(1989_video_game)
+- [ ] **[workingyuanyuan/the-ninth-shop](https://github.com/workingyuanyuan/the-ninth-shop)** — ★ 0 · 雨後東京的第一人稱探索遊戲，記錄 GPT-6.3 Astra 如何以 Three.js、全域光照與空間音效打造瀏覽器中的互動街區。
+  - live: https://yuanaruru.com/the-ninth-shop/
+  - topics: `browser-game` `global-illumination` `gpt-6-3-astra` `hdr` `threejs` `tokyo` `web-audio` `webgl`
+- [ ] **[az9713/gpt-6.3-astra-persistent-mode-demo](https://github.com/az9713/gpt-6.3-astra-persistent-mode-demo)** — ★ 0 · Walk 5.2 km from North Point to Central on Hong Kong Island in your browser. GPT-6.3 Astra built this real-time 3D tour with Three.js in 179 minutes using Codex Persistent mode. Includes the original prompt, usage data and cost estimates.
+  - live: https://az9713.github.io/gpt-6.3-astra-persistent-mode-demo/
+  - topics: `3d-graphics` `ai-agents` `ai-assisted-development` `browser-game` `global-illumination` `gpt-6-3-astra` `hong-kong` `javascript`
 
 Accepted works: add the entry to `data/works.json`, encode a preview and run `python scripts/build.py`.

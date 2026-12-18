@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "candidates": [
   {
    "repo": "ishuagrawal/procedural-anime-duel",
@@ -616,6 +616,156 @@
    ],
    "status": "reported",
    "found": "2026-12-18"
+  },
+  {
+   "repo": "Welloty/black-hole",
+   "url": "https://github.com/Welloty/black-hole",
+   "homepage": "https://welloty.github.io/black-hole/",
+   "description": "A cinematic, interactive black hole simulator created by GPT 6.3 Astra.",
+   "stars": 0,
+   "pushed_at": "2026-12-18T19:06:05Z",
+   "topics": [],
+   "status": "reported",
+   "found": "2026-12-19"
+  },
+  {
+   "repo": "Rafiaminhaj/astraheal",
+   "url": "https://github.com/Rafiaminhaj/astraheal",
+   "homepage": "https://astraheal.vercel.app",
+   "description": "Autonomous Self-Healing Codebase & Bug-Fixing Agent powered by GPT-6.3 Astra - real sandbox verification, LCS diffs, blast-radius graph & Auto-PR",
+   "stars": 0,
+   "pushed_at": "2026-12-18T18:25:51Z",
+   "topics": [
+    "ai-agent",
+    "bug-fixing",
+    "devtools",
+    "framer-motion",
+    "gpt-6-3-astra",
+    "openai",
+    "react",
+    "self-healing"
+   ],
+   "status": "reported",
+   "found": "2026-12-19"
+  },
+  {
+   "repo": "isially/gpt-astra-blender-android",
+   "url": "https://github.com/isially/gpt-astra-blender-android",
+   "homepage": "",
+   "description": "GPT-6.3 Astra × Blender｜科幻机器人装配动画展示 · 可独立渲染的 Blender 试模与视频后期、跟踪、海报排版源码",
+   "stars": 0,
+   "pushed_at": "2026-12-18T17:49:31Z",
+   "topics": [],
+   "status": "reported",
+   "found": "2026-12-19"
+  },
+  {
+   "repo": "ak10082247-max/yata-mirror",
+   "url": "https://github.com/ak10082247-max/yata-mirror",
+   "homepage": "https://yata-mirror.vercel.app",
+   "description": "Closed-door acoustic-visual presence & bearing checker powered by GPT-6.3 Astra",
+   "stars": 0,
+   "pushed_at": "2026-12-18T17:18:10Z",
+   "topics": [],
+   "status": "reported",
+   "found": "2026-12-19"
+  },
+  {
+   "repo": "KrishnaSathvik/Sennie",
+   "url": "https://github.com/KrishnaSathvik/Sennie",
+   "homepage": "https://www.sennie.app/",
+   "description": "An AI companion you can talk to, play music for and share recordings and videos with. Built with GPT-6.3 Astra.",
+   "stars": 0,
+   "pushed_at": "2026-12-18T15:56:55Z",
+   "topics": [
+    "ai-companion",
+    "audio",
+    "gpt-astra",
+    "multimodal",
+    "nextjs",
+    "react",
+    "supabase",
+    "typescript"
+   ],
+   "status": "reported",
+   "found": "2026-12-19"
+  },
+  {
+   "repo": "flisk-sh/websites",
+   "url": "https://github.com/flisk-sh/websites",
+   "homepage": "https://websites.flisk.si",
+   "description": "Live sites made with AI models, side by side. Starts with OpenAI GPT-6.3 Astra. https://websites.flisk.si",
+   "stars": 0,
+   "pushed_at": "2026-12-18T15:48:21Z",
+   "topics": [
+    "ai-showcase",
+    "flisk",
+    "gpt-6-3-astra"
+   ],
+   "status": "reported",
+   "found": "2026-12-19"
+  },
+  {
+   "repo": "helloworldzzx/qichuan",
+   "url": "https://github.com/helloworldzzx/qichuan",
+   "homepage": "",
+   "description": "一款GPT 6.3astra写的国风经营小游戏",
+   "stars": 1,
+   "pushed_at": "2026-12-18T15:12:09Z",
+   "topics": [],
+   "status": "reported",
+   "found": "2026-12-19"
+  },
+  {
+   "repo": "intrepion/clean-room-SimCity-Classic-rust-OpenAI-GPT-6.3-Astra-Ultra",
+   "url": "https://github.com/intrepion/clean-room-SimCity-Classic-rust-OpenAI-GPT-6.3-Astra-Ultra",
+   "homepage": "",
+   "description": "https://en.wikipedia.org/wiki/SimCity_(1989_video_game)",
+   "stars": 0,
+   "pushed_at": "2026-12-18T17:46:47Z",
+   "topics": [],
+   "status": "reported",
+   "found": "2026-12-19"
+  },
+  {
+   "repo": "workingyuanyuan/the-ninth-shop",
+   "url": "https://github.com/workingyuanyuan/the-ninth-shop",
+   "homepage": "https://yuanaruru.com/the-ninth-shop/",
+   "description": "雨後東京的第一人稱探索遊戲，記錄 GPT-6.3 Astra 如何以 Three.js、全域光照與空間音效打造瀏覽器中的互動街區。",
+   "stars": 0,
+   "pushed_at": "2026-12-18T15:17:03Z",
+   "topics": [
+    "browser-game",
+    "global-illumination",
+    "gpt-6-3-astra",
+    "hdr",
+    "threejs",
+    "tokyo",
+    "web-audio",
+    "webgl"
+   ],
+   "status": "reported",
+   "found": "2026-12-19"
+  },
+  {
+   "repo": "az9713/gpt-6.3-astra-persistent-mode-demo",
+   "url": "https://github.com/az9713/gpt-6.3-astra-persistent-mode-demo",
+   "homepage": "https://az9713.github.io/gpt-6.3-astra-persistent-mode-demo/",
+   "description": "Walk 5.2 km from North Point to Central on Hong Kong Island in your browser. GPT-6.3 Astra built this real-time 3D tour with Three.js in 179 minutes using Codex Persistent mode. Includes the original prompt, usage data and cost estimates.",
+   "stars": 0,
+   "pushed_at": "2026-12-18T12:37:28Z",
+   "topics": [
+    "3d-graphics",
+    "ai-agents",
+    "ai-assisted-development",
+    "browser-game",
+    "global-illumination",
+    "gpt-6-3-astra",
+    "hong-kong",
+    "javascript"
+   ],
+   "status": "reported",
+   "found": "2026-12-19"
   }
  ]
 }
