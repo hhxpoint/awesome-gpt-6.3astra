@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "candidates": [
   {
    "repo": "ishuagrawal/procedural-anime-duel",
@@ -766,6 +766,140 @@
    ],
    "status": "reported",
    "found": "2026-12-19"
+  },
+  {
+   "repo": "gammon-bio/codex-claude-code",
+   "url": "https://github.com/gammon-bio/codex-claude-code",
+   "homepage": "",
+   "description": "Claude Code skill and subagent that ask OpenAI's GPT-6.3 Astra, via the Codex CLI in its read-only sandbox, for a final-pass second opinion on work Claude agents already built and reviewed: headline-claim checks on analyses, architecture re",
+   "stars": 0,
+   "pushed_at": "2026-12-19T18:33:01Z",
+   "topics": [],
+   "status": "reported",
+   "found": "2026-12-20"
+  },
+  {
+   "repo": "Nordix1/SkyVitals-Updates",
+   "url": "https://github.com/Nordix1/SkyVitals-Updates",
+   "homepage": "",
+   "description": "SkyVitals Flight Studio by Air Glow · Experimental FPV Blackbox analysis for macOS. Check filters and tuning separately. Ask Thyra offline or let GPT-6.3 Astra explain selected flight measurements through ChatGPT. You review each request be",
+   "stars": 0,
+   "pushed_at": "2026-12-19T17:37:28Z",
+   "topics": [],
+   "status": "reported",
+   "found": "2026-12-20"
+  },
+  {
+   "repo": "Hashmaster82/VELVYNIL",
+   "url": "https://github.com/Hashmaster82/VELVYNIL",
+   "homepage": "",
+   "description": "Виниловая DJ-установка на Python для Windows. Две 3D-деки, скретч и автосведение MP3. Создано при помощи GPT-6.3 Astra.",
+   "stars": 0,
+   "pushed_at": "2026-12-19T17:23:22Z",
+   "topics": [],
+   "status": "reported",
+   "found": "2026-12-20"
+  },
+  {
+   "repo": "petergpt/salmon-run",
+   "url": "https://github.com/petergpt/salmon-run",
+   "homepage": "https://salmon.petergostev.chatgpt.site/",
+   "description": "You’re a salmon fillet. Swim a WebGPU river, dive under fallen trees and leap through the rapids. Made by GPT-6.3 Astra.",
+   "stars": 23,
+   "pushed_at": "2026-12-19T16:23:59Z",
+   "topics": [
+    "browser-game",
+    "javascript",
+    "water-simulation",
+    "webgpu",
+    "wgsl"
+   ],
+   "status": "reported",
+   "found": "2026-12-20"
+  },
+  {
+   "repo": "swjTheDad/HMH",
+   "url": "https://github.com/swjTheDad/HMH",
+   "homepage": "",
+   "description": "HMH: Human -> Meta-Human -> Humanoid video-to-physics loco-manipulation pipeline (Sol & Neon, pre-GPT-6.3 Astra)",
+   "stars": 0,
+   "pushed_at": "2026-12-19T15:35:49Z",
+   "topics": [],
+   "status": "reported",
+   "found": "2026-12-20"
+  },
+  {
+   "repo": "ammosu/off-at-ten",
+   "url": "https://github.com/ammosu/off-at-ten",
+   "homepage": "",
+   "description": "十樓下班 · A 50-second phone video of a lift ride, rebuilt in code as a walkable three.js scene by GPT-6.3 Astra in one 6-hour session",
+   "stars": 0,
+   "pushed_at": "2026-12-19T15:00:23Z",
+   "topics": [],
+   "status": "reported",
+   "found": "2026-12-20"
+  },
+  {
+   "repo": "qiujifeng40-ai/codex-sprint-watch-movement",
+   "url": "https://github.com/qiujifeng40-ai/codex-sprint-watch-movement",
+   "homepage": "",
+   "description": "机械表芯互动博物馆 - Interactive Mechanical Watch Movement Museum (Codex gpt-6.3-astra)",
+   "stars": 0,
+   "pushed_at": "2026-12-19T14:47:50Z",
+   "topics": [],
+   "status": "reported",
+   "found": "2026-12-20"
+  },
+  {
+   "repo": "KyrieAI-Lab/city-sandbox-astra",
+   "url": "https://github.com/KyrieAI-Lab/city-sandbox-astra",
+   "homepage": "",
+   "description": "必须使用 GPT-6.3Astra ｜ 独立 Blender 城市沙盘 Skill · 真实城区高精度建模、穿越机航拍与断点续渲",
+   "stars": 3,
+   "pushed_at": "2026-12-17T08:54:45Z",
+   "topics": [],
+   "status": "reported",
+   "found": "2026-12-20"
+  },
+  {
+   "repo": "Deztal-Lite/codex-fingerprint-guard",
+   "url": "https://github.com/Deztal-Lite/codex-fingerprint-guard",
+   "homepage": "",
+   "description": "Dubias model-fingerprint guard plugin for Codex - checks whether GPT-6.3 Astra answers come from the expected model.",
+   "stars": 2,
+   "pushed_at": "2026-12-19T14:31:29Z",
+   "topics": [
+    "ai-safety",
+    "codex",
+    "codex-plugin",
+    "dubias",
+    "gpt-6-astra",
+    "lmfpd",
+    "model-fingerprint",
+    "openai"
+   ],
+   "status": "reported",
+   "found": "2026-12-20"
+  },
+  {
+   "repo": "xindomusic/pulsebreak",
+   "url": "https://github.com/xindomusic/pulsebreak",
+   "homepage": "",
+   "description": "An experiment building a native 3D Mac game with GPT-6 Astra inside Codex. Godot, procedural assets, and three documented review loops.",
+   "stars": 2,
+   "pushed_at": "2026-12-19T06:03:08Z",
+   "topics": [
+    "ai-experiment",
+    "apple-silicon",
+    "codex",
+    "game-development",
+    "gdscript",
+    "godot",
+    "gpt-6-astra",
+    "roguelite"
+   ],
+   "status": "reported",
+   "found": "2026-12-20"
   }
  ]
 }

@@ -1,27 +1,19 @@
 10 new repositories matched the Astra queries in the last 24 hours.
 Review each one before adding: a real build, a preview, and a clear link back.
 
-- [ ] **[Welloty/black-hole](https://github.com/Welloty/black-hole)** — ★ 0 · A cinematic, interactive black hole simulator created by GPT 6.3 Astra.
-  - live: https://welloty.github.io/black-hole/
-- [ ] **[Rafiaminhaj/astraheal](https://github.com/Rafiaminhaj/astraheal)** — ★ 0 · Autonomous Self-Healing Codebase & Bug-Fixing Agent powered by GPT-6.3 Astra - real sandbox verification, LCS diffs, blast-radius graph & Auto-PR
-  - live: https://astraheal.vercel.app
-  - topics: `ai-agent` `bug-fixing` `devtools` `framer-motion` `gpt-6-3-astra` `openai` `react` `self-healing`
-- [ ] **[isially/gpt-astra-blender-android](https://github.com/isially/gpt-astra-blender-android)** — ★ 0 · GPT-6.3 Astra × Blender｜科幻机器人装配动画展示 · 可独立渲染的 Blender 试模与视频后期、跟踪、海报排版源码
-- [ ] **[ak10082247-max/yata-mirror](https://github.com/ak10082247-max/yata-mirror)** — ★ 0 · Closed-door acoustic-visual presence & bearing checker powered by GPT-6.3 Astra
-  - live: https://yata-mirror.vercel.app
-- [ ] **[KrishnaSathvik/Sennie](https://github.com/KrishnaSathvik/Sennie)** — ★ 0 · An AI companion you can talk to, play music for and share recordings and videos with. Built with GPT-6.3 Astra.
-  - live: https://www.sennie.app/
-  - topics: `ai-companion` `audio` `gpt-astra` `multimodal` `nextjs` `react` `supabase` `typescript`
-- [ ] **[flisk-sh/websites](https://github.com/flisk-sh/websites)** — ★ 0 · Live sites made with AI models, side by side. Starts with OpenAI GPT-6.3 Astra. https://websites.flisk.si
-  - live: https://websites.flisk.si
-  - topics: `ai-showcase` `flisk` `gpt-6-3-astra`
-- [ ] **[helloworldzzx/qichuan](https://github.com/helloworldzzx/qichuan)** — ★ 1 · 一款GPT 6.3astra写的国风经营小游戏
-- [ ] **[intrepion/clean-room-SimCity-Classic-rust-OpenAI-GPT-6.3-Astra-Ultra](https://github.com/intrepion/clean-room-SimCity-Classic-rust-OpenAI-GPT-6.3-Astra-Ultra)** — ★ 0 · https://en.wikipedia.org/wiki/SimCity_(1989_video_game)
-- [ ] **[workingyuanyuan/the-ninth-shop](https://github.com/workingyuanyuan/the-ninth-shop)** — ★ 0 · 雨後東京的第一人稱探索遊戲，記錄 GPT-6.3 Astra 如何以 Three.js、全域光照與空間音效打造瀏覽器中的互動街區。
-  - live: https://yuanaruru.com/the-ninth-shop/
-  - topics: `browser-game` `global-illumination` `gpt-6-3-astra` `hdr` `threejs` `tokyo` `web-audio` `webgl`
-- [ ] **[az9713/gpt-6.3-astra-persistent-mode-demo](https://github.com/az9713/gpt-6.3-astra-persistent-mode-demo)** — ★ 0 · Walk 5.2 km from North Point to Central on Hong Kong Island in your browser. GPT-6.3 Astra built this real-time 3D tour with Three.js in 179 minutes using Codex Persistent mode. Includes the original prompt, usage data and cost estimates.
-  - live: https://az9713.github.io/gpt-6.3-astra-persistent-mode-demo/
-  - topics: `3d-graphics` `ai-agents` `ai-assisted-development` `browser-game` `global-illumination` `gpt-6-3-astra` `hong-kong` `javascript`
+- [ ] **[gammon-bio/codex-claude-code](https://github.com/gammon-bio/codex-claude-code)** — ★ 0 · Claude Code skill and subagent that ask OpenAI's GPT-6.3 Astra, via the Codex CLI in its read-only sandbox, for a final-pass second opinion on work Claude agents already built and reviewed: headline-claim checks on analyses, architecture re
+- [ ] **[Nordix1/SkyVitals-Updates](https://github.com/Nordix1/SkyVitals-Updates)** — ★ 0 · SkyVitals Flight Studio by Air Glow · Experimental FPV Blackbox analysis for macOS. Check filters and tuning separately. Ask Thyra offline or let GPT-6.3 Astra explain selected flight measurements through ChatGPT. You review each request be
+- [ ] **[Hashmaster82/VELVYNIL](https://github.com/Hashmaster82/VELVYNIL)** — ★ 0 · Виниловая DJ-установка на Python для Windows. Две 3D-деки, скретч и автосведение MP3. Создано при помощи GPT-6.3 Astra.
+- [ ] **[petergpt/salmon-run](https://github.com/petergpt/salmon-run)** — ★ 23 · You’re a salmon fillet. Swim a WebGPU river, dive under fallen trees and leap through the rapids. Made by GPT-6.3 Astra.
+  - live: https://salmon.petergostev.chatgpt.site/
+  - topics: `browser-game` `javascript` `water-simulation` `webgpu` `wgsl`
+- [ ] **[swjTheDad/HMH](https://github.com/swjTheDad/HMH)** — ★ 0 · HMH: Human -> Meta-Human -> Humanoid video-to-physics loco-manipulation pipeline (Sol & Neon, pre-GPT-6.3 Astra)
+- [ ] **[ammosu/off-at-ten](https://github.com/ammosu/off-at-ten)** — ★ 0 · 十樓下班 · A 50-second phone video of a lift ride, rebuilt in code as a walkable three.js scene by GPT-6.3 Astra in one 6-hour session
+- [ ] **[qiujifeng40-ai/codex-sprint-watch-movement](https://github.com/qiujifeng40-ai/codex-sprint-watch-movement)** — ★ 0 · 机械表芯互动博物馆 - Interactive Mechanical Watch Movement Museum (Codex gpt-6.3-astra)
+- [ ] **[KyrieAI-Lab/city-sandbox-astra](https://github.com/KyrieAI-Lab/city-sandbox-astra)** — ★ 3 · 必须使用 GPT-6.3Astra ｜ 独立 Blender 城市沙盘 Skill · 真实城区高精度建模、穿越机航拍与断点续渲
+- [ ] **[Deztal-Lite/codex-fingerprint-guard](https://github.com/Deztal-Lite/codex-fingerprint-guard)** — ★ 2 · Dubias model-fingerprint guard plugin for Codex - checks whether GPT-6.3 Astra answers come from the expected model.
+  - topics: `ai-safety` `codex` `codex-plugin` `dubias` `gpt-6-astra` `lmfpd` `model-fingerprint` `openai`
+- [ ] **[xindomusic/pulsebreak](https://github.com/xindomusic/pulsebreak)** — ★ 2 · An experiment building a native 3D Mac game with GPT-6 Astra inside Codex. Godot, procedural assets, and three documented review loops.
+  - topics: `ai-experiment` `apple-silicon` `codex` `game-development` `gdscript` `godot` `gpt-6-astra` `roguelite`
 
 Accepted works: add the entry to `data/works.json`, encode a preview and run `python scripts/build.py`.
