@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "candidates": [
   {
    "repo": "ishuagrawal/procedural-anime-duel",
@@ -900,6 +900,108 @@
    ],
    "status": "reported",
    "found": "2026-12-20"
+  },
+  {
+   "repo": "bobaaaai/teapot-effect",
+   "url": "https://github.com/bobaaaai/teapot-effect",
+   "homepage": "",
+   "description": "Can spout shape stop the teapot effect? 54 lips, 888 2D SPH runs, data, verify script and video. Study by GPT-6.3 Astra.",
+   "stars": 0,
+   "pushed_at": "2026-12-20T15:32:20Z",
+   "topics": [],
+   "status": "reported",
+   "found": "2026-12-21"
+  },
+  {
+   "repo": "Mh12332/astra-dragon",
+   "url": "https://github.com/Mh12332/astra-dragon",
+   "homepage": "",
+   "description": "星轨与流墨 ｜ GPT-6.3 Astra 龙娘交互设定集 · 非官方拟人创作",
+   "stars": 0,
+   "pushed_at": "2026-12-20T14:05:47Z",
+   "topics": [],
+   "status": "reported",
+   "found": "2026-12-21"
+  },
+  {
+   "repo": "Ma-Jt/tidegrave",
+   "url": "https://github.com/Ma-Jt/tidegrave",
+   "homepage": "https://github.com/Ma-Jt/tidegrave/releases/latest",
+   "description": "《潮骨》是由GPT 6.3Astra经一句话生成持续工作24小时的大作。一个无名收灯人，走过悬海下的七座城。原创 3D 魂类动作角色扮演游戏 · macOS Apple 芯片及 Windows 下载、玩法与实机展示",
+   "stars": 1,
+   "pushed_at": "2026-12-20T08:05:04Z",
+   "topics": [
+    "action-rpg",
+    "dark-fantasy",
+    "godot",
+    "indie-game",
+    "macos",
+    "singleplayer",
+    "soulslike",
+    "windows"
+   ],
+   "status": "reported",
+   "found": "2026-12-21"
+  },
+  {
+   "repo": "danyiimp/astra-worlds-2026-kowloon-1989",
+   "url": "https://github.com/danyiimp/astra-worlds-2026-kowloon-1989",
+   "homepage": "https://danyiimp.github.io/astra-worlds-2026-kowloon-1989/",
+   "description": "Kowloon Walled City 1989: a walkable, evolving Three.js city. Astra Worlds 2026, built with GPT-6.3 Astra.",
+   "stars": 0,
+   "pushed_at": "2026-12-20T07:37:58Z",
+   "topics": [
+    "astra-worlds",
+    "codex",
+    "gpt-6-3-astra",
+    "kowloon",
+    "openai",
+    "procedural-audio",
+    "threejs",
+    "webgl"
+   ],
+   "status": "reported",
+   "found": "2026-12-21"
+  },
+  {
+   "repo": "danyiimp/astra-worlds-2026-feline-navidad",
+   "url": "https://github.com/danyiimp/astra-worlds-2026-feline-navidad",
+   "homepage": "https://danyiimp.github.io/astra-worlds-2026-feline-navidad/",
+   "description": "FELINE NAVIDAD: you are the Christmas tree, the cat is coming for your ornaments. Astra Worlds 2026, built with GPT-6.3 Astra.",
+   "stars": 0,
+   "pushed_at": "2026-12-20T07:37:56Z",
+   "topics": [
+    "astra-worlds",
+    "christmas",
+    "codex",
+    "game",
+    "gpt-6-3-astra",
+    "openai",
+    "procedural-audio",
+    "threejs"
+   ],
+   "status": "reported",
+   "found": "2026-12-21"
+  },
+  {
+   "repo": "maxya/Veritas",
+   "url": "https://github.com/maxya/Veritas",
+   "homepage": "",
+   "description": "Local lip reading and interview video analysis inspired by the “Astra 6.3 lie detector” demo. Track blinks and mouth movement, then check predicted words against a transcript. Runs on CPU without Astra. No truthfulness scores.",
+   "stars": 0,
+   "pushed_at": "2026-12-20T17:48:19Z",
+   "topics": [
+    "astra-video-analysis",
+    "blink-detection",
+    "computer-vision",
+    "cpu-inference",
+    "docker-compose",
+    "face-tracking",
+    "facial-landmarks",
+    "golang"
+   ],
+   "status": "reported",
+   "found": "2026-12-21"
   }
  ]
 }

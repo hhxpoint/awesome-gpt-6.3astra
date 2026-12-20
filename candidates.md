@@ -1,19 +1,18 @@
-10 new repositories matched the Astra queries in the last 24 hours.
+6 new repositories matched the Astra queries in the last 24 hours.
 Review each one before adding: a real build, a preview, and a clear link back.
 
-- [ ] **[gammon-bio/codex-claude-code](https://github.com/gammon-bio/codex-claude-code)** — ★ 0 · Claude Code skill and subagent that ask OpenAI's GPT-6.3 Astra, via the Codex CLI in its read-only sandbox, for a final-pass second opinion on work Claude agents already built and reviewed: headline-claim checks on analyses, architecture re
-- [ ] **[Nordix1/SkyVitals-Updates](https://github.com/Nordix1/SkyVitals-Updates)** — ★ 0 · SkyVitals Flight Studio by Air Glow · Experimental FPV Blackbox analysis for macOS. Check filters and tuning separately. Ask Thyra offline or let GPT-6.3 Astra explain selected flight measurements through ChatGPT. You review each request be
-- [ ] **[Hashmaster82/VELVYNIL](https://github.com/Hashmaster82/VELVYNIL)** — ★ 0 · Виниловая DJ-установка на Python для Windows. Две 3D-деки, скретч и автосведение MP3. Создано при помощи GPT-6.3 Astra.
-- [ ] **[petergpt/salmon-run](https://github.com/petergpt/salmon-run)** — ★ 23 · You’re a salmon fillet. Swim a WebGPU river, dive under fallen trees and leap through the rapids. Made by GPT-6.3 Astra.
-  - live: https://salmon.petergostev.chatgpt.site/
-  - topics: `browser-game` `javascript` `water-simulation` `webgpu` `wgsl`
-- [ ] **[swjTheDad/HMH](https://github.com/swjTheDad/HMH)** — ★ 0 · HMH: Human -> Meta-Human -> Humanoid video-to-physics loco-manipulation pipeline (Sol & Neon, pre-GPT-6.3 Astra)
-- [ ] **[ammosu/off-at-ten](https://github.com/ammosu/off-at-ten)** — ★ 0 · 十樓下班 · A 50-second phone video of a lift ride, rebuilt in code as a walkable three.js scene by GPT-6.3 Astra in one 6-hour session
-- [ ] **[qiujifeng40-ai/codex-sprint-watch-movement](https://github.com/qiujifeng40-ai/codex-sprint-watch-movement)** — ★ 0 · 机械表芯互动博物馆 - Interactive Mechanical Watch Movement Museum (Codex gpt-6.3-astra)
-- [ ] **[KyrieAI-Lab/city-sandbox-astra](https://github.com/KyrieAI-Lab/city-sandbox-astra)** — ★ 3 · 必须使用 GPT-6.3Astra ｜ 独立 Blender 城市沙盘 Skill · 真实城区高精度建模、穿越机航拍与断点续渲
-- [ ] **[Deztal-Lite/codex-fingerprint-guard](https://github.com/Deztal-Lite/codex-fingerprint-guard)** — ★ 2 · Dubias model-fingerprint guard plugin for Codex - checks whether GPT-6.3 Astra answers come from the expected model.
-  - topics: `ai-safety` `codex` `codex-plugin` `dubias` `gpt-6-astra` `lmfpd` `model-fingerprint` `openai`
-- [ ] **[xindomusic/pulsebreak](https://github.com/xindomusic/pulsebreak)** — ★ 2 · An experiment building a native 3D Mac game with GPT-6 Astra inside Codex. Godot, procedural assets, and three documented review loops.
-  - topics: `ai-experiment` `apple-silicon` `codex` `game-development` `gdscript` `godot` `gpt-6-astra` `roguelite`
+- [ ] **[bobaaaai/teapot-effect](https://github.com/bobaaaai/teapot-effect)** — ★ 0 · Can spout shape stop the teapot effect? 54 lips, 888 2D SPH runs, data, verify script and video. Study by GPT-6.3 Astra.
+- [ ] **[Mh12332/astra-dragon](https://github.com/Mh12332/astra-dragon)** — ★ 0 · 星轨与流墨 ｜ GPT-6.3 Astra 龙娘交互设定集 · 非官方拟人创作
+- [ ] **[Ma-Jt/tidegrave](https://github.com/Ma-Jt/tidegrave)** — ★ 1 · 《潮骨》是由GPT 6.3Astra经一句话生成持续工作24小时的大作。一个无名收灯人，走过悬海下的七座城。原创 3D 魂类动作角色扮演游戏 · macOS Apple 芯片及 Windows 下载、玩法与实机展示
+  - live: https://github.com/Ma-Jt/tidegrave/releases/latest
+  - topics: `action-rpg` `dark-fantasy` `godot` `indie-game` `macos` `singleplayer` `soulslike` `windows`
+- [ ] **[danyiimp/astra-worlds-2026-kowloon-1989](https://github.com/danyiimp/astra-worlds-2026-kowloon-1989)** — ★ 0 · Kowloon Walled City 1989: a walkable, evolving Three.js city. Astra Worlds 2026, built with GPT-6.3 Astra.
+  - live: https://danyiimp.github.io/astra-worlds-2026-kowloon-1989/
+  - topics: `astra-worlds` `codex` `gpt-6-3-astra` `kowloon` `openai` `procedural-audio` `threejs` `webgl`
+- [ ] **[danyiimp/astra-worlds-2026-feline-navidad](https://github.com/danyiimp/astra-worlds-2026-feline-navidad)** — ★ 0 · FELINE NAVIDAD: you are the Christmas tree, the cat is coming for your ornaments. Astra Worlds 2026, built with GPT-6.3 Astra.
+  - live: https://danyiimp.github.io/astra-worlds-2026-feline-navidad/
+  - topics: `astra-worlds` `christmas` `codex` `game` `gpt-6-3-astra` `openai` `procedural-audio` `threejs`
+- [ ] **[maxya/Veritas](https://github.com/maxya/Veritas)** — ★ 0 · Local lip reading and interview video analysis inspired by the “Astra 6.3 lie detector” demo. Track blinks and mouth movement, then check predicted words against a transcript. Runs on CPU without Astra. No truthfulness scores.
+  - topics: `astra-video-analysis` `blink-detection` `computer-vision` `cpu-inference` `docker-compose` `face-tracking` `facial-landmarks` `golang`
 
 Accepted works: add the entry to `data/works.json`, encode a preview and run `python scripts/build.py`.
