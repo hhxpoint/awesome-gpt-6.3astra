@@ -4,7 +4,7 @@
 
 精选 **GPT-6.3 Astra** 生成的图形、3D、游戏与短片——每张卡片都是静音短预览，并直接链回原作者的原帖或仓库。
 
-![works](https://img.shields.io/badge/works-56-7c3aed?style=flat-square) ![previews](https://img.shields.io/badge/previews-48-22d3ee?style=flat-square) ![categories](https://img.shields.io/badge/categories-5-6366f1?style=flat-square) ![projects](https://img.shields.io/badge/GitHub-12-181717?style=flat-square&logo=github) ![license](https://img.shields.io/badge/license-CC0--1.0-34d399?style=flat-square) ![updated](https://img.shields.io/badge/updated-2026--12--21-94a3b8?style=flat-square)
+![works](https://img.shields.io/badge/works-56-7c3aed?style=flat-square) ![previews](https://img.shields.io/badge/previews-48-22d3ee?style=flat-square) ![categories](https://img.shields.io/badge/categories-5-6366f1?style=flat-square) ![projects](https://img.shields.io/badge/GitHub-12-181717?style=flat-square&logo=github) ![license](https://img.shields.io/badge/license-CC0--1.0-34d399?style=flat-square) ![updated](https://img.shields.io/badge/updated-2026--12--22-94a3b8?style=flat-square)
 
 [English](README.md) · **简体中文**
 
@@ -369,4 +369,4 @@ _粒子、着色器、字体与模拟：支撑起其他一切的手艺。_ · **
 
 ---
 
-<sub>本页由 `scripts/build.py` 从 `data/works.json` 生成——请改数据，不要手改 README。 · 最后更新 2026-12-21 · 56 件作品 · 48 个动态预览 · nightly 22:30 UTC+8</sub>
+<sub>本页由 `scripts/build.py` 从 `data/works.json` 生成——请改数据，不要手改 README。 · 最后更新 2026-12-22 · 56 件作品 · 48 个动态预览 · nightly 22:30 UTC+8</sub>

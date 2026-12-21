@@ -1,18 +1,22 @@
-6 new repositories matched the Astra queries in the last 24 hours.
+9 new repositories matched the Astra queries in the last 24 hours.
 Review each one before adding: a real build, a preview, and a clear link back.
 
-- [ ] **[bobaaaai/teapot-effect](https://github.com/bobaaaai/teapot-effect)** — ★ 0 · Can spout shape stop the teapot effect? 54 lips, 888 2D SPH runs, data, verify script and video. Study by GPT-6.3 Astra.
-- [ ] **[Mh12332/astra-dragon](https://github.com/Mh12332/astra-dragon)** — ★ 0 · 星轨与流墨 ｜ GPT-6.3 Astra 龙娘交互设定集 · 非官方拟人创作
-- [ ] **[Ma-Jt/tidegrave](https://github.com/Ma-Jt/tidegrave)** — ★ 1 · 《潮骨》是由GPT 6.3Astra经一句话生成持续工作24小时的大作。一个无名收灯人，走过悬海下的七座城。原创 3D 魂类动作角色扮演游戏 · macOS Apple 芯片及 Windows 下载、玩法与实机展示
-  - live: https://github.com/Ma-Jt/tidegrave/releases/latest
-  - topics: `action-rpg` `dark-fantasy` `godot` `indie-game` `macos` `singleplayer` `soulslike` `windows`
-- [ ] **[danyiimp/astra-worlds-2026-kowloon-1989](https://github.com/danyiimp/astra-worlds-2026-kowloon-1989)** — ★ 0 · Kowloon Walled City 1989: a walkable, evolving Three.js city. Astra Worlds 2026, built with GPT-6.3 Astra.
-  - live: https://danyiimp.github.io/astra-worlds-2026-kowloon-1989/
-  - topics: `astra-worlds` `codex` `gpt-6-3-astra` `kowloon` `openai` `procedural-audio` `threejs` `webgl`
-- [ ] **[danyiimp/astra-worlds-2026-feline-navidad](https://github.com/danyiimp/astra-worlds-2026-feline-navidad)** — ★ 0 · FELINE NAVIDAD: you are the Christmas tree, the cat is coming for your ornaments. Astra Worlds 2026, built with GPT-6.3 Astra.
-  - live: https://danyiimp.github.io/astra-worlds-2026-feline-navidad/
-  - topics: `astra-worlds` `christmas` `codex` `game` `gpt-6-3-astra` `openai` `procedural-audio` `threejs`
-- [ ] **[maxya/Veritas](https://github.com/maxya/Veritas)** — ★ 0 · Local lip reading and interview video analysis inspired by the “Astra 6.3 lie detector” demo. Track blinks and mouth movement, then check predicted words against a transcript. Runs on CPU without Astra. No truthfulness scores.
-  - topics: `astra-video-analysis` `blink-detection` `computer-vision` `cpu-inference` `docker-compose` `face-tracking` `facial-landmarks` `golang`
+- [ ] **[TheAbsoluteInterface/freehand-hyperneuralese](https://github.com/TheAbsoluteInterface/freehand-hyperneuralese)** — ★ 2 · Hyperhand for Freehand on Linux. One-call Rust repairs used 89.1% fewer tokens on DeepSeek Flash and 67.9% fewer on gpt-6.3-astra in separate paired trials. Explore task-level results, offline replay notes and the full-session cost calculat
+  - live: https://theabsoluteinterface.github.io/freehand-hyperneuralese/
+  - topics: `bash` `freehand` `konsole` `terminal-animation` `token-efficiency`
+- [ ] **[AlanJLJ2202/a_world_within](https://github.com/AlanJLJ2202/a_world_within)** — ★ 0 · Explore a garden in Guanajuato, Mexico, as a hummingbird, frog, ant or butterfly. Fly between flowers, follow a trail underground and dive into a drop of water. A 3D world built with Three.js and WebGL 2 for the GPT-6.3 Astra Worlds Challen
+- [ ] **[VNRennsport/ApexRelay](https://github.com/VNRennsport/ApexRelay)** — ★ 0 · A GPT-6.3 Astra vibe-coded application for Windows and Android that converts sim racing games force feedback info into smartphone vibrations while also providing a driving interface, just like if you're playing a mobile racing game.
+- [ ] **[aldeahorizontecanal-arch/bocachica-memoria-del-agua](https://github.com/aldeahorizontecanal-arch/bocachica-memoria-del-agua)** — ★ 0 · Bocachica · La memoria del agua | A bilingual 3D planning game for Tierra Bomba, Colombia. Aldea Horizonte · GPT-6.3 Astra Worlds.
+- [ ] **[will-decker/a-hole-in-the-sun](https://github.com/will-decker/a-hole-in-the-sun)** — ★ 1 · 6,144 starlings, an interactive eclipse and a procedural starling eye in Three.js. Built with GPT-6.3 Astra.
+  - live: https://a-hole-in-the-sun.vercel.app/
+- [ ] **[ggiftkin-bit/room3d-astra-tour](https://github.com/ggiftkin-bit/room3d-astra-tour)** — ★ 0 · Interactive 3D room & hallway virtual tour built with Three.js and GPT-6.3 Astra
+- [ ] **[vytorrennan/gpt-6.3-astra-test](https://github.com/vytorrennan/gpt-6.3-astra-test)** — ★ 0 · create an astuning website, make it inspired by voxel games like minecraft, it should be a personal page from a developer
+  - live: https://gpt-6-3-astra-test.vercel.app/
+- [ ] **[StarKnightt/northern-run](https://github.com/StarKnightt/northern-run)** — ★ 1 · A husky sled ride under the northern lights, built by GPT-6.3 Astra in three.js. No images, no 3D models. Play it in your browser.
+  - live: https://starknightt.github.io/northern-run/
+  - topics: `aurora` `browser` `gpt-6-3-astra` `threejs` `webgl`
+- [ ] **[modelpop-ai/gpt-6-3-astra-api](https://github.com/modelpop-ai/gpt-6-3-astra-api)** — ★ 0 · Zero-dependency Python & Node.js SDK & CLI for GPT-6.3 Astra ($1.80/$9.00 per 1M, $0.09 cache, -77.5% off OpenAI & flat across 1.05M context with zero >272K surge) — /v1/chat/completions & /v1/responses.
+  - live: https://modelpop.dev/pricing/gpt-6.3-astra
+  - topics: `ai-api-gateway` `gpt-6-3-astra` `llm-api` `modelpop` `nodejs` `openai-api` `python` `responses-api`
 
 Accepted works: add the entry to `data/works.json`, encode a preview and run `python scripts/build.py`.

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "candidates": [
   {
    "repo": "ishuagrawal/procedural-anime-duel",
@@ -1002,6 +1002,126 @@
    ],
    "status": "reported",
    "found": "2026-12-21"
+  },
+  {
+   "repo": "TheAbsoluteInterface/freehand-hyperneuralese",
+   "url": "https://github.com/TheAbsoluteInterface/freehand-hyperneuralese",
+   "homepage": "https://theabsoluteinterface.github.io/freehand-hyperneuralese/",
+   "description": "Hyperhand for Freehand on Linux. One-call Rust repairs used 89.1% fewer tokens on DeepSeek Flash and 67.9% fewer on gpt-6.3-astra in separate paired trials. Explore task-level results, offline replay notes and the full-session cost calculat",
+   "stars": 2,
+   "pushed_at": "2026-12-21T21:27:21Z",
+   "topics": [
+    "bash",
+    "freehand",
+    "konsole",
+    "terminal-animation",
+    "token-efficiency"
+   ],
+   "status": "reported",
+   "found": "2026-12-22"
+  },
+  {
+   "repo": "AlanJLJ2202/a_world_within",
+   "url": "https://github.com/AlanJLJ2202/a_world_within",
+   "homepage": "",
+   "description": "Explore a garden in Guanajuato, Mexico, as a hummingbird, frog, ant or butterfly. Fly between flowers, follow a trail underground and dive into a drop of water. A 3D world built with Three.js and WebGL 2 for the GPT-6.3 Astra Worlds Challen",
+   "stars": 0,
+   "pushed_at": "2026-12-21T20:52:57Z",
+   "topics": [],
+   "status": "reported",
+   "found": "2026-12-22"
+  },
+  {
+   "repo": "VNRennsport/ApexRelay",
+   "url": "https://github.com/VNRennsport/ApexRelay",
+   "homepage": "",
+   "description": "A GPT-6.3 Astra vibe-coded application for Windows and Android that converts sim racing games force feedback info into smartphone vibrations while also providing a driving interface, just like if you're playing a mobile racing game.",
+   "stars": 0,
+   "pushed_at": "2026-12-21T19:18:19Z",
+   "topics": [],
+   "status": "reported",
+   "found": "2026-12-22"
+  },
+  {
+   "repo": "aldeahorizontecanal-arch/bocachica-memoria-del-agua",
+   "url": "https://github.com/aldeahorizontecanal-arch/bocachica-memoria-del-agua",
+   "homepage": "",
+   "description": "Bocachica · La memoria del agua | A bilingual 3D planning game for Tierra Bomba, Colombia. Aldea Horizonte · GPT-6.3 Astra Worlds.",
+   "stars": 0,
+   "pushed_at": "2026-12-21T18:40:35Z",
+   "topics": [],
+   "status": "reported",
+   "found": "2026-12-22"
+  },
+  {
+   "repo": "will-decker/a-hole-in-the-sun",
+   "url": "https://github.com/will-decker/a-hole-in-the-sun",
+   "homepage": "https://a-hole-in-the-sun.vercel.app/",
+   "description": "6,144 starlings, an interactive eclipse and a procedural starling eye in Three.js. Built with GPT-6.3 Astra.",
+   "stars": 1,
+   "pushed_at": "2026-12-21T18:11:49Z",
+   "topics": [],
+   "status": "reported",
+   "found": "2026-12-22"
+  },
+  {
+   "repo": "ggiftkin-bit/room3d-astra-tour",
+   "url": "https://github.com/ggiftkin-bit/room3d-astra-tour",
+   "homepage": "",
+   "description": "Interactive 3D room & hallway virtual tour built with Three.js and GPT-6.3 Astra",
+   "stars": 0,
+   "pushed_at": "2026-12-21T18:04:30Z",
+   "topics": [],
+   "status": "reported",
+   "found": "2026-12-22"
+  },
+  {
+   "repo": "vytorrennan/gpt-6.3-astra-test",
+   "url": "https://github.com/vytorrennan/gpt-6.3-astra-test",
+   "homepage": "https://gpt-6-3-astra-test.vercel.app/",
+   "description": "create an astuning website, make it inspired by voxel games like minecraft, it should be a personal page from a developer",
+   "stars": 0,
+   "pushed_at": "2026-12-21T21:30:11Z",
+   "topics": [],
+   "status": "reported",
+   "found": "2026-12-22"
+  },
+  {
+   "repo": "StarKnightt/northern-run",
+   "url": "https://github.com/StarKnightt/northern-run",
+   "homepage": "https://starknightt.github.io/northern-run/",
+   "description": "A husky sled ride under the northern lights, built by GPT-6.3 Astra in three.js. No images, no 3D models. Play it in your browser.",
+   "stars": 1,
+   "pushed_at": "2026-12-21T13:37:18Z",
+   "topics": [
+    "aurora",
+    "browser",
+    "gpt-6-3-astra",
+    "threejs",
+    "webgl"
+   ],
+   "status": "reported",
+   "found": "2026-12-22"
+  },
+  {
+   "repo": "modelpop-ai/gpt-6-3-astra-api",
+   "url": "https://github.com/modelpop-ai/gpt-6-3-astra-api",
+   "homepage": "https://modelpop.dev/pricing/gpt-6.3-astra",
+   "description": "Zero-dependency Python & Node.js SDK & CLI for GPT-6.3 Astra ($1.80/$9.00 per 1M, $0.09 cache, -77.5% off OpenAI & flat across 1.05M context with zero >272K surge) — /v1/chat/completions & /v1/responses.",
+   "stars": 0,
+   "pushed_at": "2026-12-21T08:32:55Z",
+   "topics": [
+    "ai-api-gateway",
+    "gpt-6-3-astra",
+    "llm-api",
+    "modelpop",
+    "nodejs",
+    "openai-api",
+    "python",
+    "responses-api"
+   ],
+   "status": "reported",
+   "found": "2026-12-22"
   }
  ]
 }
