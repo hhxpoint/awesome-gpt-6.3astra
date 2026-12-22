@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "candidates": [
   {
    "repo": "ishuagrawal/procedural-anime-duel",
@@ -1122,6 +1122,127 @@
    ],
    "status": "reported",
    "found": "2026-12-22"
+  },
+  {
+   "repo": "aljoni/punchcard-66",
+   "url": "https://github.com/aljoni/punchcard-66",
+   "homepage": "",
+   "description": "A cross-platform retro puzzle platformer written entirely in Fortran. Repair a 1960s mainframe across 12 levels featuring programmable machinery, time reversal and procedural graphics and audio. Developed using GPT-6.3 Astra.",
+   "stars": 0,
+   "pushed_at": "2026-12-22T18:43:08Z",
+   "topics": [
+    "ai-generated",
+    "cross-platform",
+    "fortran",
+    "fortran77",
+    "game",
+    "game-development",
+    "gfortran",
+    "mainframe"
+   ],
+   "status": "reported",
+   "found": "2026-12-23"
+  },
+  {
+   "repo": "Sam1983Aing/opus-5-6-vs-astra-6-3",
+   "url": "https://github.com/Sam1983Aing/opus-5-6-vs-astra-6-3",
+   "homepage": "https://sam1983aing.github.io/opus-5-6-vs-astra-6-3/",
+   "description": "Two real time 3D mountain bike heroes from the same idea, one by Claude Opus 5.6 and one by GPT-6.3 Astra. Live demos, full code, a starter prompt and every prompt from the video.",
+   "stars": 0,
+   "pushed_at": "2026-12-22T18:20:02Z",
+   "topics": [
+    "claude",
+    "creative-coding",
+    "landing-page",
+    "threejs",
+    "webgl"
+   ],
+   "status": "reported",
+   "found": "2026-12-23"
+  },
+  {
+   "repo": "RemakeBench/wetline-gpt-6.3-astra",
+   "url": "https://github.com/RemakeBench/wetline-gpt-6.3-astra",
+   "homepage": "",
+   "description": "RemakeBench C++ film → game: WETLINE (rally) by GPT 6.3 Astra, xhigh, Codex CLI. C++ path-traced film + Three.js WebGPU game built with Higgsfield.",
+   "stars": 0,
+   "pushed_at": "2026-12-22T17:49:56Z",
+   "topics": [],
+   "status": "reported",
+   "found": "2026-12-23"
+  },
+  {
+   "repo": "RemakeBench/lantern-gpt-6.3-astra",
+   "url": "https://github.com/RemakeBench/lantern-gpt-6.3-astra",
+   "homepage": "",
+   "description": "RemakeBench C++ film → game: LANTERN (space) by GPT 6.3 Astra, xhigh, Codex CLI. C++ path-traced film + Three.js WebGPU game built with Higgsfield.",
+   "stars": 0,
+   "pushed_at": "2026-12-22T17:48:18Z",
+   "topics": [],
+   "status": "reported",
+   "found": "2026-12-23"
+  },
+  {
+   "repo": "Elik646/video-motion-lab",
+   "url": "https://github.com/Elik646/video-motion-lab",
+   "homepage": "",
+   "description": "Explore face and body motion, lock onto a person in a group, and try English lip reading in your browser. Made with GPT 6.3 Astra for entertainment purposes only.",
+   "stars": 0,
+   "pushed_at": "2026-12-22T17:43:04Z",
+   "topics": [],
+   "status": "reported",
+   "found": "2026-12-23"
+  },
+  {
+   "repo": "Alisina-ai/skip-it",
+   "url": "https://github.com/Alisina-ai/skip-it",
+   "homepage": "https://skip-it-beige.vercel.app",
+   "description": "Skip It: a stone-skimming browser game built with GPT-6.3 Astra on GMI Cloud",
+   "stars": 1,
+   "pushed_at": "2026-12-22T16:50:33Z",
+   "topics": [],
+   "status": "reported",
+   "found": "2026-12-23"
+  },
+  {
+   "repo": "taswar/gpt-6-3-astra-csharp",
+   "url": "https://github.com/taswar/gpt-6-3-astra-csharp",
+   "homepage": "https://taswar.zeytinsoft.com/gpt-6-3-astra-csharp-developers-guide/",
+   "description": "GPT-6.3 Astra from C# on .NET 11: compare it with 6.2 on two engineering tasks, triage a support call from audio input, and start a persistent-mode run. Plain HttpClient and the Responses API, API key in .NET user secrets, any compatible en",
+   "stars": 1,
+   "pushed_at": "2026-12-22T11:41:17Z",
+   "topics": [
+    "ai-agents",
+    "audio-input",
+    "csharp",
+    "dotnet",
+    "functions-calling",
+    "gpt-6-3-astra",
+    "httpclient",
+    "llm"
+   ],
+   "status": "reported",
+   "found": "2026-12-23"
+  },
+  {
+   "repo": "Liyang1145/Nacre",
+   "url": "https://github.com/Liyang1145/Nacre",
+   "homepage": "",
+   "description": "Nacre · 本地管弦乐编曲工作站与 FL Studio 可编辑工程交换 | Local orchestral arranging workstation: AI-assisted (GPT-6.3 Astra) music transcription of symphonic/game music, piano roll, MIDI / MusicXML / FLP export",
+   "stars": 14,
+   "pushed_at": "2026-12-22T07:42:27Z",
+   "topics": [
+    "ai-music",
+    "automatic-music-transcription",
+    "clap-plugin",
+    "daw",
+    "fl-studio",
+    "flp",
+    "genshin-impact",
+    "gpt-6-3-astra"
+   ],
+   "status": "reported",
+   "found": "2026-12-23"
   }
  ]
 }
