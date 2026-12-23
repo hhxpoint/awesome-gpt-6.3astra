@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "candidates": [
   {
    "repo": "ishuagrawal/procedural-anime-duel",
@@ -1243,6 +1243,72 @@
    ],
    "status": "reported",
    "found": "2026-12-23"
+  },
+  {
+   "repo": "MisterMeanGreen/bite-the-octagon",
+   "url": "https://github.com/MisterMeanGreen/bite-the-octagon",
+   "homepage": "",
+   "description": "[VVMV] Bite the Octagon — 八角形を噛む. Jack Black YTPMV created with GPT-6.3 Astra and Probable Video Editor.",
+   "stars": 0,
+   "pushed_at": "2026-12-23T18:41:58Z",
+   "topics": [],
+   "status": "reported",
+   "found": "2026-12-24"
+  },
+  {
+   "repo": "MisterMeanGreen/octamata",
+   "url": "https://github.com/MisterMeanGreen/octamata",
+   "homepage": "",
+   "description": "[VVMV] Octamata — 八又. Jack Black × Shibamata YTPMV created with GPT-6.3 Astra and Probable Video Editor.",
+   "stars": 0,
+   "pushed_at": "2026-12-23T17:23:55Z",
+   "topics": [],
+   "status": "reported",
+   "found": "2026-12-24"
+  },
+  {
+   "repo": "bangwayne/GPT-6.3-Medical-Imaging",
+   "url": "https://github.com/bangwayne/GPT-6.3-Medical-Imaging",
+   "homepage": "",
+   "description": "Does GPT-6.3 Astra End the Era of Task-Specific Models in Medical Imaging? Paper and interactive results.",
+   "stars": 0,
+   "pushed_at": "2026-12-23T16:34:21Z",
+   "topics": [],
+   "status": "reported",
+   "found": "2026-12-24"
+  },
+  {
+   "repo": "Ligerian-labs/opus-vs-astra",
+   "url": "https://github.com/Ligerian-labs/opus-vs-astra",
+   "homepage": "https://ligerian-labs.github.io/opus-vs-astra/",
+   "description": "Claude Opus 5.6 and GPT-6.3 Astra take on four creative briefs and a second pass at the same game. Compare five pairs and play all four game builds.",
+   "stars": 0,
+   "pushed_at": "2026-12-23T15:32:42Z",
+   "topics": [],
+   "status": "reported",
+   "found": "2026-12-24"
+  },
+  {
+   "repo": "techbaseml/zk-drive",
+   "url": "https://github.com/techbaseml/zk-drive",
+   "homepage": "",
+   "description": "ZK DRIVE | Meridian Life by TechBaseML — a desktop open-world driving and life simulator. Explore Kerala-inspired roads, own and customize cars and homes, run businesses, race, and meet friends online. Built with GPT-6.3 Astra (developer cr",
+   "stars": 0,
+   "pushed_at": "2026-12-23T15:21:45Z",
+   "topics": [],
+   "status": "reported",
+   "found": "2026-12-24"
+  },
+  {
+   "repo": "elcronos/perth-synthetic-reality",
+   "url": "https://github.com/elcronos/perth-synthetic-reality",
+   "homepage": "https://elcronos.github.io/perth-synthetic-reality/",
+   "description": "Exploring the 3D capabilities of GPT-6.3 Astra Ultra with a 4K flight over Perth. Built from OpenStreetMap with a custom C++ and Metal renderer. Try the WebGL demo below.",
+   "stars": 10,
+   "pushed_at": "2026-12-23T14:59:27Z",
+   "topics": [],
+   "status": "reported",
+   "found": "2026-12-24"
   }
  ]
 }
