@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "candidates": [
   {
    "repo": "ishuagrawal/procedural-anime-duel",
@@ -1309,6 +1309,79 @@
    "topics": [],
    "status": "reported",
    "found": "2026-12-24"
+  },
+  {
+   "repo": "IlyasBaqqari/skybound-game",
+   "url": "https://github.com/IlyasBaqqari/skybound-game",
+   "homepage": "",
+   "description": "Having fun with GPT-6.3 Astra 👀✨",
+   "stars": 0,
+   "pushed_at": "2026-12-24T20:04:50Z",
+   "topics": [],
+   "status": "reported",
+   "found": "2026-12-25"
+  },
+  {
+   "repo": "beel13/four-ai-worlds-study",
+   "url": "https://github.com/beel13/four-ai-worlds-study",
+   "homepage": "",
+   "description": "Four worlds for AI agents: a dying destination, a crossed-off day, 30 repeated days and a replacement. 480 runs of Claude Opus 5.6 and GPT-6.3 Astra. Transcripts, scores, code and results.",
+   "stars": 0,
+   "pushed_at": "2026-12-24T19:07:33Z",
+   "topics": [],
+   "status": "reported",
+   "found": "2026-12-25"
+  },
+  {
+   "repo": "WaywardSkylark/odinray",
+   "url": "https://github.com/WaywardSkylark/odinray",
+   "homepage": "",
+   "description": "A hobby 3D modeler with its own CPU raytracer and a level maker for the Quake games and Unreal Tournament, written in Odin. Made with Claude Fable 5.2, Opus 5.5 and 5.6, DeepSeek Flash v4.1 and GPT-6.3 Astra. Coordinated using pingpong: htt",
+   "stars": 0,
+   "pushed_at": "2026-12-24T16:03:42Z",
+   "topics": [
+    "3d-modeling",
+    "level-editor",
+    "odin",
+    "quake",
+    "raytracer",
+    "unreal-tournament"
+   ],
+   "status": "reported",
+   "found": "2026-12-25"
+  },
+  {
+   "repo": "pctutu/gpt6.3-astra-game",
+   "url": "https://github.com/pctutu/gpt6.3-astra-game",
+   "homepage": "https://xiaoyule.com",
+   "description": "Turn your ideas into playable games with GPT-6.3 Astra. From basic Visual Basic knowledge to building and piloting mech combat games through natural-language collaboration.",
+   "stars": 0,
+   "pushed_at": "2026-12-24T15:39:12Z",
+   "topics": [],
+   "status": "reported",
+   "found": "2026-12-25"
+  },
+  {
+   "repo": "theuszim77-ai/matheus-gpt-codex",
+   "url": "https://github.com/theuszim77-ai/matheus-gpt-codex",
+   "homepage": "",
+   "description": "Matheus GPT 6.3 Astra Opus - assistente em portugues no Render",
+   "stars": 0,
+   "pushed_at": "2026-12-24T15:07:49Z",
+   "topics": [],
+   "status": "reported",
+   "found": "2026-12-25"
+  },
+  {
+   "repo": "bobbygao3010-art/video-watch",
+   "url": "https://github.com/bobbygao3010-art/video-watch",
+   "homepage": "",
+   "description": "Portable Agent Skill for multimodal video watching & storyboard breakdown (L1 Gemini/GPT-6.3 Astra native MP4, L2 vision+native MP3/WAV audio, L3 contact sheets, zero Python deps).",
+   "stars": 0,
+   "pushed_at": "2026-12-24T13:52:13Z",
+   "topics": [],
+   "status": "reported",
+   "found": "2026-12-25"
   }
  ]
 }
