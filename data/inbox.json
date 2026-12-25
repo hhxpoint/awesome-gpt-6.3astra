@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "candidates": [
   {
    "repo": "ishuagrawal/procedural-anime-duel",
@@ -1382,6 +1382,37 @@
    "topics": [],
    "status": "reported",
    "found": "2026-12-25"
+  },
+  {
+   "repo": "xhhh-mendes/gpt6.3astra",
+   "url": "https://github.com/xhhh-mendes/gpt6.3astra",
+   "homepage": "",
+   "description": "A winter sky, a tree made of stardust and a wish. An interactive Christmas card.",
+   "stars": 0,
+   "pushed_at": "2026-12-25T06:48:59Z",
+   "topics": [],
+   "status": "reported",
+   "found": "2026-12-26"
+  },
+  {
+   "repo": "BeatAPI/gpt-6-3-astra-api",
+   "url": "https://github.com/BeatAPI/gpt-6-3-astra-api",
+   "homepage": "https://beatapi.io/gpt-6-3-astra-api",
+   "description": "Run a tool call, resume a timed shot brief, or render and review a Blender scene through BeatAPI.",
+   "stars": 0,
+   "pushed_at": "2026-12-25T03:23:19Z",
+   "topics": [
+    "ai-video",
+    "beatapi",
+    "blender",
+    "blender-python",
+    "chat-completions",
+    "claude-code",
+    "codex-cli",
+    "cursor"
+   ],
+   "status": "reported",
+   "found": "2026-12-26"
   }
  ]
 }
