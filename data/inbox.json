@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "candidates": [
   {
    "repo": "ishuagrawal/procedural-anime-duel",
@@ -1413,6 +1413,142 @@
    ],
    "status": "reported",
    "found": "2026-12-26"
+  },
+  {
+   "repo": "Sam1983Aing/minamo-house",
+   "url": "https://github.com/Sam1983Aing/minamo-house",
+   "homepage": "https://sam1983aing.github.io/minamo-house/",
+   "description": "A flat floor plan that turns into a Japanese house you can walk through, all in code with Three.js. Full code by GPT-6.3 Astra and Claude Opus 5.6, the starter prompt and the detail sheet.",
+   "stars": 0,
+   "pushed_at": "2026-12-26T18:17:41Z",
+   "topics": [
+    "3d",
+    "claude-code",
+    "codex",
+    "floor-plan",
+    "scroll-animation",
+    "threejs",
+    "webgl"
+   ],
+   "status": "reported",
+   "found": "2026-12-27"
+  },
+  {
+   "repo": "Yasei-no-otoko/last-train-below",
+   "url": "https://github.com/Yasei-no-otoko/last-train-below",
+   "homepage": "https://last-train-below.yasei-no-otoko.chatgpt.site/",
+   "description": "The last train from Monterey Bay is a school of 16,384 sardines. Hold the doors in WebGPU and WASM or on Windows with D3D12 and Vulkan. Made with GPT-6.3 Astra.",
+   "stars": 0,
+   "pushed_at": "2026-12-26T18:09:10Z",
+   "topics": [
+    "ambient-occlusion",
+    "cpp",
+    "directx-12",
+    "hdr10",
+    "openai-codex",
+    "order-independent-transparency",
+    "procedural-generation",
+    "real-time-rendering"
+   ],
+   "status": "reported",
+   "found": "2026-12-27"
+  },
+  {
+   "repo": "mevlanayalcin/astra-horizon",
+   "url": "https://github.com/mevlanayalcin/astra-horizon",
+   "homepage": "https://mevlanayalcin.github.io/astra-horizon/",
+   "description": "EVENT HORIZON: 12 Lights of Astra — a real-time general-relativistic black hole ray tracer + playable orbital flight in one 51 KB HTML file. Built with GPT-6.3 Astra.",
+   "stars": 0,
+   "pushed_at": "2026-12-26T17:26:01Z",
+   "topics": [],
+   "status": "reported",
+   "found": "2026-12-27"
+  },
+  {
+   "repo": "ArigatoChan69/report-formal",
+   "url": "https://github.com/ArigatoChan69/report-formal",
+   "homepage": "",
+   "description": "Project Atlas · The Evolution of Artificial Intelligence (2017–2026) | Gemini Neon (Medium) and Codex GPT-6.3 Astra (Medium) side by side",
+   "stars": 0,
+   "pushed_at": "2026-12-26T16:16:35Z",
+   "topics": [],
+   "status": "reported",
+   "found": "2026-12-27"
+  },
+  {
+   "repo": "kavehkamali/PlayAnyWorld",
+   "url": "https://github.com/kavehkamali/PlayAnyWorld",
+   "homepage": "https://kavehkamali.github.io/PlayAnyWorld/",
+   "description": "A home robot that works in any given world, from a prompt. GPT-6.3 Astra steers a Unitree G1-D in your browser, with cameras and motor readings only.",
+   "stars": 0,
+   "pushed_at": "2026-12-26T16:03:18Z",
+   "topics": [
+    "humanoid",
+    "llm-agents",
+    "mujoco",
+    "robotics",
+    "simulation",
+    "threejs"
+   ],
+   "status": "reported",
+   "found": "2026-12-27"
+  },
+  {
+   "repo": "ZenBarristerHem/ChatGPT-Astra-6-3-Abliterated",
+   "url": "https://github.com/ZenBarristerHem/ChatGPT-Astra-6-3-Abliterated",
+   "homepage": "",
+   "description": "ChatGPT-Astra-6-3-Abliterated is an unofficial conversational AI project intended for text generation and experimentation with language models.",
+   "stars": 1,
+   "pushed_at": "2026-12-26T18:05:03Z",
+   "topics": [
+    "abliterated",
+    "gpt-6-3-astra",
+    "gpt-6-astra",
+    "gpt-astra",
+    "gpt62astra"
+   ],
+   "status": "reported",
+   "found": "2026-12-27"
+  },
+  {
+   "repo": "cosmicparadox11/rebuilt-earth",
+   "url": "https://github.com/cosmicparadox11/rebuilt-earth",
+   "homepage": "https://rebuilt-earth.pages.dev",
+   "description": "Walk through 250 real places in 3D on one globe: ancient temples, cities and monuments. Free, in your browser. Three.js, built with Claude.",
+   "stars": 1,
+   "pushed_at": "2026-12-26T13:48:03Z",
+   "topics": [
+    "3d",
+    "3d-map",
+    "3d-models",
+    "ai",
+    "ancient-history",
+    "astra",
+    "claude",
+    "claude-code"
+   ],
+   "status": "reported",
+   "found": "2026-12-27"
+  },
+  {
+   "repo": "oseconds/audio-model-lab",
+   "url": "https://github.com/oseconds/audio-model-lab",
+   "homepage": "",
+   "description": "Independent experiments in AI audio generation, model listening, audio DSP, and DAW workflows. OpenAI Sound (AudioGen) and GPT-6.3 Astra.",
+   "stars": 1,
+   "pushed_at": "2026-12-26T11:48:47Z",
+   "topics": [
+    "ai-audio",
+    "audio-analysis",
+    "audio-dsp",
+    "audio-evaluation",
+    "audio-generation",
+    "audio-latents",
+    "audio-understanding",
+    "audiogen"
+   ],
+   "status": "reported",
+   "found": "2026-12-27"
   }
  ]
 }
