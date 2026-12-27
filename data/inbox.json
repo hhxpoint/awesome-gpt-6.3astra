@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "candidates": [
   {
    "repo": "ishuagrawal/procedural-anime-duel",
@@ -1549,6 +1549,96 @@
    ],
    "status": "reported",
    "found": "2026-12-27"
+  },
+  {
+   "repo": "WaywardSkylark/iOdinquake3",
+   "url": "https://github.com/WaywardSkylark/iOdinquake3",
+   "homepage": "",
+   "description": "The Quake III Arena engine in Odin, with a Vulkan renderer. Plays the original game on Windows and Linux; needs your own copy. Made with Claude Opus 5.6 and GPT-6.3 Astra. Coordinated using pingpong: https://github.com/WaywardSkylark/pingpo",
+   "stars": 0,
+   "pushed_at": "2026-12-27T18:59:51Z",
+   "topics": [
+    "game-engine",
+    "ioquake3",
+    "odin",
+    "quake3",
+    "vulkan"
+   ],
+   "status": "reported",
+   "found": "2026-12-28"
+  },
+  {
+   "repo": "killlilwinters/moblab",
+   "url": "https://github.com/killlilwinters/moblab",
+   "homepage": "",
+   "description": "See and check GeckoLib creatures without starting Minecraft. Made by GPT-6.3 Astra for the Frostbound mod.",
+   "stars": 0,
+   "pushed_at": "2026-12-27T18:25:24Z",
+   "topics": [
+    "geckolib",
+    "java",
+    "mcp",
+    "minecraft",
+    "modding",
+    "neoforge"
+   ],
+   "status": "reported",
+   "found": "2026-12-28"
+  },
+  {
+   "repo": "gouf370/model-kit-lab",
+   "url": "https://github.com/gouf370/model-kit-lab",
+   "homepage": "",
+   "description": "【拼赛博高达】基于高达说明书生成拼装模型3D工作台的Skill，纯娱乐性质，目前仅在GPT-6.3 Astra下测试过",
+   "stars": 0,
+   "pushed_at": "2026-12-27T17:31:47Z",
+   "topics": [],
+   "status": "reported",
+   "found": "2026-12-28"
+  },
+  {
+   "repo": "ShawnSiao/yiming-echoes",
+   "url": "https://github.com/ShawnSiao/yiming-echoes",
+   "homepage": "https://shawnsiao.github.io/yiming-echoes/",
+   "description": "Yiming · Echoes of Bronze | 一鸣千年 — a 3D musical memory game for four ancient Chinese bells. Built with GPT-6.3 Astra in Codex.",
+   "stars": 0,
+   "pushed_at": "2026-12-27T17:26:33Z",
+   "topics": [],
+   "status": "reported",
+   "found": "2026-12-28"
+  },
+  {
+   "repo": "RezAIT00/drag-and-dragon-astra",
+   "url": "https://github.com/RezAIT00/drag-and-dragon-astra",
+   "homepage": "https://x.com/RezAIT00/status/2137204705721770339",
+   "description": "A playable 3D short film built with GPT-6.3 Astra and Three.js. Steal the moon, raise a city from the ocean and take control of the dragon mid-flight.",
+   "stars": 1,
+   "pushed_at": "2026-12-27T15:34:34Z",
+   "topics": [],
+   "status": "reported",
+   "found": "2026-12-28"
+  },
+  {
+   "repo": "ZiqianZENG/video_cut_demo",
+   "url": "https://github.com/ZiqianZENG/video_cut_demo",
+   "homepage": "https://ziqianzeng.github.io/video_cut_demo/",
+   "description": "口播访谈高光对比 · DeepSeek Flash 与 GPT-6.3 Astra",
+   "stars": 0,
+   "pushed_at": "2026-12-27T15:31:35Z",
+   "topics": [],
+   "status": "reported",
+   "found": "2026-12-28"
+  },
+  {
+   "repo": "Cryptopiy/GPT-6.3-Astra-Dino-Hunter",
+   "url": "https://github.com/Cryptopiy/GPT-6.3-Astra-Dino-Hunter",
+   "homepage": "",
+   "description": "Две игры об охоте на динозавров с исходниками и гайдом для ИИ · Two dinosaur hunting games with full project sources and an AI workflow · Unreal Engine 5.8 · 24h / 48h · RU / EN",
+   "stars": 1,
+   "pushed_at": "2026-12-27T15:44:35Z",
+   "topics": [],
+   "status": "reported",
+   "found": "2026-12-28"
   }
  ]
 }
