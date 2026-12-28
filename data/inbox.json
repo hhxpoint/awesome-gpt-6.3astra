@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "candidates": [
   {
    "repo": "ishuagrawal/procedural-anime-duel",
@@ -1639,6 +1639,123 @@
    "topics": [],
    "status": "reported",
    "found": "2026-12-28"
+  },
+  {
+   "repo": "killlilwinters/notebook-sketch-mcp",
+   "url": "https://github.com/killlilwinters/notebook-sketch-mcp",
+   "homepage": "",
+   "description": "Procedural Python ballpoint-pen & graphite-pencil notebook diagram renderer with automatic grid/optics calibration, CLI, and MCP server (zero AI image generation). Created by GPT-6.3 Astra and Gemini 4 Neon.",
+   "stars": 0,
+   "pushed_at": "2026-12-28T23:32:57Z",
+   "topics": [],
+   "status": "reported",
+   "found": "2026-12-29"
+  },
+  {
+   "repo": "sn3hhaa/rattlejaw",
+   "url": "https://github.com/sn3hhaa/rattlejaw",
+   "homepage": "https://sn3hhaa.github.io/rattlejaw/",
+   "description": "A 3D browser game about a skull-faced dino in a blacked-out neon city, built by GPT-6.3 Astra through GMI Cloud",
+   "stars": 0,
+   "pushed_at": "2026-12-28T22:54:23Z",
+   "topics": [
+    "3d-game",
+    "ai-generated",
+    "blender",
+    "browser-game",
+    "cyberpunk",
+    "dinosaur",
+    "gmi-cloud",
+    "rapier"
+   ],
+   "status": "reported",
+   "found": "2026-12-29"
+  },
+  {
+   "repo": "k-mats/devin-local-quota-optimizer",
+   "url": "https://github.com/k-mats/devin-local-quota-optimizer",
+   "homepage": "https://gitlab.com/kmats/devin-local-quota-optimizer",
+   "description": "Mirror of https://gitlab.com/kmats/devin-local-quota-optimizer | Switches the Fusion Sidekick and Smart/Code mode in Devin Local based on remaining quota. Keeps GPT-6.3 Astra XHigh as Lead and preserves Ask and Plan.",
+   "stars": 0,
+   "pushed_at": "2026-12-28T22:15:05Z",
+   "topics": [],
+   "status": "reported",
+   "found": "2026-12-29"
+  },
+  {
+   "repo": "DiegoAhualli/Brisa",
+   "url": "https://github.com/DiegoAhualli/Brisa",
+   "homepage": "",
+   "description": "Brisa es una app generada 100% por IA que le permite al usuario optimizar el rendimiento, desinstalar o quitar aplicaciones y visualizar el rendimiento de su computadora con sistema Windows. La app esta siendo desarrollada utilizando CODEX ",
+   "stars": 0,
+   "pushed_at": "2026-12-28T20:17:36Z",
+   "topics": [],
+   "status": "reported",
+   "found": "2026-12-29"
+  },
+  {
+   "repo": "HeGuanhao/Velvet-Companion",
+   "url": "https://github.com/HeGuanhao/Velvet-Companion",
+   "homepage": "",
+   "description": "绮遇是一款 3D 桌面换装养成游戏，支持捏脸、自由搭配、拍照动作、签到打工和桌面互动。项目定制建模署名为 GPT-6.3 Astra，使用 Blender、Python 和 Three.js。人体底模和形变数据来自 HumanForge / MakeHuman，画面由 WebGL 2 实时渲染。",
+   "stars": 0,
+   "pushed_at": "2026-12-28T17:19:44Z",
+   "topics": [],
+   "status": "reported",
+   "found": "2026-12-29"
+  },
+  {
+   "repo": "STARMEXXX/rip-gpt-6.3-astra",
+   "url": "https://github.com/STARMEXXX/rip-gpt-6.3-astra",
+   "homepage": "https://x.com/starmexxx",
+   "description": "openai wants $500/mo for astra. this runs the strongest free model your computer can handle. one command, offline, no limits, no refusals.",
+   "stars": 119,
+   "pushed_at": "2026-12-28T15:21:53Z",
+   "topics": [
+    "ai",
+    "astra",
+    "chatgpt-alternative",
+    "gpt-6",
+    "llm",
+    "local-llm",
+    "offline",
+    "ollama"
+   ],
+   "status": "reported",
+   "found": "2026-12-29"
+  },
+  {
+   "repo": "gulucaptain/DexSkydive",
+   "url": "https://github.com/gulucaptain/DexSkydive",
+   "homepage": "https://gulucaptain.github.io/DexSkydive/",
+   "description": "DexSkydive: Real-Time Computer-Use Agents Steer In-Hand Manipulation through a Curve Dynamics Model",
+   "stars": 13,
+   "pushed_at": "2026-12-22T11:43:47Z",
+   "topics": [
+    "claude",
+    "claude-code",
+    "dexterous-hand",
+    "dexterous-manipulation",
+    "dynamic-model",
+    "gpt-6",
+    "gpt-6-astra",
+    "robotics"
+   ],
+   "status": "reported",
+   "found": "2026-12-29"
+  },
+  {
+   "repo": "shishir-dey/skyline-cruise",
+   "url": "https://github.com/shishir-dey/skyline-cruise",
+   "homepage": "https://shishir-dey.github.io/skyline-cruise/",
+   "description": "A tiny red airplane and a free flight over Manhattan. Built with Three.js and OpenStreetMap.",
+   "stars": 0,
+   "pushed_at": "2026-12-28T16:37:03Z",
+   "topics": [
+    "gpt-6-3-astra"
+   ],
+   "status": "reported",
+   "found": "2026-12-29"
   }
  ]
 }
