@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "candidates": [
   {
    "repo": "ishuagrawal/procedural-anime-duel",
@@ -1756,6 +1756,77 @@
    ],
    "status": "reported",
    "found": "2026-12-29"
+  },
+  {
+   "repo": "ronak14p/theaters-of-1942-1944",
+   "url": "https://github.com/ronak14p/theaters-of-1942-1944",
+   "homepage": "https://theaters-1942-1944.pages.dev",
+   "description": "Interactive 3D WWII historical battle dioramas (Omaha Beach, Bastogne, Midway) built with GPT-6.3 Astra & Three.js — playable in any browser with zero dependencies.",
+   "stars": 0,
+   "pushed_at": "2026-12-29T20:07:08Z",
+   "topics": [],
+   "status": "reported",
+   "found": "2026-12-30"
+  },
+  {
+   "repo": "Evgeny2008/Pinewood-3D-Night-Shift",
+   "url": "https://github.com/Evgeny2008/Pinewood-3D-Night-Shift",
+   "homepage": "",
+   "description": "An interactive 3D electrical training simulator built with GPT-6.3 Astra. Diagnose a lighting trip, trace battery current and keep four card readers online through a winter night. Runs offline in one HTML file.",
+   "stars": 0,
+   "pushed_at": "2026-12-29T18:02:12Z",
+   "topics": [],
+   "status": "reported",
+   "found": "2026-12-30"
+  },
+  {
+   "repo": "Sam120204/Crayon-Shin-chan",
+   "url": "https://github.com/Sam120204/Crayon-Shin-chan",
+   "homepage": "https://crayon-shin-chan-lime.vercel.app/",
+   "description": "Testing GPT 6.3 Astra with Blender to recreate Crayon Shin-chan in an interactive 3D web experience.",
+   "stars": 0,
+   "pushed_at": "2026-12-29T17:19:09Z",
+   "topics": [
+    "blender",
+    "blender3d"
+   ],
+   "status": "reported",
+   "found": "2026-12-30"
+  },
+  {
+   "repo": "aravhawk/stolen-arc",
+   "url": "https://github.com/aravhawk/stolen-arc",
+   "homepage": "https://stolen-arc.vercel.app",
+   "description": "Browser game about a mid-air suit-up, flight and rescue, built with GPT-6.3 Astra in Codex.",
+   "stars": 0,
+   "pushed_at": "2026-12-29T16:44:52Z",
+   "topics": [
+    "browser-game",
+    "flight-game",
+    "threejs",
+    "typescript",
+    "webgl"
+   ],
+   "status": "reported",
+   "found": "2026-12-30"
+  },
+  {
+   "repo": "asj252/blubber-blitz",
+   "url": "https://github.com/asj252/blubber-blitz",
+   "homepage": "https://asj252.github.io/blubber-blitz/",
+   "description": "Big ones block. Fat ones hit. Survive Winter. A 3D browser game made with GPT-6.3 Astra.",
+   "stars": 0,
+   "pushed_at": "2026-12-29T03:28:25Z",
+   "topics": [
+    "browser-game",
+    "data-visualization",
+    "game",
+    "gpt-6-3-astra",
+    "threejs",
+    "webgl"
+   ],
+   "status": "reported",
+   "found": "2026-12-30"
   }
  ]
 }
