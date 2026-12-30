@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "candidates": [
   {
    "repo": "ishuagrawal/procedural-anime-duel",
@@ -1827,6 +1827,48 @@
    ],
    "status": "reported",
    "found": "2026-12-30"
+  },
+  {
+   "repo": "Mateo260108/Modo-a-fondo",
+   "url": "https://github.com/Mateo260108/Modo-a-fondo",
+   "homepage": "",
+   "description": "Tras la salida de GPT 6.3 Astra, hubo algo que muchas personas señalaron que podría ser muy útil, y es el modo Persistente que presentaba el modelo. Este proyecto es un intento de conseguir algo parecido con Claude",
+   "stars": 0,
+   "pushed_at": "2026-12-30T18:36:53Z",
+   "topics": [],
+   "status": "reported",
+   "found": "2026-12-31"
+  },
+  {
+   "repo": "thebuggeddev/hominin",
+   "url": "https://github.com/thebuggeddev/hominin",
+   "homepage": "",
+   "description": "An interactive 3D human evolution explorer built using threejs with GPT 6.3 Astra",
+   "stars": 0,
+   "pushed_at": "2026-12-30T17:13:04Z",
+   "topics": [],
+   "status": "reported",
+   "found": "2026-12-31"
+  },
+  {
+   "repo": "NenadBanjeglav/superpowers-architecture",
+   "url": "https://github.com/NenadBanjeglav/superpowers-architecture",
+   "homepage": "https://github.com/NenadBanjeglav/superpowers-architecture",
+   "description": "Architecture-first Superpowers for Codex and GPT-6.3 Astra with stage-aware design, exact task bindings, TDD and evidence-based review.",
+   "stars": 2,
+   "pushed_at": "2026-12-29T21:27:03Z",
+   "topics": [
+    "architecture-first-superpowers",
+    "code-review",
+    "codex",
+    "codex-plugin",
+    "developer-tools",
+    "gpt-6-3-astra",
+    "stage-aware",
+    "subtractive-design"
+   ],
+   "status": "reported",
+   "found": "2026-12-31"
   }
  ]
 }
