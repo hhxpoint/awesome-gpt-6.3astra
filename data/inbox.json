@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "candidates": [
   {
    "repo": "ishuagrawal/procedural-anime-duel",
@@ -1869,6 +1869,125 @@
    ],
    "status": "reported",
    "found": "2026-12-31"
+  },
+  {
+   "repo": "SnowCup1024/KairoGamesToolbox",
+   "url": "https://github.com/SnowCup1024/KairoGamesToolbox",
+   "homepage": "",
+   "description": "开罗游戏工具箱：由 GPT-6.3 Astra 负责 2.0 版本重构的开罗游戏启动器，模组管理器，存档工具与攻略查看器。可根据 DEVELOPMENT.md 中的构建与发布部分内容自行构建。2.0.0 正式版将于2027年12月32日发布。人工智能开发模型披露：早期开发使用GPT-5.6 Luna、GPT-5.6 Sol，从0.1版本开始使用GPT-6 Astra、6 Luna、6 Sol与DeepSeek-V4.0与V4.1 Flash进行全面开发，由GPT-6 Sol进",
+   "stars": 0,
+   "pushed_at": "2026-12-31T19:50:14Z",
+   "topics": [],
+   "status": "reported",
+   "found": "2027-01-01"
+  },
+  {
+   "repo": "francesco-sodano/forma-3d-builder",
+   "url": "https://github.com/francesco-sodano/forma-3d-builder",
+   "homepage": "",
+   "description": "Forma — browser-based parametric CAD for parts and assemblies, with optional GPT-6.3 Astra assistance.",
+   "stars": 0,
+   "pushed_at": "2026-12-31T19:13:23Z",
+   "topics": [],
+   "status": "reported",
+   "found": "2027-01-01"
+  },
+  {
+   "repo": "StarKnightt/volcano-run",
+   "url": "https://github.com/StarKnightt/volcano-run",
+   "homepage": "",
+   "description": "Fly a rescue helicopter through an erupting volcano at night. Built by GPT-6.3 Astra in three.js, no 3D models.",
+   "stars": 1,
+   "pushed_at": "2026-12-31T17:46:23Z",
+   "topics": [],
+   "status": "reported",
+   "found": "2027-01-01"
+  },
+  {
+   "repo": "StarKnightt/storm-run",
+   "url": "https://github.com/StarKnightt/storm-run",
+   "homepage": "",
+   "description": "A wooden fishing boat through a night storm to a lighthouse harbour, in your browser. three.js, built by GPT-6.3 Astra in Codex.",
+   "stars": 27,
+   "pushed_at": "2026-12-31T17:44:06Z",
+   "topics": [],
+   "status": "reported",
+   "found": "2027-01-01"
+  },
+  {
+   "repo": "Chahaliop/rime-run",
+   "url": "https://github.com/Chahaliop/rime-run",
+   "homepage": "https://chahaliop.github.io/rime-run/",
+   "description": "Rime Run: Kai took your scarf. Win it back in one sled race down the mountain. A browser game made in ChatGPT with GPT-6.3 Astra.",
+   "stars": 0,
+   "pushed_at": "2026-12-31T17:34:41Z",
+   "topics": [],
+   "status": "reported",
+   "found": "2027-01-01"
+  },
+  {
+   "repo": "Chahaliop/paanch-minute",
+   "url": "https://github.com/Chahaliop/paanch-minute",
+   "homepage": "https://chahaliop.github.io/paanch-minute/",
+   "description": "Paanch Minute: Lucky took your little brother to floor 50. Climb a tower with your punches in five minutes. A browser game made in ChatGPT with GPT-6.3 Astra.",
+   "stars": 0,
+   "pushed_at": "2026-12-31T17:34:36Z",
+   "topics": [],
+   "status": "reported",
+   "found": "2027-01-01"
+  },
+  {
+   "repo": "RyanBowie/bellweather",
+   "url": "https://github.com/RyanBowie/bellweather",
+   "homepage": "https://ryanbow230.com/bellweather/",
+   "description": "Bellweather: Bramble & the Skyfish. A playable Three.js harbour adventure and an iterative GPT-6.3 Astra world-building case study.",
+   "stars": 0,
+   "pushed_at": "2026-12-31T17:27:48Z",
+   "topics": [],
+   "status": "reported",
+   "found": "2027-01-01"
+  },
+  {
+   "repo": "jpw5567/Campus3D-AI",
+   "url": "https://github.com/jpw5567/Campus3D-AI",
+   "homepage": "",
+   "description": "Can GPT 6.3 Astra Ultra recreate an entire university campus in 3D? I know absolutely nothing about 3D modeling or game development, and I’m testing the limits of AI by reconstructing Penn State’s University Park campus with GPT and Codex, ",
+   "stars": 0,
+   "pushed_at": "2026-12-31T17:22:58Z",
+   "topics": [
+    "3d-modeling",
+    "ai-generated",
+    "blender",
+    "campus",
+    "codex",
+    "digital-twin",
+    "openai",
+    "penn-state"
+   ],
+   "status": "reported",
+   "found": "2027-01-01"
+  },
+  {
+   "repo": "penyiqian/ModelGuard-Plus",
+   "url": "https://github.com/penyiqian/ModelGuard-Plus",
+   "homepage": "",
+   "description": "Sub2API 模型哨兵增强版，支持自动加入新账号、清理已删除账号及 GPT-6.3 Astra 指纹巡检",
+   "stars": 1,
+   "pushed_at": "2026-12-31T17:10:33Z",
+   "topics": [],
+   "status": "reported",
+   "found": "2027-01-01"
+  },
+  {
+   "repo": "modelpop-ai/modelpop-ai",
+   "url": "https://github.com/modelpop-ai/modelpop-ai",
+   "homepage": "https://modelpop.dev",
+   "description": "ModelPop AI — Unified pay-as-you-go API gateway for Seedance 2.6 (4K), Kling 4.5 (45s 1080P), Magi-2, HappyWan, MiniMax-H3, Nano Banana 3, Midjourney REST, GPT-6.3 Astra & Claude 5.5.",
+   "stars": 0,
+   "pushed_at": "2026-12-31T15:33:03Z",
+   "topics": [],
+   "status": "reported",
+   "found": "2027-01-01"
   }
  ]
 }
