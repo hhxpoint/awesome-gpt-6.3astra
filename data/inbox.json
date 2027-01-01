@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "candidates": [
   {
    "repo": "ishuagrawal/procedural-anime-duel",
@@ -1988,6 +1988,112 @@
    "topics": [],
    "status": "reported",
    "found": "2027-01-01"
+  },
+  {
+   "repo": "Soupborsh/account_switcher_horizon",
+   "url": "https://github.com/Soupborsh/account_switcher_horizon",
+   "homepage": "",
+   "description": "Set offline name in-game in Horizon minecraft. Minimal(MVP). Vibecoded: GPT-6.3 Astra low",
+   "stars": 0,
+   "pushed_at": "2027-01-01T19:47:20Z",
+   "topics": [],
+   "status": "reported",
+   "found": "2027-01-02"
+  },
+  {
+   "repo": "niukewyw/my-advisor-uses-ai",
+   "url": "https://github.com/niukewyw/my-advisor-uses-ai",
+   "homepage": "",
+   "description": "导师又在 AI 我！｜ A Chinese grad-school comedy in 14 days. Keep your advisor happy, finish the thesis and survive the AI replies. An offline comic game developed by GPT-6.3 Astra.",
+   "stars": 0,
+   "pushed_at": "2027-01-01T18:17:02Z",
+   "topics": [
+    "chinese",
+    "codex",
+    "comic",
+    "game-development",
+    "graduate-school",
+    "html5-game",
+    "interactive-fiction",
+    "javascript"
+   ],
+   "status": "reported",
+   "found": "2027-01-02"
+  },
+  {
+   "repo": "Oxygen-Low/realistic-boat-game",
+   "url": "https://github.com/Oxygen-Low/realistic-boat-game",
+   "homepage": "",
+   "description": "testing gpt 6.3 astra on ultra reasoning in 3d game dev, temporary repository.",
+   "stars": 0,
+   "pushed_at": "2027-01-01T18:05:16Z",
+   "topics": [],
+   "status": "reported",
+   "found": "2027-01-02"
+  },
+  {
+   "repo": "Imaginative-Prompting/you-are-the-boss",
+   "url": "https://github.com/Imaginative-Prompting/you-are-the-boss",
+   "homepage": "https://imaginativeprompting.com/boss/",
+   "description": "You play the boss: three browser games from the same prompt, made by 100 agents each in 30 minutes. Opus 5.6, GPT-6.3 Astra and Gemini 4 Neon",
+   "stars": 0,
+   "pushed_at": "2027-01-01T16:51:25Z",
+   "topics": [],
+   "status": "reported",
+   "found": "2027-01-02"
+  },
+  {
+   "repo": "udirobert/belfry",
+   "url": "https://github.com/udirobert/belfry",
+   "homepage": "https://belfry.tiiny.site/",
+   "description": "Bellwake — The Flooded Belfry: standalone 3D chapter in the Bellwake universe. Tow a brass fog bell into a drowned tower; sound is the only light.",
+   "stars": 0,
+   "pushed_at": "2027-01-01T19:59:56Z",
+   "topics": [
+    "ai-game",
+    "browser-game",
+    "devin",
+    "game",
+    "game-jam",
+    "gpt-6-3-astra",
+    "mit-license",
+    "threejs"
+   ],
+   "status": "reported",
+   "found": "2027-01-02"
+  },
+  {
+   "repo": "shishir-dey/parsec-drift",
+   "url": "https://github.com/shishir-dey/parsec-drift",
+   "homepage": "https://shishir-dey.github.io/parsec-drift/",
+   "description": "Relaxed free flight through the Milky Way aboard the Marigold, built with TypeScript and Three.js.",
+   "stars": 0,
+   "pushed_at": "2027-01-01T12:52:01Z",
+   "topics": [
+    "gpt-6-3-astra"
+   ],
+   "status": "reported",
+   "found": "2027-01-02"
+  },
+  {
+   "repo": "niukewyw/astra-games",
+   "url": "https://github.com/niukewyw/astra-games",
+   "homepage": "",
+   "description": "Four playable games developed autonomously by GPT-6.3 Astra. A Unity shooter, an Unreal Engine mech brawler and two offline Three.js games. 四款游戏源码与试玩包",
+   "stars": 0,
+   "pushed_at": "2027-01-01T07:48:00Z",
+   "topics": [
+    "ai-game-development",
+    "ai-generated",
+    "codex",
+    "cpp",
+    "csharp",
+    "flight-simulator",
+    "game-development",
+    "gpt-6-3-astra"
+   ],
+   "status": "reported",
+   "found": "2027-01-02"
   }
  ]
 }
